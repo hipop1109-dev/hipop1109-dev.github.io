@@ -17,20 +17,19 @@
 .film{position:relative;isolation:isolate;border-radius:18px;aspect-ratio:16/9;overflow:hidden;background:#0c1425}
 .film video,.film .play-clip{display:block;position:absolute;inset:0;width:100%;height:100%}
 .film video{object-fit:cover}
-.film .play-clip{display:flex;align-items:flex-end;padding:clamp(15px,2vw,28px);background:linear-gradient(transparent 60%,#0009),url("assets/bagel/oven.webp") center/cover;color:white}
+.film .play-clip{display:flex;align-items:flex-end;padding:16px;background:center/cover no-repeat;color:white}
+.oven-closeup .play-clip{background-image:url("assets/bagel/oven-detail.webp")}
 .film .play-clip:focus-visible{outline-offset:-5px;outline-color:white;border-radius:inherit}
-.film .play-icon{transition:transform .18s}
-.film .play-clip:hover .play-icon{transform:scale(1.08)}
 .case .facts{display:grid;grid-template-columns:1.35fr .92fr .62fr 1.56fr;gap:24px;margin:50px 0 0;border-block:1px solid var(--line);padding:24px 0 26px}
 .facts dt{font-size:12px;margin-bottom:6px}
 .facts dd{font-size:clamp(15px,1.23vw,18px);font-weight:600;line-height:1.45}
 .case .recognition{margin-top:22px;font-size:15px;font-weight:600;gap:9px;line-height:1.45;color:var(--body)}
-.recognition span{color:var(--copper)}
+.recognition img{opacity:.65}
 #role h2{margin-top:0}
 .article section>h3{font-size:25px;line-height:1.2;margin:24px 0 10px}
 .article .dialogue-shot{margin-bottom:21px}
 .dialogue-shot .film{border-radius:14px}
-.dialogue-shot .play-clip{background-image:linear-gradient(transparent 60%,#000a),url('assets/bagel/dialogue.webp')}
+#dialogue .play-clip{background-image:url("assets/bagel/dialogue.webp")}
 .case .feedback{display:grid;grid-template-columns:1.3fr 1fr;align-items:start;gap:5%;margin-top:28px}
 .article .feedback figure{margin:0}
 .feedback p{font-size:clamp(17px,1.32vw,19px);line-height:1.58;text-wrap:pretty}
@@ -90,7 +89,8 @@
  .lede h1 br{display:none}
  .lede h1 span.gap{display:inline}
  .lede h1+p{max-width:53ch;font-size:18px}
- .film{margin-top:18px;border-radius:12px}
+ .film{margin-top:18px;border-radius:10px}
+ .film .play-clip{padding:12px}
  .facts dt,.case .eyebrow{font-size:11px}
  .case .facts{margin-top:26px;padding:20px 0;gap:18px}
  .facts dd{font-size:15px}
@@ -116,7 +116,7 @@
  .contents a{min-height:39px;font-size:14px}
 }
 @media(max-width:540px){
- .contents{justify-content:space-between;gap:0 4px}
+ .contents{justify-content:space-between;gap:0 6px}
  .contents a{font-size:clamp(12px,3.65vw,15px)}
  .contents a:before{display:none}
  .contents a[aria-current]{color:var(--copper)}
@@ -129,13 +129,16 @@
  .film .play-clip{margin-top:0}
  .facts div:first-child,.facts div:last-child{grid-column:1/-1}
 }
+@media(max-width:374px){
+ .contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}
+ .contents a{font-size:14px;min-height:40px}
+}
 @media(max-width:360px){
  .case .end-nav,.case .end-nav .back{font-size:13px}
  .case .back span{font-size:17px}
  .case .choices button{font-size:14px}
 }
 @media(min-width:761px){.gap{display:none}}
-@media(prefers-reduced-motion:reduce){.film .play-clip:hover .play-icon{transform:none}}
 
 /* Space BagelShop: compare two examples from the base hit calculation. */
 .article .merge-study{margin:26px 0 22px;background:#f1f0ea;border-radius:12px;padding:24px 30px 22px}
@@ -161,4 +164,29 @@
  .hit-row{font-size:14px;grid-template-columns:4.1em 1fr 2.8em;gap:8px}
  .hit-row b,.merge-study figcaption{font-size:14px}
  .hit-results{margin-top:16px;gap:9px}
+}
+
+/* Space BagelShop: show the four layouts at a common scale. */
+.article .oven-layouts{margin:24px 0}
+.layout-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 12px}
+.layout-grid img{width:100%;background:#20272b;border-radius:9px}
+.layout-grid strong,.layout-grid span{display:block}
+.layout-grid strong{font-size:16px;font-weight:650;margin-top:8px}
+.layout-grid span,.oven-layouts figcaption{font-size:15px;color:var(--muted)}
+.oven-layouts figcaption{margin-top:14px}
+.shop-update{margin-top:18px}
+.game-notes{display:grid;grid-template-columns:9fr 16fr;gap:clamp(24px,3vw,44px);border-top:1px solid var(--line);margin-top:48px;padding-top:40px}
+.game-notes figure,.game-notes .film{margin:0;scroll-margin-top:24px}
+.game-notes .film,.game-notes figure>img{border-radius:10px;width:100%}
+.game-notes h3{font-size:23px;line-height:1.22;margin:16px 0 8px}
+.game-notes p{font-size:16px;line-height:1.54;text-wrap:pretty}
+@media(max-width:670px){
+ .layout-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .layout-grid strong{font-size:15px;margin-top:6px}
+ .layout-grid span,.oven-layouts figcaption{font-size:14px}
+ .game-notes{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:32px;padding-top:30px}
+ #physics{display:grid;grid-template-columns:36% 1fr;align-items:center;gap:16px}
+ .game-notes h3{font-size:20px;margin:12px 0 6px}
+ #physics h3{margin-top:0}
+ .game-notes p{font-size:15px}
 }

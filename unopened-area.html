@@ -18,38 +18,38 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=b1c9082b">
-  <link rel="stylesheet" href="case.css?v=919c5faf">
-  <link rel="stylesheet" href="project-notes.css">
+  <link rel="stylesheet" href="style.css?v=86499a25">
+  <link rel="stylesheet" href="case.css?v=218c8b90">
+  <link rel="stylesheet" href="project-notes.css?v=403943d1">
   <script defer src="case.js"></script>
 </head>
 <body class="case unopened-area" id="top">
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
-      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a href="index.html#games">Games</a>
       <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <a class="back" href="index.html#unopened-area"><span aria-hidden="true">←</span> All games</a>
+    <a class="back" href="index.html#unopened-area"><span aria-hidden="true">←</span> Selected games</a>
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
         <p class="mono eyebrow">PC WebGL &nbsp; / &nbsp; Observation horror</p>
         <h1 id="project-title">Unopened<br><span class="gap"> </span>Area</h1>
-        <p>Watch the security cameras and report what’s changed. I built the first two shifts, including the events that interrupt surveillance and the logic that resumes it.</p>
+        <p>Players watch security cameras and report changes in a hospital ward. I built the first two shifts, including the blackouts that interrupt surveillance.</p>
         <div class="play-links">
           <a class="trailer" href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer">Play in browser <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
-          <a class="trailer" href="https://www.youtube.com/watch?v=5OqhssC3a-w" target="_blank" rel="noopener noreferrer">Full gameplay <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+          <a class="trailer" href="https://www.youtube.com/watch?v=5OqhssC3a-w" target="_blank" rel="noopener noreferrer">Full video <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
         </div>
       </div>
       <div class="film gameplay">
           <video playsinline muted controls preload="none" poster="assets/unopened-area/ward.webp" aria-label="A patient appears on a security feed. In a separate clip, the player reports a tilted clock and the room resets." src="assets/unopened-area/gameplay.mp4"></video>
-          <button type="button" class="play-clip" hidden aria-label="Play watch gameplay, 0:13">
-            <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:13</small></span>
+          <button type="button" class="play-clip" hidden aria-label="Play gameplay, 0:13">
+            <span class="play">Gameplay<small>0:13</small></span>
           </button>
         </div>
     </section>
@@ -69,7 +69,7 @@
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">Building the first two night shifts</h2>
+          <h2 id="role-title">The first two night shifts</h2>
           <p>Our team lead built the initial game systems and the third shift. Our artist drew the facility and its characters. I took the first two shifts from the opening phone call through surveillance, reports, blackouts, and the results screen. I also implemented audio, saves, and retries.</p>
         </section>
         <section id="anomalies" aria-labelledby="anomaly-title">
@@ -99,13 +99,13 @@
         </section>
         <section id="blackout" aria-labelledby="blackout-title">
           <p class="mono eyebrow">Interruptions</p>
-          <h2 id="blackout-title">What happens to the timers when the lights go out?</h2>
+          <h2 id="blackout-title">Pausing the shift during a blackout</h2>
           <p>During a blackout, the player has to leave the monitors to reset a breaker. If a report timer kept running, the player could miss an anomaly they had no way to see.</p>
           <figure class="dialogue-shot">
             <div class="film blackout">
           <video playsinline muted controls preload="none" poster="assets/unopened-area/breaker.webp" aria-label="The player follows a flashlight beam to the breaker, restores power, and returns to the control room." src="assets/unopened-area/blackout.mp4"></video>
           <button type="button" class="play-clip" hidden aria-label="Play restore power, 0:13">
-            <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Restore power<small>0:13</small></span>
+            <span class="play">Restore power<small>0:13</small></span>
           </button>
         </div>
             <figcaption>Day 1. The player finds the breaker by flashlight and restores power before returning to the monitors.</figcaption>
@@ -115,7 +115,7 @@
         </section>
         <section id="failure" aria-labelledby="failure-title">
           <p class="mono eyebrow">Failure sequence</p>
-          <h2 id="failure-title">Keeping a camera blink out of the ending</h2>
+          <h2 id="failure-title">The final camera cut</h2>
           <p>An anomaly can trigger a short blink on the CCTV feed. If that effect overlaps the failure sequence, the screen can briefly cut away from the ending.</p>
           <p>I made failure take priority as soon as the player reaches the limit for wrong or missed reports. The game stops scheduling events, pauses active timers, cancels the blink, and blocks report input before the final sequence plays.</p>
         </section>

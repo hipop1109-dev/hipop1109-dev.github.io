@@ -5,12 +5,12 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Space BagelShop · Kyle Chang</title>
-  <meta name="description" content="Kyle Chang’s work as Unity developer and product owner on Space BagelShop. Explore the sales redesign, dialogue system and physics feedback.">
+  <meta name="description" content="Kyle Chang’s Unity work on Space BagelShop, from bagel merge scoring and oven layout tests to a new sales screen.">
   <link rel="canonical" href="https://hipop1109-dev.github.io/space-bagelshop.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
   <meta property="og:title" content="Space BagelShop · Kyle Chang">
-  <meta property="og:description" content="Kyle Chang’s work as Unity developer and product owner on Space BagelShop. Explore the sales redesign, dialogue system and physics feedback.">
+  <meta property="og:description" content="Kyle Chang’s Unity work on Space BagelShop, from bagel merge scoring and oven layout tests to a new sales screen.">
   <meta property="og:url" content="https://hipop1109-dev.github.io/space-bagelshop.html">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,34 +18,34 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=b1c9082b">
-  <link rel="stylesheet" href="case.css?v=919c5faf">
+  <link rel="stylesheet" href="style.css?v=86499a25">
+  <link rel="stylesheet" href="case.css?v=218c8b90">
   <script defer src="case.js"></script>
 </head>
 <body class="case" id="top">
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
-      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a href="index.html#games">Games</a>
       <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <a class="back" href="index.html#space-bagelshop"><span aria-hidden="true">←</span> All games</a>
+    <a class="back" href="index.html#space-bagelshop"><span aria-hidden="true">←</span> Selected games</a>
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
         <p class="mono eyebrow">PC &nbsp; / &nbsp; In development for STOVE and Steam</p>
         <h1 id="project-title">Space<br><span class="gap"> </span>BagelShop</h1>
-        <p>Players bake bagels in a pinball oven and sell them to aliens. I built the daily loop and shop UI, revised merge scoring and made tools to test oven layouts.</p>
-        <a class="trailer" href="https://youtu.be/cVwtv_O5IuQ" rel="noopener noreferrer" target="_blank">Watch the full trailer <span>0:59</span><img src="assets/ArrowUpRight.svg" width="12" height="12" alt=""></a>
+        <p>Players bounce dough through a pinball oven, merge matching bagels and sell them to aliens. I built the shop UI and daily loop in Unity.</p>
+        <a class="trailer" href="https://youtu.be/cVwtv_O5IuQ" rel="noopener noreferrer" target="_blank">Full trailer <span>0:59</span><img src="assets/ArrowUpRight.svg" width="12" height="12" alt=""></a>
       </div>
-      <div class="film">
-        <video playsinline muted controls preload="none" poster="assets/bagel/oven.webp" aria-label="Silent gameplay clip showing bagels bouncing, merging and filling an order" src="assets/bagel/gameplay.mp4"></video>
+      <div class="film oven-closeup">
+        <video playsinline muted controls preload="none" poster="assets/bagel/oven-detail.webp" aria-label="Silent gameplay clip showing bagels bouncing, merging and filling an order" src="assets/bagel/gameplay.mp4"></video>
         <button type="button" class="play-clip" hidden>
-          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:05</small></span>
+          <span class="play">Gameplay<small>0:05</small></span>
         </button>
       </div>
     </section>
@@ -62,21 +62,19 @@
         <a href="#merge">Merge scoring</a>
         <a href="#maps">Map testing</a>
         <a href="#shop">Shop flow</a>
-        <a href="#physics">Game feel</a>
-        <a href="#dialogue">Dialogue skips</a>
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
           <h2 id="role-title">From the first order to the daily tally</h2>
-          <p>Our artists and designers laid out the screens. I implemented them in Unity and connected each day’s orders, sales and results. I shared the work on physics, elastic lines, customers and skills with the other programmers.</p>
-          <p>As product owner, I coordinate work across our eight-person team. I also built a skill data validator and set up GitHub Actions to run Windows builds on pull requests.</p>
-          <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026 <span aria-hidden="true">↗</span></a>
+          <p>I coordinate our eight-person team as product owner. I implemented the screens our artists and designers laid out, connecting orders, sales and end-of-day totals.</p>
+          <p>I built a skill data validator and automated Windows builds on pull requests. I worked with the other programmers on physics, elastic lines, customers and skills.</p>
+          <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026 <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
         </section>
         <section id="merge" aria-labelledby="merge-title">
           <p class="mono eyebrow">Gameplay programming</p>
-          <h2 id="merge-title">How many hits should a merge keep?</h2>
-          <p>A bagel earns a higher grade by hitting targets in the oven. Two matching bagels can merge on the cooling rack. We used to add their hit counts, so merging two equally strong bagels doubled the score every time.</p>
-          <p>I kept the higher score as a floor and reduced the contribution of the lower score at later stages. Compare two pairs below.</p>
+          <h2 id="merge-title">Keeping merge scores in check</h2>
+          <p>Every target a bagel hits adds to its score. We used to add both scores when two bagels merged, so combining equal pairs doubled the score every time.</p>
+          <p>I kept the higher score as a floor and reduced the contribution of the weaker bagel at each stage. Two 10-hit bagels now yield 16.1 points at stage 1 and 11.7 at stage 3.</p>
           <figure class="merge-study" aria-labelledby="merge-caption">
             <fieldset>
               <legend>Hits on each bagel</legend>
@@ -91,22 +89,30 @@
                 <div class="hit-row"><span>Stage 3</span><i style="--even:58.5%;--mixed:50%" aria-hidden="true"></i><b><span>11.7</span><span>10.0</span></b></div>
               </div>
             </fieldset>
-            <figcaption id="merge-caption">Base hit score before skill bonuses. Each row starts with the same two bagels. Values are rounded to one decimal place.</figcaption>
+            <figcaption id="merge-caption">Each row uses the same pair, before skill bonuses. Scores are rounded to one decimal place.</figcaption>
           </figure>
-          <p>Some assets had a level field that disagreed with the upgrade chain. I used the same chain index for scoring and for checking whether the merge was allowed. The formula uses a different exponent at each stage. To avoid overflow, I divide the smaller score by the larger one before raising the ratio to that power.</p>
+          <p>A bagel’s stored level could disagree with its place in the upgrade chain. I now use the same chain position to check whether a pair can merge and to calculate its score.</p>
         </section>
         <section id="maps" aria-labelledby="maps-title">
           <p class="mono eyebrow">Unity Editor · In development</p>
-          <h2 id="maps-title">Testing four layouts in one editor session</h2>
-          <p>Changing the layout changes how often dough hits a target and how long it stays in the oven. I built an editor tool to pick a layout, drop dough automatically and export hit counts and travel times to CSV.</p>
-          <p>A clone could add extra hits to a trial. I track only the original piece of dough, exclude wall contacts and log timeouts separately so they don’t distort the average.</p>
-          <h3>Same save, same oven</h3>
-          <p>I gave each save its own shuffle seed. After the introductory layouts, I shuffle all four once per cycle. A new cycle can’t start with the layout that just ended the previous one. A standalone check across 10,000 seeds found no repeats at those boundaries.</p>
+          <h2 id="maps-title">Testing four oven layouts</h2>
+          <p>The first two layouts each have 27 target slots. Change the gaps between them and the dough takes a different path. I built a Unity Editor tool to drop dough automatically and export hit counts and time in the oven to CSV.</p>
+          <figure class="oven-layouts" aria-labelledby="layout-caption">
+            <div class="layout-grid">
+              <div><img src="assets/bagel/layout-standard.svg" width="212" height="138" alt="Staggered rows of target slots"><strong>Standard</strong> <span>27 slots</span></div>
+              <div><img src="assets/bagel/layout-fork.svg" width="212" height="138" alt="Target slots arranged along branching paths"><strong>Fork</strong> <span>27 slots</span></div>
+              <div><img src="assets/bagel/layout-mini.svg" width="212" height="138" alt="Groups of small rings"><strong>Mini donut</strong> <span>45 slots</span></div>
+              <div><img src="assets/bagel/layout-medium.svg" width="212" height="138" alt="Larger rings of target slots"><strong>Medium donut</strong> <span>34 slots</span></div>
+            </div>
+            <figcaption id="layout-caption">Each dot marks a possible target position in the demo.</figcaption>
+          </figure>
+          <p>Clones could inflate the hit count, so I track only the original piece of dough. I exclude wall contacts and log timeouts separately.</p>
+          <p>After the opening days, each save cycles through all four layouts in a seeded shuffle. Across 10,000 test seeds, no cycle began with the layout that ended the previous one.</p>
         </section>
         <section id="shop" aria-labelledby="shop-title">
           <p class="mono eyebrow">Shop flow</p>
-          <h2 id="shop-title">Giving players time to sell</h2>
-          <p>Playtesters told us it was hard to know where to look. They had to aim a shot, read orders, and track the cooling rack while bagels were still falling.</p>
+          <h2 id="shop-title">Separating baking from sales</h2>
+          <p>Playtesters told us they didn’t know where to look. They had to aim a shot, read orders and check the cooling rack while the dough was still falling.</p>
           <figure class="board">
             <div class="screen">
               <img src="assets/bagel/oven.webp" width="1440" height="810" alt="Earlier build with orders on the left, two elastic lines in the oven and bagels on the cooling rack below.">
@@ -120,46 +126,35 @@
                 <button type="button" data-area="22,60,54,39" aria-pressed="false">Cooling rack</button>
               </div>
               <div class="notes" aria-live="polite">
-                <p>Each order shows the requested bagels and the payout. Players had to read this list while aiming in the oven.</p>
-                <p>Players draw elastic lines to steer falling dough toward targets. The angle of each line matters.</p>
-                <p>Bagels collect and merge on the rack. Players had to compare them with the open orders on the left.</p>
+                <p>Players read the order list on the left to check which bagels would earn a payout.</p>
+                <p>In the oven, players aim each bounce by drawing an elastic line under the falling dough.</p>
+                <p>Players match the bagels on the rack to the orders on the other side of the screen.</p>
               </div>
             </figcaption>
           </figure>
-          <h3>What we’re changing</h3>
-          <p>We’re moving sales to a separate screen after baking. A teammate is building the order cards. I connected the cards to mission data for the required bagel, grade, quantity and reward. A successful delivery updates mission progress.</p>
+          <p class="shop-update">We’re moving sales to a separate screen after baking. A teammate is building the order cards. I linked each card to the bagel type, grade, quantity and reward in the mission data. Filling the order advances the mission.</p>
         </section>
-        <section id="physics" aria-labelledby="physics-title">
-          <p class="mono eyebrow">Game feel</p>
-          <h2 id="physics-title">Making butter feel different from metal</h2>
-          <div class="feedback">
-            <div>
-              <p>Players see a preview of each elastic line as they drag. We limit where the line can go and how long it lasts. Upgrades can extend its reach or change how hard a bagel bounces.</p>
-              <p>I tuned how six kinds of targets react to a hit. A screw twists and springs back. Butter squashes and recovers. I kept those reactions separate from collision detection and scoring.</p>
-            </div>
-            <figure>
-              <img src="assets/bagel/targets.webp" width="800" height="800" alt="Five columns of impact frames showing a screw, butter, sugar, a star and double butter.">
-              <figcaption>Five targets, shown from impact to recovery. Read each column from top to bottom.</figcaption>
-            </figure>
-          </div>
-        </section>
-        <section id="dialogue" aria-labelledby="dialogue-title">
-          <p class="mono eyebrow">Dialogue</p>
-          <h2 id="dialogue-title">Keeping customers in place after a skip</h2>
-          <p>Some customers walk in halfway through a scene. If you pressed Skip before an entrance, the dialogue ended but the customer never appeared.</p>
-          <figure class="dialogue-shot">
+        <aside class="game-notes" aria-label="Other implementation details">
+          <figure id="physics">
+            <img loading="lazy" src="assets/bagel/targets.webp" width="800" height="800" alt="Five columns of target reactions, shown from impact to recovery.">
+            <figcaption>
+              <h3>Target reactions</h3>
+              <p>Screws twist and butter squashes. I tuned six reactions separately from collision detection and scoring.</p>
+            </figcaption>
+          </figure>
+          <figure id="dialogue">
             <div class="film">
-              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Silent clip of Walter reacting while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
+              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Walter reacts while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
               <button type="button" class="play-clip" hidden>
-                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch the scene<small>0:05</small></span>
+                <span class="play">Dialogue<small>0:05</small></span>
               </button>
             </div>
-            <figcaption>When Silver speaks, a cue triggers Walter’s reaction on the right.</figcaption>
+            <figcaption>
+              <h3>Skipping a customer’s entrance</h3>
+              <p>Skipping dialogue too early could leave a customer offscreen. I made the Skip button apply the scene’s final character positions and checked the lineup again after reopening the shop.</p>
+            </figcaption>
           </figure>
-          <p>I separated spoken lines, pauses and character cues. Pressing Skip now applies the scene’s final character state immediately.</p>
-          <h3>What I checked</h3>
-          <p>Skipping before the entrance and watching the whole scene now leave the same customers at the counter. The lineup also stays the same after leaving the shop and coming back.</p>
-        </section>
+        </aside>
       </div>
     </div>
     <div class="end-nav"><a class="back" href="index.html#space-bagelshop"><span aria-hidden="true">←</span> Back to selected games</a><a href="#top">Back to top ↑</a></div>

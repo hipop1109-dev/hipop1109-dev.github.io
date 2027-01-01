@@ -18,24 +18,24 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=b1c9082b">
-  <link rel="stylesheet" href="case.css?v=919c5faf">
-  <link rel="stylesheet" href="project-notes.css">
+  <link rel="stylesheet" href="style.css?v=86499a25">
+  <link rel="stylesheet" href="case.css?v=218c8b90">
+  <link rel="stylesheet" href="project-notes.css?v=403943d1">
   <script defer src="case.js"></script>
 </head>
 <body class="case word-eater" id="top">
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
-      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a href="index.html#games">Games</a>
       <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> All games</a>
+    <a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> Selected games</a>
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
         <p class="mono eyebrow">Android &nbsp; / &nbsp; Released on Google Play</p>
@@ -43,20 +43,20 @@
         <p>Guess the hidden Korean word to feed a pet. I built the drag-and-drop Hangul keyboard and seven mini-games that let players earn more letters.</p>
         <div class="play-links">
           <a class="trailer" href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">View on Google Play <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
-          <a class="trailer" href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer">Full gameplay <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+          <a class="trailer" href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer">Full video <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
         </div>
       </div>
       <div class="handsets" role="group" aria-label="Two silent clips from Word Eater">
         <figure><div class="film keyboard">
           <video playsinline muted controls preload="none" poster="assets/word-eater/keyboard.webp" aria-label="The player drags five Korean letters together, submits a guess, and gets an 11% similarity score." src="assets/word-eater/keyboard.mp4"></video>
           <button type="button" class="play-clip" hidden aria-label="Play keyboard, 0:15">
-            <span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>
+            <span class="play-icon" aria-hidden="true"></span>
           </button>
         </div><figcaption>Keyboard <small>0:15</small></figcaption></figure>
         <figure><div class="film mini-games">
           <video playsinline muted controls preload="none" poster="assets/word-eater/mini-games.webp" aria-label="Timed math, drag-and-drop, and matching challenges in a single round." src="assets/word-eater/mini-games.mp4"></video>
           <button type="button" class="play-clip" hidden aria-label="Play mini-games, 0:09">
-            <span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>
+            <span class="play-icon" aria-hidden="true"></span>
           </button>
         </div><figcaption>Mini-games <small>0:09</small></figcaption></figure>
       </div>
@@ -79,7 +79,7 @@
         <section id="role" aria-labelledby="role-title">
           <h2 id="role-title">A keyboard you can run out of</h2>
           <p>I led a three-person team, designed the core loop and built the keyboard and mini-games in Unity. I also contributed pixel art. One teammate worked on the pet and the Python scoring service. The other built the inventory, hints and phone UI.</p>
-          <p>I prepared Android builds and tested them on devices. After the main development period, I returned in February 2026 to fix build and input issues.</p>
+          <p>I prepared and tested Android builds on devices, then returned in February 2026 to fix build and input issues.</p>
           <p>Each letter is an item you can spend. To pick one up, you press and hold a key. I added a brief “Press and hold” hint for players who tap a key and let go too soon.</p>
         </section>
         <section id="keyboard" aria-labelledby="keys-title">
@@ -115,7 +115,7 @@
         </section>
         <section id="guess" aria-labelledby="guess-title">
           <p class="mono eyebrow">Submission</p>
-          <h2 id="guess-title">Reading the board in the right order</h2>
+          <h2 id="guess-title">Reading a guess from left to right</h2>
           <div class="feedback score-example">
             <div>
               <p>You can finish the second syllable before the first. I reject guesses that contain a loose letter or an incomplete block, then sort the blocks by their horizontal position in the submission area. Only a complete word goes to the scoring service.</p>
@@ -130,7 +130,7 @@
         </section>
         <section id="mini-games" aria-labelledby="mini-title">
           <p class="mono eyebrow">Mini-games</p>
-          <h2 id="mini-title">Seven challenges refill the keyboard</h2>
+          <h2 id="mini-title">Earning letters in mini-games</h2>
           <p>I gave each mini-game its own input rules. A shared controller runs the timer, counts clears, and picks the next challenge. When time runs out, it uses the clear count to award random letters for the next guess.</p>
           <figure class="mini-strip">
             <div><img loading="lazy" src="assets/word-eater/folder.webp" alt="Hearts and a folder inside the phone."><span>Drag hearts into a folder</span></div>

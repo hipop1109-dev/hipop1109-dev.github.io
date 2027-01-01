@@ -18,8 +18,8 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=b1c9082b">
-  <link rel="stylesheet" href="case.css?v=919c5faf">
+  <link rel="stylesheet" href="style.css?v=86499a25">
+  <link rel="stylesheet" href="case.css?v=218c8b90">
   <link rel="stylesheet" href="so-hot.css">
   <script defer src="case.js"></script>
   <script defer src="so-hot.js"></script>
@@ -28,26 +28,26 @@
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
-      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a href="index.html#games">Games</a>
       <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> All games</a>
+    <a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> Selected games</a>
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
         <p class="mono eyebrow">PC &nbsp; / &nbsp; 3D co-op &nbsp; / &nbsp; In development</p>
         <h1 id="project-title">So Hot<span>!</span></h1>
         <p>Up to four players share one burning ember on the way up a mountain. I rebuilt the game solo in Unity 6, with the server deciding who caught each throw.</p>
-        <a class="trailer" href="#timing">Try the catch timing <span aria-hidden="true">↓</span></a>
+        <a class="trailer" href="#timing">Catch timing demo <img class="icon" src="assets/ArrowDown.svg" width="13" height="13" alt=""></a>
       </div>
       <div class="film highlights">
         <video playsinline muted controls preload="none" poster="assets/so-hot/party.png" aria-label="Silent highlights from the camp, charging boar, geyser, snapping plant, rope bridge and group respawn" src="assets/so-hot/gameplay.mp4"></video>
         <button type="button" class="play-clip" hidden>
-          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:16</small></span>
+          <span class="play">Gameplay<small>0:16</small></span>
         </button>
       </div>
     </section>
@@ -63,18 +63,18 @@
         <a href="#role">Solo rebuild</a>
         <a href="#throw">Throwing</a>
         <a href="#catch">Catch timing</a>
-        <a href="#hearth">Team respawn</a>
+        <a href="#hearth">Respawn</a>
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">What I rebuilt on my own</h2>
+          <h2 id="role-title">Rebuilding the mountain climb</h2>
           <p>I led the five-person team that made the original game in 2025. For the solo rebuild, I wanted players to have a reason to pass the ember even when they could run ahead on their own.</p>
           <p>For this version, I built the third-person controls, character animations, mountain course, lobby, and networking. In co-op, one player has to throw the ember across a river and another has to catch it in midair. Picking it up on the far bank doesn’t count.</p>
         </section>
         <section id="throw" aria-labelledby="throw-title">
           <p class="mono eyebrow">Throwing</p>
-          <h2 id="throw-title">How much of the arc should I show?</h2>
-          <p>When the guide drew the entire arc, the thrower could see exactly where to aim. I wanted both players to judge the distance. I kept the physics intact and changed what the guide reveals.</p>
+          <h2 id="throw-title">A throw guide that fades midflight</h2>
+          <p>The full arc told the thrower exactly where to aim. I wanted both players to judge the distance, so I shortened the guide without changing the throw.</p>
           <p>The preview runs the same flight simulation as the throw, up to the first collision or water contact. The dots fade out by the time the ember would reach 55% of its predicted flight time.</p>
           <figure class="arc">
             <div class="screen">
@@ -98,7 +98,7 @@
         </section>
         <section id="catch" aria-labelledby="catch-title">
           <p class="mono eyebrow">Catch timing</p>
-          <h2 id="catch-title">Did the player press the key in time?</h2>
+          <h2 id="catch-title">A late packet can still be a catch</h2>
           <p>A player can press E on time and still have the message reach the host late. I send the time of the keypress through FishNet. The server can look back up to 240 ms, then checks that timestamp against the ember’s predicted arrival.</p>
           <figure id="timing" class="timing">
             <figcaption>
@@ -126,7 +126,7 @@
             <div class="film retry">
               <video playsinline muted controls preload="none" poster="assets/so-hot/island.png" aria-label="Two losses return all four characters to the starting hearth and then the island hearth" src="assets/so-hot/retry.mp4"></video>
               <button type="button" class="play-clip" hidden>
-                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch both respawns<small>0:06</small></span>
+                <span class="play">Team respawns<small>0:06</small></span>
               </button>
             </div>
             <figcaption>I ran four clients on one PC. The first failure sent everyone back to the start. After I lit the next checkpoint, all four players respawned at the island hearth.</figcaption>
