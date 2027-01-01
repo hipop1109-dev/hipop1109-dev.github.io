@@ -382,10 +382,9 @@ footer{background:var(--ink);color:var(--paper)}
 .profile-entry :is(p,a){color:var(--body);font-size:17px}
 .profile-entry p span{color:var(--muted)}
 .profile-entry p span::before{content:"·";margin-inline:5px 9px}
-.honor-row a{gap:9px;width:fit-content;max-width:100%;min-width:0}
-.honor-row a:hover{text-decoration:underline;text-underline-offset:3px}
-.honor-row img{opacity:.6}
-.honor-row a[href^="#"] img{transform:rotate(180deg)}
+.profile-entry a{gap:9px;width:fit-content;max-width:100%;min-width:0}
+.profile-entry a:hover{text-decoration:underline;text-underline-offset:3px}
+.profile-entry a img{opacity:.6}
 .profile-entry time{font-size:14px;white-space:nowrap}
 @media(max-width:990px){
   .profile-entry p span{display:block}
