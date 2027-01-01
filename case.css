@@ -136,3 +136,29 @@
 }
 @media(min-width:761px){.gap{display:none}}
 @media(prefers-reduced-motion:reduce){.film .play-clip:hover .play-icon{transform:none}}
+
+/* Space BagelShop: compare two examples from the base hit calculation. */
+.article .merge-study{margin:26px 0 22px;background:#f1f0ea;border-radius:12px;padding:24px 30px 22px}
+.merge-study fieldset{min-width:0;margin:0;padding:0;border:0;position:relative}
+.merge-study legend{padding:0;float:left;margin-right:24px;font-size:17px;font-weight:650;line-height:40px}
+.merge-study input{position:absolute;inline-size:1px;block-size:1px;opacity:0}
+.merge-study label{display:inline-block;padding:8px 14px;cursor:pointer;border:1px solid #c6c4b9;border-radius:6px;font-size:15px;line-height:22px;font-weight:600}
+.merge-study input:checked+label{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.merge-study input:focus-visible+label{outline:3px solid #147fa1;outline-offset:3px}
+.hit-results{clear:both;display:grid;gap:11px;margin:22px 0 15px}
+.hit-row{display:grid;grid-template-columns:4.7em 1fr 3em;gap:14px;align-items:center;font-size:16px;font-weight:550}
+.hit-row i{display:block;background:#e1dfd6;height:12px;border-radius:2px;overflow:hidden}
+.hit-row i:before{display:block;content:"";width:var(--even);height:100%;background:#e45a24}
+.hit-row.original i:before{background:#75756f}
+.hit-row b{text-align:right;font:500 16px/1.4 Mono,monospace}
+.hit-row b span+span,#mixed-pair:checked~.hit-results b span:first-child{display:none}
+#mixed-pair:checked~.hit-results b span+span{display:inline}
+#mixed-pair:checked~.hit-results i:before{width:var(--mixed)}
+.merge-study figcaption{font-size:15px;line-height:1.5;color:#55554f;text-wrap:pretty}
+@media (max-width:680px){
+ .article .merge-study{padding:16px;margin-block:19px}
+ .merge-study legend{float:none;line-height:1.4;margin:0 0 10px}
+ .hit-row{font-size:14px;grid-template-columns:4.1em 1fr 2.8em;gap:8px}
+ .hit-row b,.merge-study figcaption{font-size:14px}
+ .hit-results{margin-top:16px;gap:9px}
+}

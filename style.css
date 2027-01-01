@@ -545,6 +545,30 @@ footer{background:var(--ink);color:var(--paper)}
 
 /* Latest site and project links */
 .work-grid .credit{font-weight:550}
+.project-meta{display:flex;width:100%;align-items:baseline;justify-content:space-between;gap:0 8px;flex-wrap:wrap}
+.work-grid .project-meta .credit{margin:0;line-height:1.45}
+.work-grid .case-link{gap:5px;font:650 16px/1.45 DM,sans-serif;min-height:40px;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent);text-decoration-thickness:1.5px}
+.case-link span{color:var(--copper);font-weight:500}
+.work-grid .case-link:hover{color:var(--copper)}
+.work-grid .project-meta+.reel{margin-top:4px}
+@media(min-width:761px) and (max-width:935px),(max-width:380px){
+ #unopened-area .platform span{display:none}
+}
+@media(min-width:761px) and (max-width:1090px){
+ .work-grid .project-meta .credit,.work-grid .case-link{font-size:14px}
+ .byline .internships{display:none}
+}
+@media(max-width:1090px) and (min-width:761px),(max-width:490px){
+ .project-meta{display:block;margin-top:5px}
+ .work-grid .case-link{min-height:36px;font-size:15px}
+}
+@media(max-width:560px){.byline .internships{display:none}}
+@media(min-width:1100px) and (max-height:810px){
+ body:not(.case) .bar{height:74px}
+ .opening-note{padding-block:30px 12px}
+ .opening-note h1{font-size:clamp(64px,5.95vw,82px)}
+ .byline{margin-top:9px}
+}
 .work-grid .headline h3 span{font-size:.73em}
 .work-grid .headline a:hover span{color:var(--ink)}
 .work-grid .headline .platform a{min-height:38px}

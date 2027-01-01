@@ -9,10 +9,10 @@
   <meta name="author" content="Kyle Chang">
   <link rel="canonical" href="https://hipop1109-dev.github.io/resume.html">
   <meta property="og:title" content="Kyle Chang · Unity Game Programmer">
-  <meta property="og:description" content="Résumé and selected projects for PC and mobile.">
+  <meta property="og:description" content="Unity and C# experience, including Word Eater on Google Play and the eight-person Space BagelShop team.">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="resume.css?v=5fd01fc5">
+  <link rel="stylesheet" href="resume.css?v=854e1c4f">
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -37,7 +37,7 @@
             <h1>Kyle Chang</h1>
             <p class="title">Unity Game Programmer</p>
           </div>
-          <p>I build gameplay systems and UI in C#. I lead a team of eight developing Space BagelShop.</p>
+          <p>I built the touch keyboard for Word Eater on <a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater">Google Play</a> and helped ship two games on Apps in Toss. I lead the eight-person team behind Space BagelShop.</p>
         </div>
         <address>
           <a href="mailto:hipop1109@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>hipop1109@gmail.com</a>
@@ -65,16 +65,16 @@
             <header><h3>111%</h3><span class="date">Sep - Dec 2025</span></header>
             <p class="position">Game Client Programmer Intern</p>
             <ul>
-              <li>Prototyped a mobile rhythm game and a casual side-scrolling combat game.</li>
-              <li>Presented both games for evaluation.</li>
+              <li>Synced note spawning and tap detection to the beat in a mobile rhythm prototype.</li>
+              <li>Tuned swipe controls for repeated shots in a side-scrolling combat prototype.</li>
             </ul>
           </article>
           <article>
             <header><h3>LUS</h3><span class="date">Jul - Aug 2025</span></header>
             <p class="position">Game Client Programmer Intern</p>
             <ul>
-              <li>Led feature implementation for two mobile games and coordinated team tasks.</li>
-              <li>Integrated both games with Apps in Toss.</li>
+              <li>Integrated two mobile games with Apps in Toss and helped ship both titles.</li>
+              <li>Led concept discussions and coordinated build testing for a six-person team.</li>
             </ul>
           </article>
         </section>
@@ -146,13 +146,14 @@
               <div><dt>Role</dt><dd>Unity Developer &amp; Product Owner · <span class="team">Team of 8</span></dd></div>
               <div><dt>Tools</dt><dd>Unity 2022.3, C#, Unity Editor scripting</dd></div>
             </dl>
-            <a href="space-bagelshop.html#dialogue">Dialogue example</a>
+            <a href="space-bagelshop.html#merge">Merge scoring</a>
           </div>
           <ul>
-            <li>Built the shop UI and daily loop for a PC pinball bakery game, from opening dialogue to sales totals.</li>
-            <li>Fixed a bug that kept customers from appearing after a dialogue skip. The game now applies the scene’s final character state immediately.</li>
-            <li>Built an editor tool to flag invalid skill prerequisites before importing data into Unity.</li>
-            <li>Co-developed the elastic lines players draw to bounce bagels toward targets.</li>
+            <li>Implemented the shop UI and daily loop for a PC pinball bakery game, from opening dialogue to sales totals.</li>
+            <li>Replaced simple addition with stage-based scoring so repeated merges no longer double the base hit score.</li>
+            <li>Built a Unity editor tool to automate test drops and export hit counts and travel times across four layouts.</li>
+            <li>Wrote a validator that flags invalid skill prerequisites before import.</li>
+            <li>Set up GitHub Actions to run Windows builds on pull requests.</li>
           </ul>
         </article>
         <article>
@@ -177,11 +178,15 @@
               <div><dt>Role</dt><dd>Unity Developer &amp; Team Lead · <span class="team">Team of 3</span></dd></div>
               <div><dt>Tools</dt><dd>Unity 6, C#, Unity UI</dd></div>
             </dl>
-            <a href="word-eater.html#keyboard">Keyboard demo</a>
+            <div class="project-links">
+              <a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater">View on Google Play</a>
+              <a href="word-eater.html#keyboard">Keyboard walkthrough</a>
+            </div>
           </div>
           <ul>
-            <li>Built a drag-and-drop Hangul keyboard for an Android word puzzle. It rejects incomplete syllables and reads blocks from left to right regardless of input order.</li>
-            <li>Created seven mini-games with separate input controls and shared timing and scoring logic.</li>
+            <li>Built a drag-and-drop Hangul keyboard that rejects incomplete syllables and reads blocks in screen order.</li>
+            <li>Created seven mini-games with separate controls and shared timing and scoring logic.</li>
+            <li>Prepared and tested Android builds on devices. Returned in February 2026 to fix build and input issues.</li>
           </ul>
         </article>
         <article>
@@ -207,7 +212,7 @@
         </article>
         <article>
           <header><h3><a href="index.html#island-monkey">Island Monkey</a></h3><span class="role">Unity Developer</span><span class="date">2025</span></header>
-          <p>Synced the coin counter with the player’s balance using Model-View-Presenter. Linked Unity Localization to a translation sheet shared by two games.</p>
+          <p>Synced the coin counter with the player’s balance using Model-View-Presenter. Linked Unity Localization to a shared translation sheet and used Jenkins for builds.</p>
         </article>
       </section>
       <footer class="print"><span>Kyle Chang</span><span>2 / 2</span></footer>

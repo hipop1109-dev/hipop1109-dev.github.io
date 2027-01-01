@@ -18,8 +18,8 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=5db6a3d1">
-  <link rel="stylesheet" href="case.css?v=86e5859e">
+  <link rel="stylesheet" href="style.css?v=b1c9082b">
+  <link rel="stylesheet" href="case.css?v=919c5faf">
   <script defer src="case.js"></script>
 </head>
 <body class="case" id="top">
@@ -39,7 +39,7 @@
       <div class="lede">
         <p class="mono eyebrow">PC &nbsp; / &nbsp; In development for STOVE and Steam</p>
         <h1 id="project-title">Space<br><span class="gap"> </span>BagelShop</h1>
-        <p>Players bake bagels in a pinball oven and sell them to aliens. I built the daily loop, dialogue system and shop UI in Unity.</p>
+        <p>Players bake bagels in a pinball oven and sell them to aliens. I built the daily loop and shop UI, revised merge scoring and made tools to test oven layouts.</p>
         <a class="trailer" href="https://youtu.be/cVwtv_O5IuQ" rel="noopener noreferrer" target="_blank">Watch the full trailer <span>0:59</span><img src="assets/ArrowUpRight.svg" width="12" height="12" alt=""></a>
       </div>
       <div class="film">
@@ -59,33 +59,49 @@
       <nav class="contents" aria-label="Project sections">
         <span class="mono">On this page</span>
         <a href="#role">My role</a>
-        <a href="#dialogue">Dialogue skips</a>
+        <a href="#merge">Merge scoring</a>
+        <a href="#maps">Map testing</a>
         <a href="#shop">Shop flow</a>
         <a href="#physics">Game feel</a>
+        <a href="#dialogue">Dialogue skips</a>
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">Building the shop in Unity</h2>
-          <p>Our artists and designers laid out the screens. I implemented them in Unity and built the daily loop from the first conversation to the sales tally. I also wrote an editor tool to check skill data before import. The other programmers and I shared work on elastic lines, physics, customers and skills.</p>
-          <p>As product owner, I split work across the team. For the new sales screen, a teammate is building the order cards while I handle the connection to the mission system.</p>
+          <h2 id="role-title">From the first order to the daily tally</h2>
+          <p>Our artists and designers laid out the screens. I implemented them in Unity and connected each day’s orders, sales and results. I shared the work on physics, elastic lines, customers and skills with the other programmers.</p>
+          <p>As product owner, I coordinate work across our eight-person team. I also built a skill data validator and set up GitHub Actions to run Windows builds on pull requests.</p>
           <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026 <span aria-hidden="true">↗</span></a>
         </section>
-        <section id="dialogue" aria-labelledby="dialogue-title">
-          <p class="mono eyebrow">Dialogue</p>
-          <h2 id="dialogue-title">Skipping a scene left the wrong customer at the counter</h2>
-          <p>Some customers walk in halfway through a scene. If you pressed Skip before an entrance, the dialogue ended but the customer never appeared.</p>
-          <figure class="dialogue-shot">
-            <div class="film">
-              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Silent clip of Walter reacting while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
-              <button type="button" class="play-clip" hidden>
-                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch the scene<small>0:05</small></span>
-              </button>
-            </div>
-            <figcaption>When Silver speaks, a cue triggers Walter’s reaction on the right.</figcaption>
+        <section id="merge" aria-labelledby="merge-title">
+          <p class="mono eyebrow">Gameplay programming</p>
+          <h2 id="merge-title">How many hits should a merge keep?</h2>
+          <p>A bagel earns a higher grade by hitting targets in the oven. Two matching bagels can merge on the cooling rack. We used to add their hit counts, so merging two equally strong bagels doubled the score every time.</p>
+          <p>I kept the higher score as a floor and reduced the contribution of the lower score at later stages. Compare two pairs below.</p>
+          <figure class="merge-study" aria-labelledby="merge-caption">
+            <fieldset>
+              <legend>Hits on each bagel</legend>
+              <input type="radio" name="pair" id="even-pair" checked>
+              <label for="even-pair">10 and 10</label>
+              <input type="radio" name="pair" id="mixed-pair">
+              <label for="mixed-pair">10 and 4</label>
+              <div class="hit-results">
+                <div class="hit-row original"><span>Old rule</span><i style="--even:100%;--mixed:70%" aria-hidden="true"></i><b><span>20.0</span><span>14.0</span></b></div>
+                <div class="hit-row"><span>Stage 1</span><i style="--even:80.5%;--mixed:59%" aria-hidden="true"></i><b><span>16.1</span><span>11.8</span></b></div>
+                <div class="hit-row"><span>Stage 2</span><i style="--even:63.5%;--mixed:51%" aria-hidden="true"></i><b><span>12.7</span><span>10.2</span></b></div>
+                <div class="hit-row"><span>Stage 3</span><i style="--even:58.5%;--mixed:50%" aria-hidden="true"></i><b><span>11.7</span><span>10.0</span></b></div>
+              </div>
+            </fieldset>
+            <figcaption id="merge-caption">Base hit score before skill bonuses. Each row starts with the same two bagels. Values are rounded to one decimal place.</figcaption>
           </figure>
-          <p>I separated spoken lines, pauses and character cues. Pressing Skip now applies the scene’s final character state immediately.</p>
-          <h3>What I checked</h3>
-          <p>Skipping before the entrance and watching the whole scene now leave the same customers at the counter. The lineup also stays the same after leaving the shop and coming back.</p>
+          <p>Some assets had a level field that disagreed with the upgrade chain. I used the same chain index for scoring and for checking whether the merge was allowed. The formula uses a different exponent at each stage. To avoid overflow, I divide the smaller score by the larger one before raising the ratio to that power.</p>
+        </section>
+        <section id="maps" aria-labelledby="maps-title">
+          <p class="mono eyebrow">Unity Editor · In development</p>
+          <h2 id="maps-title">Testing four layouts in one editor session</h2>
+          <p>Changing the layout changes how often dough hits a target and how long it stays in the oven. I built an editor tool to pick a layout, drop dough automatically and export hit counts and travel times to CSV.</p>
+          <p>A clone could add extra hits to a trial. I track only the original piece of dough, exclude wall contacts and log timeouts separately so they don’t distort the average.</p>
+          <h3>Same save, same oven</h3>
+          <p>I gave each save its own shuffle seed. After the introductory layouts, I shuffle all four once per cycle. A new cycle can’t start with the layout that just ended the previous one. A standalone check across 10,000 seeds found no repeats at those boundaries.</p>
         </section>
         <section id="shop" aria-labelledby="shop-title">
           <p class="mono eyebrow">Shop flow</p>
@@ -111,7 +127,7 @@
             </figcaption>
           </figure>
           <h3>What we’re changing</h3>
-          <p>We’re moving sales to a separate screen after baking. I connected each card to the mission data for the required bagel, minimum grade, quantity and reward. A successful delivery updates mission progress.</p>
+          <p>We’re moving sales to a separate screen after baking. A teammate is building the order cards. I connected the cards to mission data for the required bagel, grade, quantity and reward. A successful delivery updates mission progress.</p>
         </section>
         <section id="physics" aria-labelledby="physics-title">
           <p class="mono eyebrow">Game feel</p>
@@ -126,6 +142,23 @@
               <figcaption>Five targets, shown from impact to recovery. Read each column from top to bottom.</figcaption>
             </figure>
           </div>
+        </section>
+        <section id="dialogue" aria-labelledby="dialogue-title">
+          <p class="mono eyebrow">Dialogue</p>
+          <h2 id="dialogue-title">Keeping customers in place after a skip</h2>
+          <p>Some customers walk in halfway through a scene. If you pressed Skip before an entrance, the dialogue ended but the customer never appeared.</p>
+          <figure class="dialogue-shot">
+            <div class="film">
+              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Silent clip of Walter reacting while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
+              <button type="button" class="play-clip" hidden>
+                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch the scene<small>0:05</small></span>
+              </button>
+            </div>
+            <figcaption>When Silver speaks, a cue triggers Walter’s reaction on the right.</figcaption>
+          </figure>
+          <p>I separated spoken lines, pauses and character cues. Pressing Skip now applies the scene’s final character state immediately.</p>
+          <h3>What I checked</h3>
+          <p>Skipping before the entrance and watching the whole scene now leave the same customers at the counter. The lineup also stays the same after leaving the shop and coming back.</p>
         </section>
       </div>
     </div>

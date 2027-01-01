@@ -5,12 +5,12 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Kyle Chang · Unity Game Programmer</title>
-  <meta name="description" content="Kyle Chang is a Unity game programmer based in Seoul. Explore his work on gameplay, UI, and development tools for PC and mobile games.">
+  <meta name="description" content="Kyle Chang is a Unity game programmer in Seoul. He built the touch keyboard for Word Eater on Google Play and leads the team behind Space BagelShop.">
   <link rel="canonical" href="https://hipop1109-dev.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
   <meta property="og:title" content="Kyle Chang · Unity Game Programmer">
-  <meta property="og:description" content="Kyle Chang is a Unity game programmer based in Seoul. Explore his work on gameplay, UI, and development tools for PC and mobile games.">
+  <meta property="og:description" content="Kyle Chang is a Unity game programmer in Seoul. He built the touch keyboard for Word Eater on Google Play and leads the team behind Space BagelShop.">
   <meta property="og:url" content="https://hipop1109-dev.github.io/">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=5db6a3d1">
+  <link rel="stylesheet" href="style.css?v=b1c9082b">
   <script src="interactions.js" defer></script>
 </head>
 <body id="top">
@@ -36,8 +36,8 @@
     <section class="opening-note" aria-labelledby="role">
       <h1 id="role">Unity Game<br>Programmer<span>.</span></h1>
       <div class="brief">
-        <p>I interned at <a href="#experience">111% and LUS</a>. Now I lead a team of eight on <a href="space-bagelshop.html">Space BagelShop</a>, where I build the game loop and shop UI in C#.</p>
-        <div class="byline">Seoul, South Korea <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a><a class="bio-shortcut" href="#about">About me ↓</a></div>
+        <p>I built the touch keyboard for <a href="word-eater.html">Word Eater</a>, now on <a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play</a>. I lead the eight-person team behind <a href="space-bagelshop.html">Space BagelShop</a>.</p>
+        <div class="byline">Seoul, South Korea <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a><a class="internships" href="#experience">Internships at 111% &amp; LUS</a><a class="bio-shortcut" href="#about">About me ↓</a></div>
       </div>
     </section>
     <section id="games">
@@ -51,21 +51,26 @@
       <div class="work-grid">
         <article id="space-bagelshop">
           <div class="headline"><h3><a href="space-bagelshop.html">Space BagelShop <span aria-hidden="true">→</span></a></h3><span class="platform">PC</span></div>
-          <p class="credit">Unity Developer &amp; Product Owner</p>
+          <div class="project-meta">
+            <p class="credit">Unity Developer &amp; Product Owner</p>
+            <a class="case-link" href="space-bagelshop.html#merge">Compare merge scores <span aria-hidden="true">→</span></a>
+          </div>
           <div class="reel">
             <a class="media" href="space-bagelshop.html" aria-label="Read about Space BagelShop">
-              <img src="assets/bagel/dialogue.webp" alt="Two customers at the counter in Space BagelShop" class="cover">
-              <video class="preview" src="assets/bagel/dialogue.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+              <img src="assets/bagel/oven.webp" alt="Bagels bouncing between elastic lines in the pinball oven" class="cover">
+              <video class="preview" src="assets/bagel/gameplay.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
             </a>
             <button type="button" class="preview-control" aria-label="Preview Space BagelShop" hidden>Preview</button>
             <span class="progress" aria-hidden="true"></span>
           </div>
-          <p class="work-note">In our pinball bakery, skipping dialogue could make a customer miss their entrance. I fixed how the game handles a skip.</p>
-          <a class="example" href="space-bagelshop.html#dialogue">See the dialogue fix <span aria-hidden="true">→</span></a>
+          <p class="work-note">In this pinball bakery, a bagel’s grade depends on how many targets it hits. I changed how much of that score carries over when two bagels merge.</p>
         </article>
         <article id="co-op">
           <div class="headline"><h3><a href="so-hot.html">So Hot! <span aria-hidden="true">→</span></a></h3><span class="platform">PC</span></div>
-          <p class="credit">Solo Developer · Unity 6 &amp; FishNet</p>
+          <div class="project-meta">
+            <p class="credit">Solo rebuild · Unity 6 &amp; FishNet</p>
+            <a class="case-link" href="so-hot.html#catch">Try catch timing <span aria-hidden="true">→</span></a>
+          </div>
           <div class="reel">
             <a class="media" href="so-hot.html" aria-label="Read about So Hot!">
               <img src="assets/so-hot/party.png" alt="Four players passing a burning ember" class="cover">
@@ -74,12 +79,11 @@
             <button type="button" class="preview-control" aria-label="Preview So Hot!" hidden>Preview</button>
             <span class="progress" aria-hidden="true"></span>
           </div>
-          <p class="work-note">Up to four players pass a burning ember. The server uses the keypress timestamp to judge a catch, even if the packet arrives late.</p>
-          <a class="example" href="so-hot.html#catch">Try the catch timing <span aria-hidden="true">→</span></a>
+          <p class="work-note">Up to four players pass a burning ember. I used the time of the keypress to let the server count a catch even when the packet arrives late.</p>
         </article>
         <article id="word-eater">
           <div class="headline"><h3><a href="word-eater.html">Word Eater <span aria-hidden="true">→</span></a></h3><span class="platform"><a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play ↗</a></span></div>
-          <p class="credit">Unity Developer &amp; Team Lead</p>
+          <p class="credit">Unity Developer &amp; Team Lead · Android</p>
           <div class="reel">
             <a class="media phones" href="word-eater.html" aria-label="Read about Word Eater">
               <span class="phone typing">
@@ -91,11 +95,11 @@
             <button type="button" class="preview-control" aria-label="Preview Word Eater" hidden>Preview</button>
             <span class="progress" aria-hidden="true"></span>
           </div>
-          <p class="work-note">Each letter is an item you can spend. I built a touch keyboard that reads Korean syllables from left to right, even if you finish the last one first.</p>
+          <p class="work-note">I built the Hangul keyboard and seven mini-games for this Android puzzle. You can build the last syllable first and still submit the word in order.</p>
           <a class="example" href="word-eater.html#keyboard">Build a word in five moves <span aria-hidden="true">→</span></a>
         </article>
         <article id="unopened-area">
-          <div class="headline"><h3><a href="unopened-area.html">Unopened Area <span aria-hidden="true">→</span></a></h3><span class="platform"><a href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer">Play on Unity ↗</a></span></div>
+          <div class="headline"><h3><a href="unopened-area.html">Unopened Area <span aria-hidden="true">→</span></a></h3><span class="platform"><a href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer" aria-label="Play Unopened Area on Unity">Play<span>&nbsp;on Unity</span> ↗</a></span></div>
           <p class="credit">Unity Developer</p>
           <div class="reel">
             <a class="media" href="unopened-area.html" aria-label="Read about Unopened Area">
@@ -183,7 +187,7 @@
             <span class="category">Tools &amp; workflow</span>
             <span class="tools"><b><img src="assets/git.svg" alt="" width="22" height="22">Git</b><b><img src="assets/sourcetree.svg" alt="" width="22" height="22">Sourcetree</b><b><img src="assets/plane.svg" alt="" width="22" height="22">Plane</b></span>
           </summary>
-          <p>I use Git and Sourcetree for version control and Plane to track team tasks. For <a href="#unopened-area">Unopened Area</a>, I used GitHub Actions to automate Windows builds. I also work with GitHub and Jenkins.</p>
+          <p>I use Git with Sourcetree and track tasks in Plane. I set up Windows builds on pull requests with GitHub Actions for <a href="space-bagelshop.html">Space BagelShop</a> and used Jenkins for <a href="#island-monkey">Island Monkey</a> builds.</p>
         </details>
         <details name="skills" class="ai-suite">
           <summary>
@@ -235,12 +239,12 @@
         <h3 id="experience-title">Experience</h3>
         <div class="profile-entry">
           <h4>111%</h4>
-          <p>Game Client Programmer Intern <span>Built and presented mobile prototypes for a rhythm game and a casual side-scrolling combat game.</span></p>
+          <p>Game Client Programmer Intern <span>Synced note spawns and input timing to the beat in a mobile rhythm prototype. Tuned swipe controls for repeated shots in a side-scrolling combat game.</span></p>
           <span class="period-range mono">Sep–Dec 2025</span>
         </div>
         <div class="profile-entry">
           <h4>LUS</h4>
-          <p>Game Client Programmer Intern <span>Led feature development for two games and integrated both with Apps in Toss.</span></p>
+          <p>Game Client Programmer Intern <span>Handled Apps in Toss integration for two released games. Led early design discussions and coordinated build testing for our six-person team.</span></p>
           <span class="period-range mono">Jul–Aug 2025</span>
         </div>
       </section>
