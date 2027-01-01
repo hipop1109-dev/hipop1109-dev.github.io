@@ -178,8 +178,8 @@ footer{background:var(--ink);color:var(--paper)}
 }
 .reach h2::after{content:"";height:1px;background:#4a4944;flex:1;margin-left:var(--space)}
 .reach .email{
-  min-height:44px;letter-spacing:-.025em;font-size:clamp(19px,1.8vw,26px);font-weight:600;
-  text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.32em;text-decoration-thickness:2px
+  min-height:44px;letter-spacing:-.015em;font-size:18px;font-weight:550;
+  text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.32em;text-decoration-thickness:1px
 }
 .profiles{position:relative;gap:clamp(20px,2vw,30px);padding-left:var(--space);font-size:16px}
 .profiles::before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:1px;background:#4a4944}
@@ -188,14 +188,14 @@ footer{background:var(--ink);color:var(--paper)}
 @media(min-width:661px) and (max-width:760px){
   .reach{--space:16px}
   .reach h2{font-size:34px}
-  .reach .email{font-size:17px}
+  .reach .email{font-size:16px}
   .profiles{gap:16px;font-size:15px}
 }
 @media(max-width:660px){
   .reach{--space:clamp(14px,5.5vw,32px);grid-template-columns:1fr auto;grid-template-rows:auto auto;padding-block:24px}
   .reach h2{font-size:clamp(29px,9.1vw,44px)}
   .reach h2::after{display:none}
-  .reach .email{width:fit-content;font-size:clamp(16px,4.7vw,21px);text-decoration-thickness:1.5px}
+  .reach .email{width:fit-content;font-size:16px}
   .profiles{grid-area:1 / 2 / 3 / 3;display:grid;gap:0;font-size:15px}
   .profiles a{justify-content:space-between;gap:14px}
   .profiles::before{top:8px;bottom:8px}
