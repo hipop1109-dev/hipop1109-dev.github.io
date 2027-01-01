@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Kyle Chang · Unity Game Programmer</title>
   <meta name="description" content="Kyle Chang is a Unity game programmer based in Seoul. Explore his work on gameplay, UI, and development tools for PC and mobile games.">
@@ -17,36 +18,156 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=22591ee5">
+  <link rel="stylesheet" href="style.css?v=5db6a3d1">
   <script src="interactions.js" defer></script>
 </head>
 <body id="top">
   <header class="wrap bar">
     <a class="brand" href="#top">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
+      <a href="#games">Games</a>
       <a class="jump-about" href="#about">About</a>
       <a class="jump-jobs" href="#experience">Experience</a>
-      <a href="#games">Games</a>
-      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <section class="hero" aria-labelledby="role">
-      <div class="intro">
-        <h1 id="role">Unity Game<br>Programmer<span class="period">.</span></h1>
-        <p>I build controls, UI, and multiplayer systems in C# for PC and mobile games. I also write Unity tools that help designers catch errors early.</p>
-        <div class="actions">
-          <a class="cta pill" href="#games">View games <img class="icon" src="assets/ArrowDown.svg" width="14.35" height="14.35" alt=""></a>
-          <a class="github" href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/Github.svg" width="20.08" height="21.48" alt="">GitHub <img class="icon" src="assets/ArrowUpRight.svg" width="8.57" height="8.57" alt=""></a>
-        </div>
+    <section class="opening-note" aria-labelledby="role">
+      <h1 id="role">Unity Game<br>Programmer<span>.</span></h1>
+      <div class="brief">
+        <p>I interned at <a href="#experience">111% and LUS</a>. Now I lead a team of eight on <a href="space-bagelshop.html">Space BagelShop</a>, where I build the game loop and shop UI in C#.</p>
+        <div class="byline">Seoul, South Korea <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a><a class="bio-shortcut" href="#about">About me ↓</a></div>
       </div>
+    </section>
+    <section id="games">
+      <div class="title games-heading">
+        <h2>Selected games</h2>
+        <svg class="elastic" aria-hidden="true" viewBox="0 0 600 42" preserveAspectRatio="none">
+          <path d="M0 21 H600" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <a class="more-link" href="#stack">Tech stack <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="work-grid">
+        <article id="space-bagelshop">
+          <div class="headline"><h3><a href="space-bagelshop.html">Space BagelShop <span aria-hidden="true">→</span></a></h3><span class="platform">PC</span></div>
+          <p class="credit">Unity Developer &amp; Product Owner</p>
+          <div class="reel">
+            <a class="media" href="space-bagelshop.html" aria-label="Read about Space BagelShop">
+              <img src="assets/bagel/dialogue.webp" alt="Two customers at the counter in Space BagelShop" class="cover">
+              <video class="preview" src="assets/bagel/dialogue.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+            </a>
+            <button type="button" class="preview-control" aria-label="Preview Space BagelShop" hidden>Preview</button>
+            <span class="progress" aria-hidden="true"></span>
+          </div>
+          <p class="work-note">In our pinball bakery, skipping dialogue could make a customer miss their entrance. I fixed how the game handles a skip.</p>
+          <a class="example" href="space-bagelshop.html#dialogue">See the dialogue fix <span aria-hidden="true">→</span></a>
+        </article>
+        <article id="co-op">
+          <div class="headline"><h3><a href="so-hot.html">So Hot! <span aria-hidden="true">→</span></a></h3><span class="platform">PC</span></div>
+          <p class="credit">Solo Developer · Unity 6 &amp; FishNet</p>
+          <div class="reel">
+            <a class="media" href="so-hot.html" aria-label="Read about So Hot!">
+              <img src="assets/so-hot/party.png" alt="Four players passing a burning ember" class="cover">
+              <video class="preview" src="assets/previews/so-hot.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+            </a>
+            <button type="button" class="preview-control" aria-label="Preview So Hot!" hidden>Preview</button>
+            <span class="progress" aria-hidden="true"></span>
+          </div>
+          <p class="work-note">Up to four players pass a burning ember. The server uses the keypress timestamp to judge a catch, even if the packet arrives late.</p>
+          <a class="example" href="so-hot.html#catch">Try the catch timing <span aria-hidden="true">→</span></a>
+        </article>
+        <article id="word-eater">
+          <div class="headline"><h3><a href="word-eater.html">Word Eater <span aria-hidden="true">→</span></a></h3><span class="platform"><a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play ↗</a></span></div>
+          <p class="credit">Unity Developer &amp; Team Lead</p>
+          <div class="reel">
+            <a class="media phones" href="word-eater.html" aria-label="Read about Word Eater">
+              <span class="phone typing">
+                <img loading="lazy" src="assets/HangulInput.png" alt="Touch keyboard in Word Eater">
+                <video class="preview" src="assets/previews/word-eater.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+              </span>
+              <img loading="lazy" class="phone minigame" src="assets/Minigame.png" alt="Word Eater minigame">
+            </a>
+            <button type="button" class="preview-control" aria-label="Preview Word Eater" hidden>Preview</button>
+            <span class="progress" aria-hidden="true"></span>
+          </div>
+          <p class="work-note">Each letter is an item you can spend. I built a touch keyboard that reads Korean syllables from left to right, even if you finish the last one first.</p>
+          <a class="example" href="word-eater.html#keyboard">Build a word in five moves <span aria-hidden="true">→</span></a>
+        </article>
+        <article id="unopened-area">
+          <div class="headline"><h3><a href="unopened-area.html">Unopened Area <span aria-hidden="true">→</span></a></h3><span class="platform"><a href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer">Play on Unity ↗</a></span></div>
+          <p class="credit">Unity Developer</p>
+          <div class="reel">
+            <a class="media" href="unopened-area.html" aria-label="Read about Unopened Area">
+              <img src="assets/unopened-area/ward.webp" alt="A dark figure in a treatment room on camera 02" class="cover" loading="lazy">
+              <video class="preview" src="assets/previews/unopened-area.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+            </a>
+            <button type="button" class="preview-control" aria-label="Preview Unopened Area" hidden>Preview</button>
+            <span class="progress" aria-hidden="true"></span>
+          </div>
+          <p class="work-note">I built the first two night shifts. When the power comes back, my code restores the report timers and keeps previously locked controls disabled.</p>
+          <a class="example" href="unopened-area.html#blackout">See how I restore the shift <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="more" aria-labelledby="more">
+      <h2 id="more">More games</h2>
+      <article class="extra-game" id="byeoljubujeon" aria-labelledby="turtle-title">
+        <a class="media gameplay" href="https://www.youtube.com/watch?v=MuCqBMn8LFA" target="_blank" rel="noopener noreferrer" aria-label="Watch 신: 별주부전 gameplay on YouTube">
+          <img loading="lazy" class="cover" src="assets/Cover.png" width="1256" height="701" alt="A turtle surrounded by rabbits and incoming projectiles">
+          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay</span>
+        </a>
+        <div class="summary">
+          <div>
+            <h3 id="turtle-title"><span lang="ko">신: 별주부전</span> <small>2D action</small></h3>
+            <p class="job">Unity Developer &amp; Game Designer <span>Team of 3</span></p>
+          </div>
+          <p>The turtle has no attack button. To fight back, you block just as a rabbit strikes. I built the guard state machine and added a collision check so each projectile can only be reflected once.</p>
+          <ul><li>Unity 2D</li><li>NavMesh</li><li>Behavior trees</li></ul>
+        </div>
+        <details>
+          <summary>How enemies cross the river</summary>
+          <div class="game-note">
+            <img loading="lazy" src="assets/turtle-navmesh.png" width="625" height="386" alt="Unity scene with walkable areas in blue. Three bridges connect the two riverbanks.">
+            <div>
+              <p>The blue overlay shows the walkable areas I baked into a 2D NavMesh. When the turtle crosses the river, pursuing rabbits have to find one of the three bridges. I marked spawn zones separately from walkable tiles.</p>
+              <p>A behavior tree switches each enemy between patrol, pursuit, and attack based on its distance from the turtle. I adjusted individual movement speeds to keep enemies from piling up.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="extra-game" id="island-monkey" aria-labelledby="island-title">
+        <a class="media gameplay" href="https://www.youtube.com/watch?v=TIa208URg-k" target="_blank" rel="noopener noreferrer" aria-label="Watch the Island Monkey block puzzle demo on YouTube">
+          <img loading="lazy" class="cover" src="assets/IslandMonkeyCover.png" width="560" height="300" alt="Island Monkey title above a chain of floating islands">
+          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch puzzle demo</span>
+        </a>
+        <div class="summary">
+          <div>
+            <h3 id="island-title">Island Monkey</h3>
+            <p class="job">Unity Developer <span>Team of 6</span></p>
+          </div>
+          <p>I built the UI for a mobile tycoon game and a block puzzle. In the tycoon game, I used <span class="pattern-name">Model–View–Presenter</span> to keep the coin counter in sync with the player’s balance. Coins fly into the counter as the total ticks up.</p>
+          <ul><li>C#</li><li>Unity Localization</li><li>DOTween</li></ul>
+        </div>
+        <details>
+          <summary>Switching languages during play</summary>
+          <div class="game-note">
+            <img loading="lazy" src="assets/island-languages.jpg" width="489" height="394" alt="The same menu in Korean and English, including Shop, Sail, Build, and Fire Station">
+            <div>
+              <p>I connected Unity Localization to a shared spreadsheet so designers and translators could update the game text without editing C# code. I organized the text tables for reuse across both titles.</p>
+              <p>In this test menu, switching between Korean and English updates the labels and related assets while the game is running.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+    </section>
       <section class="stack" id="stack" aria-labelledby="tech-title">
-        <div class="stack-heading"><h2 id="tech-title">Tech stack</h2></div>
+        <div class="title"><h2 id="tech-title">Tech stack</h2></div>
+        <div class="skill-grid">
         <details name="skills">
           <summary>
-            <span class="category">Engine</span>
-            <span class="tools"><b><img src="assets/unity.svg" alt="" width="22" height="22">Unity</b></span>
+            <span class="category">Engine &amp; libraries</span>
+            <span class="tools"><b><img src="assets/unity.svg" alt="" width="22" height="22">Unity</b><b>FishNet</b><b>DOTween</b><b>Addressables</b></span>
           </summary>
           <p>I use Unity and Addressables for 2D and 3D games. I animated currency changes with DOTween in <a href="#island-monkey">Island Monkey</a> and used FishNet to sync a shared ember across four players in <a href="#co-op">So Hot!</a>.</p>
         </details>
@@ -55,7 +176,7 @@
             <span class="category">Programming languages</span>
             <span class="tools"><b><img src="assets/csharp.svg" alt="" width="22" height="22">C#</b><b><img src="assets/cplusplus.svg" alt="" width="22" height="22">C++</b><b><img src="assets/python.svg" alt="" width="22" height="22">Python</b><b><img src="assets/lua.svg" alt="" width="22" height="22">Lua</b></span>
           </summary>
-          <p>C# is my primary language in Unity. For <a href="#word-eater">Word Eater</a>, I wrote the C# logic that turns movable Korean letters into syllables. Our Python service scores each guess against a hidden word.</p>
+          <p>C# is my primary language in Unity. For <a href="#word-eater">Word Eater</a>, I wrote the C# logic that turns movable Korean letters into syllables. A teammate’s Python service scores each guess against a hidden word.</p>
         </details>
         <details name="skills">
           <summary>
@@ -69,35 +190,35 @@
             <span class="category">AI tools</span>
             <span class="tools"><b><img src="assets/chatgpt.svg" alt="" width="22" height="22">ChatGPT</b><b><img src="assets/gemini.svg" alt="" width="22" height="22">Gemini</b><b><img src="assets/claude.svg" alt="" width="22" height="22">Claude</b></span>
           </summary>
-          <p>I use these tools to explore game ideas, research technical questions, prototype features, review code, and debug issues.</p>
+          <p>I use these tools for prototyping, code review and debugging.</p>
         </details>
+        </div>
       </section>
-    </section>
     <section id="about" aria-labelledby="about-title">
       <div class="title"><h2 id="about-title">About me</h2></div>
       <div class="bio">
         <div class="portrait">
-          <img src="assets/Kyle-Chang.webp" alt="Kyle Chang" width="1837" height="2102" decoding="async">
+          <img src="assets/Kyle-Chang.webp" alt="Kyle Chang" loading="lazy" width="1837" height="2102" decoding="async">
         </div>
         <div class="identity">
           <div>
-            <h3>Kyle Chang<span>.</span></h3>
+            <h3>Kyle Chang</h3>
             <p>Seoul, South Korea</p>
           </div>
           <div class="profile-links">
-            <a class="mobile-resume" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
-            <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Dev blog <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
+            <a class="mobile-resume" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+            <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
           </div>
         </div>
         <div class="story">
-          <p>I was studying web and mobile development when a friend recommended a game development course. In late 2024, I started making games in Unity.</p>
-          <p>Since then, I’ve built mobile games at 111% and LUS. Today I lead an eight-person team as product owner and build the gameplay systems, UI, and dialogue for Space BagelShop.</p>
+          <p>I started making games in late 2024, when a friend recommended a Unity course. I was studying web and mobile development at Hansung University at the time.</p>
+          <p>One detail I worked on in So Hot! was <a href="so-hot.html#throw">where to put the ember’s shadow</a>. I draw it on the water as it crosses a river. Putting it on the riverbed would make the throw look too high to catch.</p>
         </div>
         <div class="background">
           <section class="education" aria-labelledby="education-title">
             <h3 id="education-title" class="mono">Education</h3>
-            <p><strong>Hansung University</strong></p>
-            <p>Department of Computer Engineering</p>
+            <p class="university"><strong>Hansung University</strong> <span>Expected <time datetime="2027-02">Feb 2027</time></span></p>
+            <p>Computer Engineering</p><p class="tracks">Mobile Software and Web Engineering tracks</p>
             <p class="bootcamp"><strong>LIKELION</strong> <span><time datetime="2024-09">Sep 2024</time> – <time datetime="2025-03">Mar 2025</time></span></p>
             <p>Unity Game Development Bootcamp</p>
           </section>
@@ -114,20 +235,20 @@
         <h3 id="experience-title">Experience</h3>
         <div class="profile-entry">
           <h4>111%</h4>
-          <p>Game Client Programmer Intern <span>Built two mobile game prototypes.</span></p>
-          <time class="mono" datetime="2025">2025</time>
+          <p>Game Client Programmer Intern <span>Built and presented mobile prototypes for a rhythm game and a casual side-scrolling combat game.</span></p>
+          <span class="period-range mono">Sep–Dec 2025</span>
         </div>
         <div class="profile-entry">
           <h4>LUS</h4>
-          <p>Game Client Programmer Intern <span>Developed two games for Apps in Toss.</span></p>
-          <time class="mono" datetime="2025">2025</time>
+          <p>Game Client Programmer Intern <span>Led feature development for two games and integrated both with Apps in Toss.</span></p>
+          <span class="period-range mono">Jul–Aug 2025</span>
         </div>
       </section>
       <section class="profile-list" id="activities" aria-labelledby="activities-title">
-        <h3 id="activities-title">Leadership &amp; Activities</h3>
+        <h3 id="activities-title">Leadership &amp; activities</h3>
         <div class="profile-entry">
           <h4>Hoegi-dong Makgeolli</h4>
-          <p>Product Owner &amp; Unity Developer <span>Lead the club’s eight-person team.</span></p>
+          <p>Product Owner &amp; Unity Developer <span>Coordinate the eight-person Space BagelShop team.</span></p>
           <time class="mono" datetime="2026-03">2026–Present</time>
         </div>
         <div class="profile-entry">
@@ -145,7 +266,7 @@
         <h3 id="award-title">Awards &amp; recognition</h3>
         <div class="profile-entry honor-row" id="better-ground">
           <h4>Judges’ Award</h4>
-          <a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
+          <p><a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a> <span>Game Concept (Space BagelShop)</span></p>
           <time class="mono" datetime="2026-11">2026</time>
         </div>
         <div class="profile-entry honor-row">
@@ -160,159 +281,14 @@
         </div>
       </section>
     </section>
-    <section id="games">
-      <div class="title games-heading">
-        <h2>Selected games</h2>
-        <svg class="elastic" aria-hidden="true" viewBox="0 0 600 42" preserveAspectRatio="none">
-          <path d="M0 21 H600" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
-        </svg>
-        <span class="mono tally">06 projects</span>
-      </div>
-      <article class="featured" id="space-bagelshop">
-        <div class="reel">
-          <a href="https://youtu.be/cVwtv_O5IuQ" target="_blank" rel="noopener noreferrer" class="media" aria-label="Watch the Space BagelShop trailer, 59 seconds">
-            <img src="assets/Trailer59Seconds.png" alt="Space BagelShop title screen" class="cover">
-            <video class="preview" src="assets/previews/space-bagelshop.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
-            <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch trailer <small>0:59</small></span>
-          </a>
-          <button type="button" class="preview-control" aria-label="Preview Space BagelShop" hidden>Preview</button>
-          <span class="progress" aria-hidden="true"></span>
-        </div>
-        <div class="summary">
-          <div>
-            <div class="project-meta mono">Physics puzzle &nbsp;·&nbsp; Team of 8</div>
-            <h3><a href="space-bagelshop.html">Space BagelShop</a></h3>
-            <p class="job">Unity Developer &amp; Product Owner</p>
-          </div>
-          <div class="description">
-            <p>Bake bagels in a pinball oven and sell them to alien customers. I built the daily game loop, UI, and dialogue system. I also lead the team as we redesign how players take and fill orders.</p>
-            <p class="release">PC · In development for STOVE and Steam</p>
-          </div>
-          <a class="project-link" href="space-bagelshop.html">View project <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="featured solo" id="co-op">
-        <div class="reel">
-          <a href="so-hot.html" class="media" aria-label="Explore So Hot! and watch the gameplay reel">
-            <img src="assets/so-hot/camp.jpg" alt="So Hot! title screen at the mountain camp" class="cover" loading="lazy">
-            <video class="preview" src="assets/previews/so-hot.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
-            <span class="play">Gameplay &amp; project notes <span aria-hidden="true">→</span></span>
-          </a>
-          <button type="button" class="preview-control" aria-label="Preview So Hot!" hidden>Preview</button>
-          <span class="progress" aria-hidden="true"></span>
-        </div>
-        <div class="summary">
-          <div>
-            <div class="project-meta mono">3D co-op &nbsp;·&nbsp; 1–4 players</div>
-            <h3><a href="so-hot.html">So Hot!</a></h3>
-            <p class="job">Solo Developer</p>
-          </div>
-          <div class="description">
-            <p>Pass a burning ember up a mountain before it scorches your hands. I rebuilt the game in Unity 6, using FishNet to judge catches on the server and bring the whole party back when the flame dies.</p>
-            <p class="release">PC · In development</p>
-          </div>
-          <a class="project-link" href="so-hot.html">View project <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <div class="pair">
-        <article id="word-eater">
-          <div class="reel">
-            <a href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer" class="media phones" aria-label="Watch Word Eater gameplay">
-              <span class="phone typing">
-                <img src="assets/HangulInput.png" alt="Touch keyboard in Word Eater">
-                <video class="preview" src="assets/previews/word-eater.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
-              </span>
-              <img class="phone minigame" src="assets/Minigame.png" alt="Word Eater minigame">
-              <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay</span>
-            </a>
-            <button type="button" class="preview-control" aria-label="Preview Word Eater" hidden>Preview</button>
-            <span class="progress" aria-hidden="true"></span>
-          </div>
-          <div class="summary">
-            <div><h3><a href="word-eater.html">Word Eater</a></h3><p class="job">Unity Developer &amp; Team Lead</p></div>
-            <p>Players feed a digital pet by guessing a hidden word. I built the touch keyboard that snaps Korean letters into syllables and the mini-games that replenish the letter supply.</p>
-            <ul><li>Android</li><li>Touch input</li><li>Hangul composition</li></ul>
-            <a class="project-link" href="word-eater.html" aria-label="View project, Word Eater">View project <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        <article id="unopened-area">
-          <div class="reel">
-            <a href="https://www.youtube.com/watch?v=5OqhssC3a-w" target="_blank" rel="noopener noreferrer" class="media" aria-label="Watch Unopened Area gameplay">
-              <img src="assets/UnopenedAreaVideo.png" alt="Unopened Area title screen" class="cover">
-              <video class="preview" src="assets/previews/unopened-area.mp4" preload="none" muted playsinline disablepictureinpicture aria-hidden="true"></video>
-              <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay</span>
-            </a>
-            <button type="button" class="preview-control" aria-label="Preview Unopened Area" hidden>Preview</button>
-            <span class="progress" aria-hidden="true"></span>
-          </div>
-          <div class="summary">
-            <div><h3><a href="unopened-area.html">Unopened Area</a></h3><p class="job">Unity Developer</p></div>
-            <p>Spot and report changes across security cameras. I built the first two shifts, including anomaly reports, power outages, and the rules that stop camera effects when a shift fails.</p>
-            <ul><li>WebGL</li><li>Event scheduling</li><li>State management</li></ul>
-            <a class="project-link" href="unopened-area.html" aria-label="View project, Unopened Area">View project <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-      </div>
-    </section>
-    <section class="more" aria-labelledby="more">
-      <h2 id="more">More games</h2>
-      <article class="extra-game" id="byeoljubujeon" aria-labelledby="turtle-title">
-        <a class="media gameplay" href="https://www.youtube.com/watch?v=MuCqBMn8LFA" target="_blank" rel="noopener noreferrer" aria-label="Watch 신: 별주부전 gameplay on YouTube">
-          <img class="cover" src="assets/Cover.png" width="1256" height="701" alt="A turtle surrounded by rabbits and incoming projectiles">
-          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay</span>
-        </a>
-        <div class="summary">
-          <div>
-            <h3 id="turtle-title" lang="ko">신: 별주부전</h3>
-            <p class="job">Unity Developer &amp; Game Designer <span>Team of 3</span></p>
-          </div>
-          <p>The turtle has no attack button. To fight back, you block just as a rabbit strikes. I built the guard state machine and added a collision check so each projectile can only be reflected once.</p>
-          <ul><li>Unity 2D</li><li>NavMesh</li><li>Behavior trees</li></ul>
-        </div>
-        <details>
-          <summary>How enemies cross the river</summary>
-          <div class="game-note">
-            <img src="assets/turtle-navmesh.png" width="625" height="386" alt="Unity scene with walkable areas in blue. Three bridges connect the two riverbanks.">
-            <div>
-              <p>The blue overlay shows the walkable areas I baked into a 2D NavMesh. When the turtle crosses the river, pursuing rabbits have to find one of the three bridges. I marked spawn zones separately from walkable tiles.</p>
-              <p>A behavior tree switches each enemy between patrol, pursuit, and attack based on its distance from the turtle. I adjusted individual movement speeds to keep enemies from piling up.</p>
-            </div>
-          </div>
-        </details>
-      </article>
-      <article class="extra-game" id="island-monkey" aria-labelledby="island-title">
-        <a class="media gameplay" href="https://www.youtube.com/watch?v=TIa208URg-k" target="_blank" rel="noopener noreferrer" aria-label="Watch the Island Monkey block puzzle demo on YouTube">
-          <img class="cover" src="assets/IslandMonkeyCover.png" width="560" height="300" alt="Island Monkey title above a chain of floating islands">
-          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch puzzle demo</span>
-        </a>
-        <div class="summary">
-          <div>
-            <h3 id="island-title">Island Monkey</h3>
-            <p class="job">Unity Developer <span>Team of 6</span></p>
-          </div>
-          <p>I built the UI for a mobile tycoon game and a block puzzle. In the tycoon game, I used <span class="pattern-name">Model–View–Presenter</span> to keep the coin counter in sync with the player’s balance. Coins fly into the counter as the total ticks up.</p>
-          <ul><li>C#</li><li>Unity Localization</li><li>DOTween</li></ul>
-        </div>
-        <details>
-          <summary>Switching languages during play</summary>
-          <div class="game-note">
-            <img src="assets/island-languages.jpg" width="489" height="394" alt="The same menu in Korean and English, including Shop, Sail, Build, and Fire Station">
-            <div>
-              <p>I connected Unity Localization to a shared spreadsheet so designers and translators could update the game text without editing C# code. I organized the text tables for reuse across both titles.</p>
-              <p>In this test menu, switching between Korean and English updates the labels and related assets while the game is running.</p>
-            </div>
-          </div>
-        </details>
-      </article>
-    </section>
   </main>
   <footer id="contact" aria-labelledby="contact-title">
     <div class="wrap reach">
-      <h2 id="contact-title">Get in touch<span>.</span></h2>
+      <h2 id="contact-title">Get in touch</h2>
       <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
       <nav class="profiles" aria-label="Public profiles">
         <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
-        <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
       </nav>
     </div>
   </footer>

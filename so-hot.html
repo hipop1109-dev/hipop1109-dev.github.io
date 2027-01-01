@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>So Hot! · Kyle Chang</title>
   <meta name="description" content="Kyle Chang’s solo rebuild of So Hot!, a Unity 6 co-op game. See how FishNet handles throws, catch timing, and team respawns.">
@@ -17,8 +18,8 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=2bfcf772">
-  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="style.css?v=5db6a3d1">
+  <link rel="stylesheet" href="case.css?v=86e5859e">
   <link rel="stylesheet" href="so-hot.css">
   <script defer src="case.js"></script>
   <script defer src="so-hot.js"></script>
@@ -27,10 +28,10 @@
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
-      <a href="index.html#games">Games</a>
-      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
@@ -40,7 +41,7 @@
       <div class="lede">
         <p class="mono eyebrow">PC &nbsp; / &nbsp; 3D co-op &nbsp; / &nbsp; In development</p>
         <h1 id="project-title">So Hot<span>!</span></h1>
-        <p>One ember. Up to four players. Get it to the mountaintop before it goes out. Hold it too long and your character flings it out of their hands.</p>
+        <p>Up to four players share one burning ember on the way up a mountain. I rebuilt the game solo in Unity 6, with the server deciding who caught each throw.</p>
         <a class="trailer" href="#timing">Try the catch timing <span aria-hidden="true">↓</span></a>
       </div>
       <div class="film highlights">
@@ -67,11 +68,11 @@
       <div class="article">
         <section id="role" aria-labelledby="role-title">
           <h2 id="role-title">What I rebuilt on my own</h2>
-          <p>In 2025, I led a five-person team on the original game. When I rebuilt it, I wanted to give players a reason to pass the ember even when they could run ahead on their own.</p>
+          <p>I led the five-person team that made the original game in 2025. For the solo rebuild, I wanted players to have a reason to pass the ember even when they could run ahead on their own.</p>
           <p>For this version, I built the third-person controls, character animations, mountain course, lobby, and networking. In co-op, one player has to throw the ember across a river and another has to catch it in midair. Picking it up on the far bank doesn’t count.</p>
         </section>
         <section id="throw" aria-labelledby="throw-title">
-          <p class="mono eyebrow">01 &nbsp; / &nbsp; Throwing</p>
+          <p class="mono eyebrow">Throwing</p>
           <h2 id="throw-title">How much of the arc should I show?</h2>
           <p>When the guide drew the entire arc, the thrower could see exactly where to aim. I wanted both players to judge the distance. I kept the physics intact and changed what the guide reveals.</p>
           <p>The preview runs the same flight simulation as the throw, up to the first collision or water contact. The dots fade out by the time the ember would reach 55% of its predicted flight time.</p>
@@ -96,9 +97,9 @@
           </figure>
         </section>
         <section id="catch" aria-labelledby="catch-title">
-          <p class="mono eyebrow">02 &nbsp; / &nbsp; Catch timing</p>
+          <p class="mono eyebrow">Catch timing</p>
           <h2 id="catch-title">Did the player press the key in time?</h2>
-          <p>A guest can press E at the right moment and still have the message reach the host late. I send the input timestamp through FishNet. The server allows up to 240 ms of backdating, then compares the input to the predicted arrival of the ember.</p>
+          <p>A player can press E on time and still have the message reach the host late. I send the time of the keypress through FishNet. The server can look back up to 240 ms, then checks that timestamp against the ember’s predicted arrival.</p>
           <figure id="timing" class="timing">
             <figcaption>
               <label for="offset">Catch timing</label>
@@ -113,12 +114,12 @@
               <span><b id="judgement">Precise catch</b><small id="delta">35 ms early</small></span>
               <span><b id="fuel">40% → 55%</b><small>Ember strength</small></span>
             </output>
-            <p id="rules">In the game, press E from 130 ms early to 100 ms late. A regular catch restores 8 percentage points. Land within 45 ms of arrival and it restores 15.</p>
+            <p id="rules">A standing catch counts from 130 ms early to 100 ms late. It restores 8 percentage points, or 15 if you press within 45 ms of arrival. The slider isolates catch timing. It doesn’t simulate network delay.</p>
           </figure>
           <p>I checked the three outcomes with the ember at 40% strength. A regular catch brought it to 48%, a precise catch to 55%, and a diving catch to about 65%.</p>
         </section>
         <section id="hearth" aria-labelledby="hearth-title">
-          <p class="mono eyebrow">03 &nbsp; / &nbsp; Team respawn</p>
+          <p class="mono eyebrow">Team respawn</p>
           <h2 id="hearth-title">One checkpoint for the whole party</h2>
           <p>The server tracks the ember’s heat, remaining strength, flight state, and last lit hearth. When it goes out, the screen fades and the server moves each player to a spot around the hearth based on their lobby seat. The run timer keeps going.</p>
           <figure class="dialogue-shot">
@@ -128,7 +129,7 @@
                 <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch both respawns<small>0:06</small></span>
               </button>
             </div>
-            <figcaption>Four clients on one PC. The first failure returns everyone to the start. After the next checkpoint, all four reappear at the island hearth.</figcaption>
+            <figcaption>I ran four clients on one PC. The first failure sent everyone back to the start. After I lit the next checkpoint, all four players respawned at the island hearth.</figcaption>
           </figure>
           <div class="feedback">
             <p>I also tested the lobby with all four players choosing the same character. The host kept seat one even when choosing last. When one player switched characters, each client showed the change in the same seat.</p>
@@ -141,15 +142,13 @@
   </main>
   <footer id="contact" aria-labelledby="contact-title">
     <div class="wrap reach">
-      <h2 id="contact-title">Get in touch<span>.</span></h2>
+      <h2 id="contact-title">Get in touch</h2>
       <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
       <nav class="profiles" aria-label="Public profiles">
         <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
-        <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
       </nav>
     </div>
   </footer>
 </body>
 </html>
-
-

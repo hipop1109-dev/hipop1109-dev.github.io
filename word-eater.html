@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Word Eater · Kyle Chang</title>
   <meta name="description" content="Kyle Chang’s work on Word Eater, an Android word puzzle. Step through Hangul input, similarity feedback, and seven timed mini-games.">
@@ -17,8 +18,8 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=2bfcf772">
-  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="style.css?v=5db6a3d1">
+  <link rel="stylesheet" href="case.css?v=86e5859e">
   <link rel="stylesheet" href="project-notes.css">
   <script defer src="case.js"></script>
 </head>
@@ -26,10 +27,10 @@
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
-      <a href="index.html#games">Games</a>
-      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
@@ -38,8 +39,8 @@
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
         <p class="mono eyebrow">Android &nbsp; / &nbsp; Word puzzle</p>
-        <h1 id="project-title">Word<br><span class="gap"> </span>Eater<span>.</span></h1>
-        <p>A tiny creature lives inside a discarded phone. Feed it by guessing a hidden Korean word. If you run out of letters, win more in mini-games.</p>
+        <h1 id="project-title">Word<br><span class="gap"> </span>Eater</h1>
+        <p>Guess the hidden Korean word to feed a pet. I built the drag-and-drop Hangul keyboard and seven mini-games that let players earn more letters.</p>
         <div class="play-links">
           <a class="trailer" href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
           <a class="trailer" href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer">Full gameplay <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
@@ -81,7 +82,7 @@
           <p>Each letter is an item the player can spend. That made the keyboard part of the puzzle. Players needed to pick up a letter, try it in different places, and see exactly what they were about to submit.</p>
         </section>
         <section id="keyboard" aria-labelledby="keys-title">
-          <p class="mono eyebrow">01 &nbsp; / &nbsp; Touch input</p>
+          <p class="mono eyebrow">Touch input</p>
           <h2 id="keys-title">Five letters, two syllable blocks</h2>
           <p>In Hangul, the Korean writing system, letters sit beside or below one another inside a syllable. I gave each block snap points for vowels and a final consonant. When a letter lands, the block checks which combinations are legal and updates the character.</p>
           <figure class="composition" data-sequence>
@@ -112,21 +113,22 @@
           </figure>
         </section>
         <section id="guess" aria-labelledby="guess-title">
-          <p class="mono eyebrow">02 &nbsp; / &nbsp; Submission</p>
+          <p class="mono eyebrow">Submission</p>
           <h2 id="guess-title">Reading the board in the right order</h2>
           <div class="feedback score-example">
             <div>
-              <p>Players can build the last syllable first. I collect the blocks inside the submission area, check for loose letters and incomplete blocks, then sort the blocks by their horizontal position. Only a complete guess goes to the scoring service.</p>
-              <p>Our Python service compares the guess with the hidden word. The score tells the player how close the meanings are, so even a wrong guess gives them a clue.</p>
+              <p>You can finish the second syllable before the first. I reject guesses that contain a loose letter or an incomplete block, then sort the blocks by their horizontal position in the submission area. Only a complete word goes to the scoring service.</p>
+              <p>A teammate built the Python service that scores how close the two words are in meaning. Even a wrong guess gives the player a clue.</p>
             </div>
             <figure>
               <img src="assets/word-eater/score.webp" alt="The phone displays a similarity score of 11%." loading="lazy">
               <figcaption>The guess <span lang="ko">워드</span> scored 11% in this round.</figcaption>
             </figure>
           </div>
+          <div class="sources" role="group" aria-label="Source in the team repository"><span>Team code on GitHub</span><a href="https://github.com/Yj621/Word_Eater/blob/c76a296b87a0ac3ac76fefe33aca78d73690d638/Assets/02.%20Scripts/KeyBoard/HangulCompose.cs#L98-L128" class="sample" target="_blank" rel="noopener noreferrer">Compose a syllable <img width="10" height="10" alt="" src="assets/ArrowUpRight.svg"></a><a href="https://github.com/Yj621/Word_Eater/blob/c76a296b87a0ac3ac76fefe33aca78d73690d638/Assets/02.%20Scripts/KeyBoard/KeyBoardManager.cs#L341-L410" class="sample" target="_blank" rel="noopener noreferrer">Validate a guess <img width="10" height="10" alt="" src="assets/ArrowUpRight.svg"></a></div>
         </section>
         <section id="mini-games" aria-labelledby="mini-title">
-          <p class="mono eyebrow">03 &nbsp; / &nbsp; Mini-games</p>
+          <p class="mono eyebrow">Mini-games</p>
           <h2 id="mini-title">Seven challenges refill the keyboard</h2>
           <p>I gave each mini-game its own input rules. A shared controller runs the timer, counts clears, and picks the next challenge. When time runs out, it uses the clear count to award random letters for the next guess.</p>
           <figure class="mini-strip">
@@ -142,15 +144,13 @@
   </main>
   <footer id="contact" aria-labelledby="contact-title">
     <div class="wrap reach">
-      <h2 id="contact-title">Get in touch<span>.</span></h2>
+      <h2 id="contact-title">Get in touch</h2>
       <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
       <nav class="profiles" aria-label="Public profiles">
         <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
-        <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
       </nav>
     </div>
   </footer>
 </body>
 </html>
-
-

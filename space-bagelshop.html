@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Space BagelShop · Kyle Chang</title>
   <meta name="description" content="Kyle Chang’s work as Unity developer and product owner on Space BagelShop. Explore the sales redesign, dialogue system and physics feedback.">
@@ -17,18 +18,18 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=22591ee5">
-  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="style.css?v=5db6a3d1">
+  <link rel="stylesheet" href="case.css?v=86e5859e">
   <script defer src="case.js"></script>
 </head>
 <body class="case" id="top">
   <header class="wrap bar">
     <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
       <a class="jump-about" href="index.html#about">About</a>
       <a class="jump-jobs" href="index.html#experience">Experience</a>
-      <a href="index.html#games">Games</a>
-      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
@@ -36,13 +37,13 @@
     <a class="back" href="index.html#space-bagelshop"><span aria-hidden="true">←</span> All games</a>
     <section class="opening" aria-labelledby="project-title">
       <div class="lede">
-        <p class="mono eyebrow">PC &nbsp; / &nbsp; Physics puzzle &nbsp; / &nbsp; In development</p>
-        <h1 id="project-title">Space<br><span class="gap"> </span>BagelShop<span>.</span></h1>
-        <p>After a crash landing, bake bagels in a pinball oven, fill orders, and collect fuel to reach the next planet.</p>
+        <p class="mono eyebrow">PC &nbsp; / &nbsp; In development for STOVE and Steam</p>
+        <h1 id="project-title">Space<br><span class="gap"> </span>BagelShop</h1>
+        <p>Players bake bagels in a pinball oven and sell them to aliens. I built the daily loop, dialogue system and shop UI in Unity.</p>
         <a class="trailer" href="https://youtu.be/cVwtv_O5IuQ" rel="noopener noreferrer" target="_blank">Watch the full trailer <span>0:59</span><img src="assets/ArrowUpRight.svg" width="12" height="12" alt=""></a>
       </div>
       <div class="film">
-        <video playsinline muted controls preload="none" poster="assets/Trailer59Seconds.png" aria-label="Silent gameplay clip showing bagels bouncing, merging and filling an order" src="assets/bagel/gameplay.mp4"></video>
+        <video playsinline muted controls preload="none" poster="assets/bagel/oven.webp" aria-label="Silent gameplay clip showing bagels bouncing, merging and filling an order" src="assets/bagel/gameplay.mp4"></video>
         <button type="button" class="play-clip" hidden>
           <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:05</small></span>
         </button>
@@ -58,19 +59,36 @@
       <nav class="contents" aria-label="Project sections">
         <span class="mono">On this page</span>
         <a href="#role">My role</a>
+        <a href="#dialogue">Dialogue skips</a>
         <a href="#shop">Shop flow</a>
-        <a href="#dialogue">Dialogue</a>
         <a href="#physics">Game feel</a>
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">Building the client and leading the team</h2>
-          <p>I built the daily gameplay loop, from the opening conversation to the end-of-day earnings screen. I implemented the team’s UI designs in Unity and built an editor tool that checks skill data before import. I worked with other programmers on elastic lines, physics, customers, and skills.</p>
-          <p>We started with three programmers, two artists, and a game designer. Another designer and programmer joined in September 2026. As product owner, I coordinate schedules and divide work so teammates can build connected features in parallel.</p>
-          <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University · Judges’ Award, 2026, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University · Judges’ Award, 2026 <span aria-hidden="true">↗</span></a>
+          <h2 id="role-title">Building the shop in Unity</h2>
+          <p>Our artists and designers laid out the screens. I implemented them in Unity and built the daily loop from the first conversation to the sales tally. I also wrote an editor tool to check skill data before import. The other programmers and I shared work on elastic lines, physics, customers and skills.</p>
+          <p>As product owner, I split work across the team. For the new sales screen, a teammate is building the order cards while I handle the connection to the mission system.</p>
+          <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University · Judges’ Award for Game Concept, 2026 <span aria-hidden="true">↗</span></a>
+        </section>
+        <section id="dialogue" aria-labelledby="dialogue-title">
+          <p class="mono eyebrow">Dialogue</p>
+          <h2 id="dialogue-title">Skipping a scene left the wrong customer at the counter</h2>
+          <p>Some customers walk in halfway through a scene. If you pressed Skip before an entrance, the dialogue ended but the customer never appeared.</p>
+          <figure class="dialogue-shot">
+            <div class="film">
+              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Silent clip of Walter reacting while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
+              <button type="button" class="play-clip" hidden>
+                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch the scene<small>0:05</small></span>
+              </button>
+            </div>
+            <figcaption>When Silver speaks, a cue triggers Walter’s reaction on the right.</figcaption>
+          </figure>
+          <p>I separated spoken lines, pauses and character cues. Pressing Skip now applies the scene’s final character state immediately.</p>
+          <h3>What I checked</h3>
+          <p>Skipping before the entrance and watching the whole scene now leave the same customers at the counter. The lineup also stays the same after leaving the shop and coming back.</p>
         </section>
         <section id="shop" aria-labelledby="shop-title">
-          <p class="mono eyebrow">01 &nbsp; / &nbsp; Shop flow</p>
+          <p class="mono eyebrow">Shop flow</p>
           <h2 id="shop-title">Giving players time to sell</h2>
           <p>Playtesters told us it was hard to know where to look. They had to aim a shot, read orders, and track the cooling rack while bagels were still falling.</p>
           <figure class="board">
@@ -93,25 +111,10 @@
             </figcaption>
           </figure>
           <h3>What we’re changing</h3>
-          <p>We’re moving sales to a separate screen after baking. A teammate is building the order cards. I built the connection to the mission system so each card can show the required bagel, minimum grade, quantity, and reward. A successful delivery updates mission progress.</p>
-        </section>
-        <section id="dialogue" aria-labelledby="dialogue-title">
-          <p class="mono eyebrow">02 &nbsp; / &nbsp; Dialogue</p>
-          <h2 id="dialogue-title">Skipping a scene left the wrong customer at the counter</h2>
-          <p>Some customers arrive halfway through a conversation. Skipping early used to leave whoever was visible at that moment in the shop. Watching the whole scene could leave someone else.</p>
-          <figure class="dialogue-shot">
-            <div class="film">
-              <video playsinline muted controls preload="none" poster="assets/bagel/dialogue.webp" aria-label="Silent clip of Walter reacting while Silver talks at the counter" src="assets/bagel/dialogue.mp4"></video>
-              <button type="button" class="play-clip" hidden>
-                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch the scene<small>0:05</small></span>
-              </button>
-            </div>
-            <figcaption>When Silver speaks, a cue triggers Walter’s reaction on the right.</figcaption>
-          </figure>
-          <p>I split each scene into dialogue, pauses, and character cues. Now, skipping applies the scene’s final character state immediately. The same customers stay at the counter either way, even after the player leaves the shop screen and comes back.</p>
+          <p>We’re moving sales to a separate screen after baking. I connected each card to the mission data for the required bagel, minimum grade, quantity and reward. A successful delivery updates mission progress.</p>
         </section>
         <section id="physics" aria-labelledby="physics-title">
-          <p class="mono eyebrow">03 &nbsp; / &nbsp; Game feel</p>
+          <p class="mono eyebrow">Game feel</p>
           <h2 id="physics-title">Making butter feel different from metal</h2>
           <div class="feedback">
             <div>
@@ -130,11 +133,11 @@
   </main>
   <footer id="contact" aria-labelledby="contact-title">
     <div class="wrap reach">
-      <h2 id="contact-title">Get in touch<span>.</span></h2>
+      <h2 id="contact-title">Get in touch</h2>
       <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
       <nav class="profiles" aria-label="Public profiles">
         <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
-        <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
       </nav>
     </div>
   </footer>

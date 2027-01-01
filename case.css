@@ -17,7 +17,7 @@
 .film{position:relative;isolation:isolate;border-radius:18px;aspect-ratio:16/9;overflow:hidden;background:#0c1425}
 .film video,.film .play-clip{display:block;position:absolute;inset:0;width:100%;height:100%}
 .film video{object-fit:cover}
-.film .play-clip{display:flex;align-items:flex-end;padding:clamp(15px,2vw,28px);background:linear-gradient(transparent 60%,#0009),url("assets/Trailer59Seconds.png") center/cover;color:white}
+.film .play-clip{display:flex;align-items:flex-end;padding:clamp(15px,2vw,28px);background:linear-gradient(transparent 60%,#0009),url("assets/bagel/oven.webp") center/cover;color:white}
 .film .play-clip:focus-visible{outline-offset:-5px;outline-color:white;border-radius:inherit}
 .film .play-icon{transition:transform .18s}
 .film .play-clip:hover .play-icon{transform:scale(1.08)}
