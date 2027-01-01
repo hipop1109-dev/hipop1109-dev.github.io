@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  const korean = document.documentElement.lang === 'ko';
 
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const pointer = window.matchMedia('(hover: hover) and (pointer: fine)');
@@ -15,7 +16,7 @@
     current = null;
     clip.pause();
     reel.classList.remove('is-playing');
-    button.textContent = 'Preview';
+    button.textContent = korean ? '미리보기' : 'Preview';
     button.setAttribute('aria-label', label);
     progress.style.transform = '';
   }
@@ -37,8 +38,8 @@
       await clip.play();
       if (current !== request) return;
       reel.classList.add('is-playing');
-      button.textContent = 'Stop';
-      button.setAttribute('aria-label', label.replace('Preview', 'Stop preview of'));
+      button.textContent = korean ? '정지' : 'Stop';
+      button.setAttribute('aria-label', korean ? label + ' 정지' : label.replace('Preview', 'Stop preview of'));
       if (!motion.matches) updateProgress();
     } catch (error) {
       if (error.name === 'NotAllowedError') reel.classList.remove('hover-preview');

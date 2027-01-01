@@ -1,0 +1,55 @@
+/* Language navigation is shared by the project pages and the web résumé. */
+.language { display:inline-flex; align-items:center; gap:.45em; line-height:1; font:600 14px/1.2 Arial,sans-serif; white-space:nowrap; letter-spacing:.01em; }
+.language a { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 4px; color:inherit; text-underline-offset:4px; }
+.language a:hover { text-decoration:underline; }
+.language [aria-current] { color:var(--copper,#91512e); }
+.language .separator { opacity:.35; font-weight:400; }
+nav.screen .language { margin:0 .5rem 0 auto; }
+@media(max-width:990px) {
+  .bar nav {gap:clamp(12px,2.25vw,21px)}
+}
+@media(max-width:720px) {
+  .language [aria-current],.language .separator {display:none}
+  .language a {min-width:30px;padding:0 2px}
+  .bar nav {gap:clamp(8px,2vw,13px)}
+}
+@media(max-width:580px){.bar .jump-about{display:none}}
+@media(max-width:400px){
+  .bar .brand{font-size:20px}
+  .bar nav{font-size:13px;gap:8px}
+  .bar nav .resume-link img{display:none}
+  .language {font-size:13px}
+  nav.screen{font-size:13px}
+}
+@media(max-width:350px){
+  .bar .brand{font-size:18px}
+  .bar nav{gap:6px}
+  .bar .contact{width:33px}
+  nav.screen a.download{padding:9px}
+}
+@media print{.language{display:none}}
+
+@font-face{font-family:KCHangul;src:url("assets/kc-hangul.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+html:lang(ko){--kr:KCHangul,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+html:lang(ko) body,html:lang(ko) :is(h1,h2,h3,h4,.brand,button,.mono,summary,.category,dt,dd,.platform,.pill,figcaption,.title,.date,.role,.play,.choices button,.eyebrow){font-family:var(--kr)}
+html:lang(ko) :is(p,li,dd){letter-spacing:-.012em}
+html:lang(ko) :is(p,li){text-wrap:pretty}
+html:lang(ko) :is(h1,h2,h3,h4){letter-spacing:-.038em;text-wrap:balance}
+html:lang(ko) .intro #role{font-size:min(5.13vw,74px);line-height:1.14;letter-spacing:-.047em}
+html:lang(ko) .hero .intro p{max-width:26em;line-height:1.58;font-size:clamp(17px,1.49vw,21px)}
+html:lang(ko) .lede h1{line-height:1.13;font-size:clamp(42px,5.75vw,81px)}
+html:lang(ko) .lede h1+p{max-width:22em;line-height:1.57}
+html:lang(ko) .lede h1.solo{font-size:clamp(37px,4.52vw,65px)}
+html:lang(ko) .case .mono,html:lang(ko) .mono{letter-spacing:0}
+html:lang(ko) .profile .links {overflow-wrap:anywhere}
+html:lang(ko) .headline h3{line-height:1.25}
+@media(max-width:760px){
+  html:lang(ko) .intro #role{font-size:min(10.95vw,70px)}
+  html:lang(ko) .hero .intro p{font-size:17px}
+  html:lang(ko) .lede h1,html:lang(ko) .lede h1.solo{font-size:clamp(32px,10vw,64px)}
+}
+@media print{
+  html:lang(ko){font-size:10.5pt;line-height:1.42}
+  html:lang(ko) .sheet li{line-height:1.42}
+  html:lang(ko) .profile .intro p{max-width:none}
+}

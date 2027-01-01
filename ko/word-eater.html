@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>워드이터 · 장조성</title>
+  <meta name="description" content="Android 단어 퍼즐 워드이터의 한글 입력과 유사도 피드백, 제한 시간 안에 푸는 미니게임 7종을 소개합니다.">
+  <link rel="canonical" href="https://hipop1109-dev.github.io/ko/word-eater.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="장조성 · Unity 게임 클라이언트 개발자">
+  <meta property="og:title" content="워드이터 · 장조성">
+  <meta property="og:description" content="Android 단어 퍼즐 워드이터의 한글 입력과 유사도 피드백, 제한 시간 안에 푸는 미니게임 7종을 소개합니다.">
+  <meta property="og:url" content="https://hipop1109-dev.github.io/ko/word-eater.html">
+  <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="장조성의 Unity 게임 개발 포트폴리오. 우주적 베이글샵, 앗뜨거 원시인, 워드이터, 미기록 구역.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="../style.css?v=86499a25">
+  <link rel="stylesheet" href="../case.css?v=218c8b90">
+  <link rel="stylesheet" href="../project-notes.css?v=403943d1">
+  <script defer src="../case.js"></script>
+  <link rel="alternate" hreflang="en" href="https://hipop1109-dev.github.io/word-eater.html">
+  <link rel="alternate" hreflang="ko" href="https://hipop1109-dev.github.io/ko/word-eater.html">
+  <link rel="alternate" hreflang="x-default" href="https://hipop1109-dev.github.io/word-eater.html">
+  <link rel="stylesheet" href="../lang.css?v=bafbc6d9">
+  <script src="../language.js?v=2573a9a9" defer></script>
+</head>
+<body class="case word-eater" id="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html">장조성<span>.</span></a>
+    <nav aria-label="사이트 메뉴">
+      <a class="jump-about" href="index.html#about">소개</a>
+      <a class="jump-jobs" href="index.html#experience">경력</a>
+      <a href="index.html#games">프로젝트</a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">이력서 <img src="../assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <span class="language"><a href="../word-eater.html" lang="en" hreflang="en" aria-label="View in English" title="View in English">EN</a><span class="separator" aria-hidden="true">/</span><span aria-current="true">KO</span></span>
+      <a class="contact pill" href="#contact" aria-label="연락하기">연락하기 <img class="icon" src="../assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> 대표 프로젝트</a>
+    <section class="opening" aria-labelledby="project-title">
+      <div class="lede">
+        <p class="mono eyebrow">Android   /   Google Play 출시</p>
+        <h1 id="project-title">워드이터</h1>
+        <p>숨은 단어를 맞혀 펫에게 먹이를 주는 게임입니다. 자모를 끌어다 조합하는 한글 키보드와 부족한 자모를 얻는 미니게임 7종을 만들었습니다.</p>
+        <div class="play-links">
+          <a class="trailer" href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play에서 보기 <img src="../assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+          <a class="trailer" href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer">전체 영상 <img src="../assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+        </div>
+      </div>
+      <div class="handsets" role="group" aria-label="워드이터 무음 플레이 영상 두 편">
+        <figure><div class="film keyboard">
+          <video playsinline muted controls preload="none" poster="../assets/word-eater/keyboard.webp" aria-label="자모 다섯 개를 끌어다 조합해 단어를 제출하고 유사도 11%를 받는 장면" src="../assets/word-eater/keyboard.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="키보드 영상 재생, 15초">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+        </div><figcaption>키보드 <small>0:15</small></figcaption></figure>
+        <figure><div class="film mini-games">
+          <video playsinline muted controls preload="none" poster="../assets/word-eater/mini-games.webp" aria-label="한 라운드에서 제한 시간 안에 계산, 끌어 놓기, 짝 맞추기에 도전하는 장면" src="../assets/word-eater/mini-games.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="미니게임 영상 재생, 9초">
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+        </div><figcaption>미니게임 <small>0:09</small></figcaption></figure>
+      </div>
+    </section>
+    <dl class="facts">
+      <div><dt class="mono">맡은 역할</dt><dd>Unity 개발자 겸 팀장</dd></div>
+      <div><dt class="mono">개발 기간</dt><dd>2025.09 – 2026.01</dd></div>
+      <div><dt class="mono">팀 규모</dt><dd>3명</dd></div>
+      <div><dt class="mono">개발 환경</dt><dd>Unity 6 · C# · Unity UI</dd></div>
+    </dl>
+    <div class="chapters">
+      <nav class="contents" aria-label="프로젝트 목차">
+        <span class="mono">바로가기</span>
+        <a href="#role">맡은 역할</a>
+        <a href="#keyboard">키보드</a>
+        <a href="#guess">유사도</a>
+        <a href="#mini-games">미니게임</a>
+      </nav>
+      <div class="article">
+        <section id="role" aria-labelledby="role-title">
+          <h2 id="role-title">쓰면 줄어드는 한글 키보드</h2>
+          <p>3인 팀의 팀장으로 게임의 기본 흐름을 설계하고 Unity로 키보드와 미니게임을 구현했습니다. 도트 작업에도 참여했습니다. 한 팀원은 펫과 Python 유사도 서비스를, 다른 팀원은 인벤토리와 힌트, 휴대폰 UI를 맡았습니다.</p>
+          <p>Android 빌드와 실기기 테스트를 맡았고, 2026년 2월에 빌드와 입력 오류를 추가로 수정했습니다.</p>
+          <p>자모 하나하나가 소모되는 아이템입니다. 키를 길게 눌러야 집을 수 있어서, 짧게 누르고 떼는 플레이어에게는 길게 누르라는 안내를 잠시 보여주도록 했습니다.</p>
+        </section>
+        <section id="keyboard" aria-labelledby="keys-title">
+          <p class="mono eyebrow">터치 입력</p>
+          <h2 id="keys-title">자모 다섯 개로 두 글자 만들기</h2>
+          <p>한글은 모음에 따라 자모가 옆이나 아래로 붙습니다. 각 블록에 모음과 받침이 붙을 자리를 정하고, 자모를 놓을 때마다 가능한 조합인지 검사한 뒤 글자를 갱신했습니다.</p>
+          <figure class="composition" data-sequence>
+            <div class="key-screen">
+              <img data-frame src="../assets/word-eater/key-0.webp" alt="조합판에 놓인 초성 ㅇ">
+              <img data-frame src="../assets/word-eater/key-1.webp" alt="초성 아래에 모음을 붙여 완성한 우" hidden>
+              <img data-frame src="../assets/word-eater/key-2.webp" alt="모음 하나를 더해 워로 바뀐 모습" hidden>
+              <img data-frame src="../assets/word-eater/key-3.webp" alt="워 옆에 따로 놓인 자음 ㄷ" hidden>
+              <img data-frame src="../assets/word-eater/key-4.webp" alt="조합판에서 완성한 단어 워드" hidden>
+            </div>
+            <figcaption>
+              <p><strong lang="ko">워드</strong> 조합 과정</p>
+              <div class="keys" role="group" aria-label="영상에서 자모를 하나씩 놓는 과정 살펴보기">
+                <button type="button" aria-pressed="true" aria-label="5단계 중 1단계, 초성 놓기"><span lang="ko">ㅇ</span></button>
+                <button type="button" aria-pressed="false" aria-label="5단계 중 2단계, 모음 붙이기"><span lang="ko">ㅜ</span></button>
+                <button type="button" aria-pressed="false" aria-label="5단계 중 3단계, 모음 합치기"><span lang="ko">ㅓ</span></button>
+                <button type="button" aria-pressed="false" aria-label="5단계 중 4단계, 다음 글자 시작"><span lang="ko">ㄷ</span></button>
+                <button type="button" aria-pressed="false" aria-label="5단계 중 5단계, 왼쪽부터 읽기"><span lang="ko">ㅡ</span></button>
+              </div>
+              <div class="step-notes" aria-live="polite">
+                <div data-note><strong>1 / 5   초성 놓기</strong><p>조합판에 ㅇ을 놓았습니다. 아직 모음이 필요합니다.</p></div>
+                <div data-note hidden><strong>2 / 5   모음 붙이기</strong><p>ㅇ 아래에 ㅜ가 붙으면서 우가 됩니다.</p></div>
+                <div data-note hidden><strong>3 / 5   모음 합치기</strong><p>ㅜ와 ㅓ가 합쳐져 ㅝ가 됩니다. 블록의 글자도 우에서 워로 바뀝니다.</p></div>
+                <div data-note hidden><strong>4 / 5   다음 글자 시작</strong><p>워 오른쪽에 ㄷ을 놓았습니다. 아직 낱자가 남아 있어 제출할 수 없습니다.</p></div>
+                <div data-note hidden><strong>5 / 5   왼쪽부터 읽기</strong><p>ㄷ 밑에 ㅡ를 붙여 드를 만듭니다. 두 글자가 모두 완성돼 워드를 제출할 수 있습니다.</p></div>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="guess" aria-labelledby="guess-title">
+          <p class="mono eyebrow">단어 제출</p>
+          <h2 id="guess-title">조합한 순서와 읽는 순서</h2>
+          <div class="feedback score-example">
+            <div>
+              <p>두 번째 글자를 먼저 완성할 수도 있습니다. 낱자나 미완성 블록이 남아 있으면 제출을 막고, 모두 완성되면 제출 영역의 가로 위치를 기준으로 블록을 정렬합니다. 완성된 단어만 유사도 서비스로 보냅니다.</p>
+              <p>두 단어의 의미가 얼마나 가까운지 계산하는 Python 서비스는 팀원이 구현했습니다. 정답이 아니어도 유사도를 보고 다음 단어를 추측할 수 있습니다.</p>
+            </div>
+            <figure>
+              <img src="../assets/word-eater/score.webp" alt="휴대폰 화면에 표시된 유사도 11%" loading="lazy">
+              <figcaption>제출한 단어 <span lang="ko">워드</span>의 유사도는 11%였습니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sources" role="group" aria-label="팀 저장소의 관련 코드"><span>GitHub 팀 저장소</span><a href="https://github.com/Yj621/Word_Eater/blob/c76a296b87a0ac3ac76fefe33aca78d73690d638/Assets/02.%20Scripts/KeyBoard/HangulCompose.cs#L98-L128" class="sample" target="_blank" rel="noopener noreferrer">한글 조합 <img width="10" height="10" alt="" src="../assets/ArrowUpRight.svg"></a><a href="https://github.com/Yj621/Word_Eater/blob/c76a296b87a0ac3ac76fefe33aca78d73690d638/Assets/02.%20Scripts/KeyBoard/KeyBoardManager.cs#L341-L410" class="sample" target="_blank" rel="noopener noreferrer">제출 검사 <img width="10" height="10" alt="" src="../assets/ArrowUpRight.svg"></a></div>
+        </section>
+        <section id="mini-games" aria-labelledby="mini-title">
+          <p class="mono eyebrow">미니게임</p>
+          <h2 id="mini-title">미니게임으로 자모 얻기</h2>
+          <p>각 미니게임의 조작은 따로 구현하고, 시간 관리와 성공 횟수 집계, 다음 문제 선택은 공통 컨트롤러가 맡도록 했습니다. 시간이 끝나면 성공한 횟수에 따라 다음 추측에 쓸 자모를 무작위로 지급합니다.</p>
+          <figure class="mini-strip">
+            <div><img loading="lazy" src="../assets/word-eater/folder.webp" alt="휴대폰 안의 하트와 폴더"><span>하트를 폴더로 옮기기</span></div>
+            <div><img loading="lazy" src="../assets/word-eater/pairs.webp" alt="짝 맞추기 게임에서 카드를 뒤집는 모습"><span>짝 맞추기</span></div>
+            <div><img loading="lazy" src="../assets/word-eater/basketball.webp" alt="골대 아래에 놓인 농구공"><span>농구공 넣기</span></div>
+            <figcaption>Unity에서 미니게임마다 추가 시간을 다르게 설정했습니다. 짝 맞추기는 5초, 농구는 3초를 더 줍니다.</figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+    <div class="end-nav"><a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> 대표 프로젝트로 돌아가기</a><a href="#top">맨 위로 ↑</a></div>
+  </main>
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="wrap reach">
+      <h2 id="contact-title">연락하기</h2>
+      <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
+      <nav class="profiles" aria-label="공개 프로필">
+        <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="../assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">개발 블로그 <img class="icon" src="../assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>앗뜨거 원시인 · 장조성</title>
+  <meta name="description" content="Unity 6와 FishNet으로 혼자 다시 만든 협동 게임 앗뜨거 원시인의 투척, 캐치 판정, 팀 리스폰 구현을 소개합니다.">
+  <link rel="canonical" href="https://hipop1109-dev.github.io/ko/so-hot.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="장조성 · Unity 게임 클라이언트 개발자">
+  <meta property="og:title" content="앗뜨거 원시인 · 장조성">
+  <meta property="og:description" content="Unity 6와 FishNet으로 혼자 다시 만든 협동 게임 앗뜨거 원시인의 투척, 캐치 판정, 팀 리스폰 구현을 소개합니다.">
+  <meta property="og:url" content="https://hipop1109-dev.github.io/ko/so-hot.html">
+  <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="장조성의 Unity 게임 개발 포트폴리오. 우주적 베이글샵, 앗뜨거 원시인, 워드이터, 미기록 구역.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="../style.css?v=86499a25">
+  <link rel="stylesheet" href="../case.css?v=218c8b90">
+  <link rel="stylesheet" href="../so-hot.css">
+  <script defer src="../case.js"></script>
+  <script defer src="../so-hot.js?v=290247c6"></script>
+  <link rel="alternate" hreflang="en" href="https://hipop1109-dev.github.io/so-hot.html">
+  <link rel="alternate" hreflang="ko" href="https://hipop1109-dev.github.io/ko/so-hot.html">
+  <link rel="alternate" hreflang="x-default" href="https://hipop1109-dev.github.io/so-hot.html">
+  <link rel="stylesheet" href="../lang.css?v=bafbc6d9">
+  <script src="../language.js?v=2573a9a9" defer></script>
+</head>
+<body class="case" id="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html">장조성<span>.</span></a>
+    <nav aria-label="사이트 메뉴">
+      <a class="jump-about" href="index.html#about">소개</a>
+      <a class="jump-jobs" href="index.html#experience">경력</a>
+      <a href="index.html#games">프로젝트</a>
+      <a class="resume-link" href="resume.html" target="_blank" rel="noopener">이력서 <img src="../assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <span class="language"><a href="../so-hot.html" lang="en" hreflang="en" aria-label="View in English" title="View in English">EN</a><span class="separator" aria-hidden="true">/</span><span aria-current="true">KO</span></span>
+      <a class="contact pill" href="#contact" aria-label="연락하기">연락하기 <img class="icon" src="../assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> 대표 프로젝트</a>
+    <section class="opening" aria-labelledby="project-title">
+      <div class="lede">
+        <p class="mono eyebrow">PC   /   3D 협동   /   개발 중</p>
+        <h1 id="project-title" class="solo">앗뜨거 원시인</h1>
+        <p>최대 네 명이 불씨 하나를 주고받으며 산을 오릅니다. Unity 6로 혼자 다시 개발하면서 누가 불씨를 받았는지 서버가 판단하도록 만들었습니다.</p>
+        <a class="trailer" href="#timing">캐치 판정 체험 <img class="icon" src="../assets/ArrowDown.svg" width="13" height="13" alt=""></a>
+      </div>
+      <div class="film highlights">
+        <video playsinline muted controls preload="none" poster="../assets/so-hot/party.png" aria-label="야영지, 돌진하는 멧돼지, 간헐천, 식인 식물, 밧줄 다리와 팀 리스폰을 보여주는 무음 영상" src="../assets/so-hot/gameplay.mp4"></video>
+        <button type="button" class="play-clip" hidden>
+          <span class="play">플레이 영상<small>0:16</small></span>
+        </button>
+      </div>
+    </section>
+    <dl class="facts">
+      <div><dt class="mono">맡은 역할</dt><dd>1인 개발</dd></div>
+      <div><dt class="mono">개발 기간</dt><dd>2026.12 – 현재</dd></div>
+      <div><dt class="mono">플레이 인원</dt><dd>1–4명</dd></div>
+      <div><dt class="mono">개발 환경</dt><dd>Unity 6 · C# · FishNet · Blender</dd></div>
+    </dl>
+    <div class="chapters">
+      <nav class="contents" aria-label="프로젝트 목차">
+        <span class="mono">바로가기</span>
+        <a href="#role">1인 재개발</a>
+        <a href="#throw">투척</a>
+        <a href="#catch">캐치 판정</a>
+        <a href="#hearth">리스폰</a>
+      </nav>
+      <div class="article">
+        <section id="role" aria-labelledby="role-title">
+          <h2 id="role-title">함께 산을 올라야 하는 이유</h2>
+          <p>2025년 원작은 제가 팀장을 맡아 다섯 명이 만들었습니다. 혼자 다시 만들 때는 각자 앞서 달릴 수 있는 상황에서도 서로 불씨를 건넬 이유를 만들고 싶었습니다.</p>
+          <p>3인칭 조작과 캐릭터 애니메이션, 산악 코스, 로비와 네트워크를 구현했습니다. 협동 플레이에서는 한 명이 강 너머로 불씨를 던지고 다른 한 명이 공중에서 받아야 합니다. 건너편 땅에 떨어진 뒤 주우면 통과할 수 없습니다.</p>
+        </section>
+        <section id="throw" aria-labelledby="throw-title">
+          <p class="mono eyebrow">투척</p>
+          <h2 id="throw-title">날아가는 중간에 사라지는 궤적</h2>
+          <p>궤적을 끝까지 보여주니 던지는 사람이 착지점을 정확히 알 수 있었습니다. 두 사람이 함께 거리를 가늠하도록 실제 비행은 그대로 두고 안내선만 줄였습니다.</p>
+          <p>미리보기에도 실제 투척과 같은 시뮬레이션을 사용해 첫 충돌이나 수면 접촉까지 계산합니다. 점선은 점점 흐려져 예상 비행 시간의 55% 지점에서 사라집니다.</p>
+          <figure class="arc">
+            <div class="screen">
+              <img src="../assets/so-hot/preview.png" alt="불씨를 든 캐릭터와 앞길에 표시된 희미한 원">
+              <img src="../assets/so-hot/air.png" alt="날아가는 불씨 바로 아래 흙길에 드리운 작은 그림자" hidden>
+              <img src="../assets/so-hot/river.png" alt="수면 위의 고리 모양 그림자가 알려 주는 불씨의 위치" hidden>
+            </div>
+            <figcaption>
+              <div class="choices" role="group" aria-label="투척 단계 선택">
+                <button type="button" aria-pressed="true">조준</button>
+                <button type="button" aria-pressed="false">비행 중</button>
+                <button type="button" aria-pressed="false">수면 위</button>
+              </div>
+              <div class="notes" aria-live="polite">
+                <p>희미한 원으로 대략적인 착지 범위를 알려 줍니다. 멀리 던질수록 원을 키워 정확한 착지점은 직접 가늠하게 했습니다.</p>
+                <p hidden>손을 떠난 불씨 바로 아래에 그림자가 따라다닙니다. 지면에 가까워지면 그림자도 작아집니다.</p>
+                <p hidden>강에서는 그림자를 수면에 그립니다. 강바닥에 그리면 받는 사람이 불씨의 높이를 잘못 짐작할 수 있습니다.</p>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="catch" aria-labelledby="catch-title">
+          <p class="mono eyebrow">캐치 판정</p>
+          <h2 id="catch-title">입력은 제때 했는데 패킷이 늦었다면</h2>
+          <p>E 키를 제때 눌러도 호스트에 입력이 늦게 도착할 수 있습니다. FishNet으로 키를 누른 시각을 보내고, 서버는 최대 240ms 전까지의 입력을 인정해 불씨의 예상 도착 시각과 비교합니다.</p>
+          <figure id="timing" class="timing">
+            <figcaption>
+              <label for="offset">캐치 판정</label>
+              <span>슬라이더를 움직여 제자리 캐치 판정을 확인해 보세요.</span>
+            </figcaption>
+            <div class="scale">
+              <div class="zones" aria-hidden="true"><span></span></div>
+              <input type="range" id="offset" min="-200" max="200" step="1" value="-35" aria-describedby="rules">
+              <div class="ticks" aria-hidden="true"><span>200ms 전</span><span>도착</span><span>200ms 후</span></div>
+            </div>
+            <output for="offset" id="outcome">
+              <span><b id="judgement">정밀 캐치</b><small id="delta">35ms 전</small></span>
+              <span><b id="fuel">40% → 55%</b><small>불씨 세기</small></span>
+            </output>
+            <p id="rules">도착 130ms 전부터 100ms 후까지 제자리 캐치가 가능합니다. 성공하면 불씨 세기가 8%p, 도착 전후 45ms 안에 받으면 15%p 회복됩니다. 이 예시는 입력 시점에 따른 판정만 보여주며 네트워크 지연은 반영하지 않습니다.</p>
+          </figure>
+          <p>불씨 세기 40%에서 세 가지 결과를 확인했습니다. 일반 캐치는 48%, 정밀 캐치는 55%, 다이빙 캐치는 약 65%까지 회복됐습니다.</p>
+        </section>
+        <section id="hearth" aria-labelledby="hearth-title">
+          <p class="mono eyebrow">팀 리스폰</p>
+          <h2 id="hearth-title">네 명이 한곳에서 다시 시작하도록</h2>
+          <p>서버가 불씨의 온도, 남은 세기, 비행 상태와 마지막으로 불을 붙인 화덕을 관리합니다. 불씨가 꺼지면 화면이 어두워지고, 서버가 로비 자리별로 화덕 주변의 정해진 위치에 각 플레이어를 배치합니다. 진행 시간은 계속 흐릅니다.</p>
+          <figure class="dialogue-shot">
+            <div class="film retry">
+              <video playsinline muted controls preload="none" poster="../assets/so-hot/island.png" aria-label="두 번의 실패 후 네 캐릭터가 시작 화덕과 섬 화덕에 차례로 다시 등장하는 장면" src="../assets/so-hot/retry.mp4"></video>
+              <button type="button" class="play-clip" hidden>
+                <span class="play">팀 리스폰<small>0:06</small></span>
+              </button>
+            </div>
+            <figcaption>PC 한 대에서 클라이언트 네 개를 실행했습니다. 첫 실패 때는 모두 시작 지점으로 돌아갔고, 다음 화덕에 불을 붙인 뒤에는 네 명 모두 섬에서 다시 시작했습니다.</figcaption>
+          </figure>
+          <div class="feedback">
+            <p>네 명이 같은 캐릭터를 고른 상황도 테스트했습니다. 호스트가 마지막에 선택해도 1번 자리를 유지했고, 한 명이 캐릭터를 바꾸자 모든 화면에서 같은 자리에 변경 사항이 반영됐습니다.</p>
+            <figure><img src="../assets/so-hot/seats.jpg" loading="lazy" alt="로비에서 같은 캐릭터를 고른 1P부터 4P까지의 모습"></figure>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="end-nav"><a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> 대표 프로젝트로 돌아가기</a><a href="#top">맨 위로 ↑</a></div>
+  </main>
+  <footer id="contact" aria-labelledby="contact-title">
+    <div class="wrap reach">
+      <h2 id="contact-title">연락하기</h2>
+      <a class="email" href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a>
+      <nav class="profiles" aria-label="공개 프로필">
+        <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="../assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">개발 블로그 <img class="icon" src="../assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
