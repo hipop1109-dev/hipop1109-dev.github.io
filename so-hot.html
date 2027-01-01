@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>So Hot! · Kyle Chang</title>
+  <meta name="description" content="Kyle Chang’s solo rebuild of So Hot!, a Unity 6 co-op game. See how FishNet handles throws, catch timing, and team respawns.">
+  <link rel="canonical" href="https://hipop1109-dev.github.io/so-hot.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
+  <meta property="og:title" content="So Hot! · Kyle Chang">
+  <meta property="og:description" content="Kyle Chang’s solo rebuild of So Hot!, a Unity 6 co-op game. See how FishNet handles throws, catch timing, and team respawns.">
+  <meta property="og:url" content="https://hipop1109-dev.github.io/so-hot.html">
+  <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="so-hot.css">
+  <script defer src="case.js"></script>
+  <script defer src="so-hot.js"></script>
+</head>
+<body class="case" id="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
+    <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
+      <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a class="jump-about" href="index.html#about">About</a>
+      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> All games</a>
+    <section class="opening" aria-labelledby="project-title">
+      <div class="lede">
+        <p class="mono eyebrow">PC &nbsp; / &nbsp; 3D co-op &nbsp; / &nbsp; In development</p>
+        <h1 id="project-title">So Hot<span>!</span></h1>
+        <p>One ember. Up to four players. Get it to the mountaintop before it goes out. Hold it too long and your character flings it out of their hands.</p>
+        <a class="trailer" href="#timing">Try the catch timing <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="film highlights">
+        <video playsinline muted controls preload="none" poster="assets/so-hot/party.png" aria-label="Silent highlights from the camp, charging boar, geyser, snapping plant, rope bridge and group respawn" src="assets/so-hot/gameplay.mp4"></video>
+        <button type="button" class="play-clip" hidden>
+          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:16</small></span>
+        </button>
+      </div>
+    </section>
+    <dl class="facts">
+      <div><dt class="mono">My role</dt><dd>Solo Developer</dd></div>
+      <div><dt class="mono">Development</dt><dd>Dec 2026 – Present</dd></div>
+      <div><dt class="mono">Players</dt><dd>1–4</dd></div>
+      <div><dt class="mono">Tools</dt><dd>Unity 6 · C# · FishNet · Blender</dd></div>
+    </dl>
+    <div class="chapters">
+      <nav class="contents" aria-label="Project sections">
+        <span class="mono">On this page</span>
+        <a href="#role">Solo rebuild</a>
+        <a href="#throw">Throwing</a>
+        <a href="#catch">Catch timing</a>
+        <a href="#hearth">Team respawn</a>
+      </nav>
+      <div class="article">
+        <section id="role" aria-labelledby="role-title">
+          <h2 id="role-title">What I rebuilt on my own</h2>
+          <p>In 2025, I led a five-person team on the original game. When I rebuilt it, I wanted to give players a reason to pass the ember even when they could run ahead on their own.</p>
+          <p>For this version, I built the third-person controls, character animations, mountain course, lobby, and networking. In co-op, one player has to throw the ember across a river and another has to catch it in midair. Picking it up on the far bank doesn’t count.</p>
+        </section>
+        <section id="throw" aria-labelledby="throw-title">
+          <p class="mono eyebrow">01 &nbsp; / &nbsp; Throwing</p>
+          <h2 id="throw-title">How much of the arc should I show?</h2>
+          <p>When the guide drew the entire arc, the thrower could see exactly where to aim. I wanted both players to judge the distance. I kept the physics intact and changed what the guide reveals.</p>
+          <p>The preview runs the same flight simulation as the throw, up to the first collision or water contact. The dots fade out by the time the ember would reach 55% of its predicted flight time.</p>
+          <figure class="arc">
+            <div class="screen">
+              <img src="assets/so-hot/preview.png" alt="An ember in the thrower’s hands with a faint circle on the path ahead.">
+              <img src="assets/so-hot/air.png" alt="In flight, the ember casts a small shadow straight down onto the dirt path." hidden>
+              <img src="assets/so-hot/river.png" alt="A shadow ring on the river surface locates the ember above the water." hidden>
+            </div>
+            <figcaption>
+              <div class="choices" role="group" aria-label="Inspect the throw guide">
+                <button type="button" aria-pressed="true">Aiming</button>
+                <button type="button" aria-pressed="false">In flight</button>
+                <button type="button" aria-pressed="false">Over water</button>
+              </div>
+              <div class="notes" aria-live="polite">
+                <p>A faint circle suggests a landing area. It widens with distance so the exact landing point stays uncertain.</p>
+                <p hidden>Once the ember leaves the thrower’s hands, a shadow tracks it from directly below and tightens as it falls.</p>
+                <p hidden>Over a river, I draw the shadow on the water’s surface. A shadow on the riverbed would give the receiver the wrong sense of height.</p>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="catch" aria-labelledby="catch-title">
+          <p class="mono eyebrow">02 &nbsp; / &nbsp; Catch timing</p>
+          <h2 id="catch-title">Did the player press the key in time?</h2>
+          <p>A guest can press E at the right moment and still have the message reach the host late. I send the input timestamp through FishNet. The server allows up to 240 ms of backdating, then compares the input to the predicted arrival of the ember.</p>
+          <figure id="timing" class="timing">
+            <figcaption>
+              <label for="offset">Catch timing</label>
+              <span>Move the slider to test a standing catch.</span>
+            </figcaption>
+            <div class="scale">
+              <div class="zones" aria-hidden="true"><span></span></div>
+              <input type="range" id="offset" min="-200" max="200" step="1" value="-35" aria-describedby="rules">
+              <div class="ticks" aria-hidden="true"><span>200 ms early</span><span>Arrival</span><span>200 ms late</span></div>
+            </div>
+            <output for="offset" id="outcome">
+              <span><b id="judgement">Precise catch</b><small id="delta">35 ms early</small></span>
+              <span><b id="fuel">40% → 55%</b><small>Ember strength</small></span>
+            </output>
+            <p id="rules">In the game, press E from 130 ms early to 100 ms late. A regular catch restores 8 percentage points. Land within 45 ms of arrival and it restores 15.</p>
+          </figure>
+          <p>I checked the three outcomes with the ember at 40% strength. A regular catch brought it to 48%, a precise catch to 55%, and a diving catch to about 65%.</p>
+        </section>
+        <section id="hearth" aria-labelledby="hearth-title">
+          <p class="mono eyebrow">03 &nbsp; / &nbsp; Team respawn</p>
+          <h2 id="hearth-title">One checkpoint for the whole party</h2>
+          <p>The server tracks the ember’s heat, remaining strength, flight state, and last lit hearth. When it goes out, the screen fades and the server moves each player to a spot around the hearth based on their lobby seat. The run timer keeps going.</p>
+          <figure class="dialogue-shot">
+            <div class="film retry">
+              <video playsinline muted controls preload="none" poster="assets/so-hot/island.png" aria-label="Two losses return all four characters to the starting hearth and then the island hearth" src="assets/so-hot/retry.mp4"></video>
+              <button type="button" class="play-clip" hidden>
+                <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch both respawns<small>0:06</small></span>
+              </button>
+            </div>
+            <figcaption>Four clients on one PC. The first failure returns everyone to the start. After the next checkpoint, all four reappear at the island hearth.</figcaption>
+          </figure>
+          <div class="feedback">
+            <p>I also tested the lobby with all four players choosing the same character. The host kept seat one even when choosing last. When one player switched characters, each client showed the change in the same seat.</p>
+            <figure><img src="assets/so-hot/seats.jpg" loading="lazy" alt="Four identical characters labeled 1P to 4P in the lobby."></figure>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div class="end-nav"><a class="back" href="index.html#co-op"><span aria-hidden="true">←</span> Back to selected games</a><a href="#top">Back to top ↑</a></div>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach"><h2>Get in touch<span>.</span></h2><a href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a></div>
+      <div class="profiles"><strong>Kyle Chang</strong>
+        <nav aria-label="Public profiles">
+          <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+          <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+

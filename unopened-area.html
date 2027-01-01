@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unopened Area · Kyle Chang</title>
+  <meta name="description" content="Kyle Chang’s work on Unopened Area. Follow a CCTV anomaly from its first appearance through a correct report, then see how blackouts and failures interrupt a shift.">
+  <link rel="canonical" href="https://hipop1109-dev.github.io/unopened-area.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
+  <meta property="og:title" content="Unopened Area · Kyle Chang">
+  <meta property="og:description" content="Kyle Chang’s work on Unopened Area. Follow a CCTV anomaly from its first appearance through a correct report, then see how blackouts and failures interrupt a shift.">
+  <meta property="og:url" content="https://hipop1109-dev.github.io/unopened-area.html">
+  <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="project-notes.css">
+  <script defer src="case.js"></script>
+</head>
+<body class="case unopened-area" id="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
+    <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
+      <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a class="jump-about" href="index.html#about">About</a>
+      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <a class="back" href="index.html#unopened-area"><span aria-hidden="true">←</span> All games</a>
+    <section class="opening" aria-labelledby="project-title">
+      <div class="lede">
+        <p class="mono eyebrow">PC WebGL &nbsp; / &nbsp; Observation horror</p>
+        <h1 id="project-title">Unopened<br><span class="gap"> </span>Area<span>.</span></h1>
+        <p>You’re on the night shift at a closed facility. Memorize each camera feed, report anything that changes, and leave the control room when the power fails.</p>
+        <div class="play-links">
+          <a class="trailer" href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer">Play on Unity <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+          <a class="trailer" href="https://www.youtube.com/watch?v=5OqhssC3a-w" target="_blank" rel="noopener noreferrer">Full gameplay <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+        </div>
+      </div>
+      <div class="film gameplay">
+          <video playsinline muted controls preload="none" poster="assets/unopened-area/ward.webp" aria-label="A patient appears on a security feed. In a separate clip, the player reports a tilted clock and the room resets." src="assets/unopened-area/gameplay.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="Play watch gameplay, 0:13">
+            <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay<small>0:13</small></span>
+          </button>
+        </div>
+    </section>
+    <dl class="facts">
+      <div><dt class="mono">My role</dt><dd>Unity Developer</dd></div>
+      <div><dt class="mono">Development</dt><dd>Jun – Aug 2026</dd></div>
+      <div><dt class="mono">Team</dt><dd>3 people</dd></div>
+      <div><dt class="mono">Tools</dt><dd>Unity 6 · C# · DOTween</dd></div>
+    </dl>
+    <div class="chapters">
+      <nav class="contents" aria-label="Project sections">
+        <span class="mono">On this page</span>
+        <a href="#role">My role</a>
+        <a href="#anomalies">Anomalies</a>
+        <a href="#blackout">Blackout</a>
+        <a href="#failure">Failure</a>
+      </nav>
+      <div class="article">
+        <section id="role" aria-labelledby="role-title">
+          <h2 id="role-title">Building the first two night shifts</h2>
+          <p>Our team lead built the initial game systems and the third shift. Our artist drew the facility and its characters. I took the first two shifts from the opening phone call through surveillance, reports, blackouts, and the results screen. I also implemented audio, saves, and retries.</p>
+        </section>
+        <section id="anomalies" aria-labelledby="anomaly-title">
+          <p class="mono eyebrow">01 &nbsp; / &nbsp; Anomaly system</p>
+          <h2 id="anomaly-title">The clock is 30 degrees off</h2>
+          <p>On the first night, a wall clock in the treatment room tilts. It’s easy to miss. The player has to identify what changed before the 40-second reporting window closes.</p>
+          <figure class="report-example" data-sequence>
+            <div class="screen">
+              <img data-frame src="assets/unopened-area/clock.webp" alt="A tilted clock above the chart stand in the treatment room.">
+              <img data-frame src="assets/unopened-area/report.webp" alt="The report reads treatment room, wall clock, state change." hidden>
+              <img data-frame src="assets/unopened-area/restored.webp" alt="The wall clock is upright again after a correct report." hidden>
+            </div>
+            <figcaption>
+              <div class="choices" role="group" aria-label="Follow the clock anomaly through three moments">
+                <button type="button" aria-pressed="true">Spot the change</button>
+                <button type="button" aria-pressed="false">File a report</button>
+                <button type="button" aria-pressed="false">Reset the room</button>
+              </div>
+              <div class="notes" aria-live="polite">
+                <p data-note>The clock above the bedside cabinet rotates 30°. The event specifies which object to rotate and by how much.</p>
+                <p data-note hidden>The player selects Treatment room → Wall clock → State change. I check all three fields against active anomalies before accepting the report.</p>
+                <p data-note hidden>On a match, the event stops accepting reports. After the static clears, the player sees the room’s original layout with the clock upright again.</p>
+              </div>
+            </figcaption>
+          </figure>
+          <p>The first two shifts use 39 ScriptableObject assets to define anomalies. I extended the scheduler and connected those definitions to scene objects. The scheduler chooses when an event can start. A separate service applies the change, checks reports, and restores the room.</p>
+        </section>
+        <section id="blackout" aria-labelledby="blackout-title">
+          <p class="mono eyebrow">02 &nbsp; / &nbsp; Interruptions</p>
+          <h2 id="blackout-title">What happens to the timers when the lights go out?</h2>
+          <p>During a blackout, the player has to leave the monitors to reset a breaker. If a report timer kept running, the player could miss an anomaly they had no way to see.</p>
+          <figure class="dialogue-shot">
+            <div class="film blackout">
+          <video playsinline muted controls preload="none" poster="assets/unopened-area/breaker.webp" aria-label="The player follows a flashlight beam to the breaker, restores power, and returns to the control room." src="assets/unopened-area/blackout.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="Play restore power, 0:13">
+            <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Restore power<small>0:13</small></span>
+          </button>
+        </div>
+            <figcaption>Day 1. The player finds the breaker by flashlight and restores power before returning to the monitors.</figcaption>
+          </figure>
+          <p>I record whether the shift is running and which controls are available. Then I pause the timers, stop new events, and disable camera and report input. When the player returns, I restore the saved settings so a control that was already locked stays locked.</p>
+        </section>
+        <section id="failure" aria-labelledby="failure-title">
+          <p class="mono eyebrow">03 &nbsp; / &nbsp; Failure sequence</p>
+          <h2 id="failure-title">Keeping a camera blink out of the ending</h2>
+          <p>An anomaly can trigger a short blink on the CCTV feed. If that effect overlaps the failure sequence, the screen can briefly cut away from the ending.</p>
+          <p>I made failure take priority as soon as the player reaches the limit for wrong or missed reports. The game stops scheduling events, pauses active timers, cancels the blink, and blocks report input before the final sequence plays.</p>
+        </section>
+      </div>
+    </div>
+    <div class="end-nav"><a class="back" href="index.html#unopened-area"><span aria-hidden="true">←</span> Back to selected games</a><a href="#top">Back to top ↑</a></div>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach"><h2>Get in touch<span>.</span></h2><a href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a></div>
+      <div class="profiles"><strong>Kyle Chang</strong>
+        <nav aria-label="Public profiles">
+          <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+          <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+

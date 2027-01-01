@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Word Eater · Kyle Chang</title>
+  <meta name="description" content="Kyle Chang’s work on Word Eater, an Android word puzzle. Step through Hangul input, similarity feedback, and seven timed mini-games.">
+  <link rel="canonical" href="https://hipop1109-dev.github.io/word-eater.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
+  <meta property="og:title" content="Word Eater · Kyle Chang">
+  <meta property="og:description" content="Kyle Chang’s work on Word Eater, an Android word puzzle. Step through Hangul input, similarity feedback, and seven timed mini-games.">
+  <meta property="og:url" content="https://hipop1109-dev.github.io/word-eater.html">
+  <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case.css">
+  <link rel="stylesheet" href="project-notes.css">
+  <script defer src="case.js"></script>
+</head>
+<body class="case word-eater" id="top">
+  <header class="wrap bar">
+    <a class="brand" href="index.html">Kyle Chang<span>.</span></a>
+    <nav aria-label="Site">
+      <a href="index.html#games">Games</a>
+      <a class="jump-jobs" href="index.html#experience">Experience</a>
+      <a class="jump-about" href="index.html#about">About</a>
+      <a class="resume-link" href="Kyle-Chang-Resume.pdf" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+      <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> All games</a>
+    <section class="opening" aria-labelledby="project-title">
+      <div class="lede">
+        <p class="mono eyebrow">Android &nbsp; / &nbsp; Word puzzle</p>
+        <h1 id="project-title">Word<br><span class="gap"> </span>Eater<span>.</span></h1>
+        <p>A tiny creature lives inside a discarded phone. Feed it by guessing a hidden Korean word. If you run out of letters, win more in mini-games.</p>
+        <div class="play-links">
+          <a class="trailer" href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+          <a class="trailer" href="https://youtu.be/7P3uk-YNYNc" target="_blank" rel="noopener noreferrer">Full gameplay <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
+        </div>
+      </div>
+      <div class="handsets" role="group" aria-label="Two silent clips from Word Eater">
+        <figure><div class="film keyboard">
+          <video playsinline muted controls preload="none" poster="assets/word-eater/keyboard.webp" aria-label="The player drags five Korean letters together, submits a guess, and gets an 11% similarity score." src="assets/word-eater/keyboard.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="Play keyboard, 0:15">
+            <span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>
+          </button>
+        </div><figcaption>Keyboard <small>0:15</small></figcaption></figure>
+        <figure><div class="film mini-games">
+          <video playsinline muted controls preload="none" poster="assets/word-eater/mini-games.webp" aria-label="Timed math, drag-and-drop, and matching challenges in a single round." src="assets/word-eater/mini-games.mp4"></video>
+          <button type="button" class="play-clip" hidden aria-label="Play mini-games, 0:09">
+            <span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>
+          </button>
+        </div><figcaption>Mini-games <small>0:09</small></figcaption></figure>
+      </div>
+    </section>
+    <dl class="facts">
+      <div><dt class="mono">My role</dt><dd>Unity Developer &amp; Team Lead</dd></div>
+      <div><dt class="mono">Platform</dt><dd>Android</dd></div>
+      <div><dt class="mono">Team</dt><dd>3 people</dd></div>
+      <div><dt class="mono">Tools</dt><dd>Unity 6 · C# · Unity UI</dd></div>
+    </dl>
+    <div class="chapters">
+      <nav class="contents" aria-label="Project sections">
+        <span class="mono">On this page</span>
+        <a href="#role">My role</a>
+        <a href="#keyboard">Keyboard</a>
+        <a href="#guess">Scoring</a>
+        <a href="#mini-games">Mini-games</a>
+      </nav>
+      <div class="article">
+        <section id="role" aria-labelledby="role-title">
+          <h2 id="role-title">A keyboard you can run out of</h2>
+          <p>I led a three-person team, designed the core game loop, and worked on the pixel art. I built the touch keyboard and mini-games in Unity. One teammate worked on the pet and the Python scoring service. The other built the inventory, hints, and phone UI.</p>
+          <p>Each letter is an item the player can spend. That made the keyboard part of the puzzle. Players needed to pick up a letter, try it in different places, and see exactly what they were about to submit.</p>
+        </section>
+        <section id="keyboard" aria-labelledby="keys-title">
+          <p class="mono eyebrow">01 &nbsp; / &nbsp; Touch input</p>
+          <h2 id="keys-title">Five letters, two syllable blocks</h2>
+          <p>In Hangul, the Korean writing system, letters sit beside or below one another inside a syllable. I gave each block snap points for vowels and a final consonant. When a letter lands, the block checks which combinations are legal and updates the character.</p>
+          <figure class="composition" data-sequence>
+            <div class="key-screen">
+              <img data-frame src="assets/word-eater/key-0.webp" alt="The initial consonant sits alone on the board.">
+              <img data-frame src="assets/word-eater/key-1.webp" alt="The vowel below the first letter creates 우." hidden>
+              <img data-frame src="assets/word-eater/key-2.webp" alt="A second vowel joins the first to form 워." hidden>
+              <img data-frame src="assets/word-eater/key-3.webp" alt="A loose consonant sits beside 워." hidden>
+              <img data-frame src="assets/word-eater/key-4.webp" alt="The board now reads 워드." hidden>
+            </div>
+            <figcaption>
+              <p>Step through <strong lang="ko">워드</strong> (“word”)</p>
+              <div class="keys" role="group" aria-label="Inspect each drop from the gameplay clip">
+                <button type="button" aria-pressed="true" aria-label="Step 1 of 5. Start a block"><span lang="ko">ㅇ</span></button>
+                <button type="button" aria-pressed="false" aria-label="Step 2 of 5. Attach a vowel"><span lang="ko">ㅜ</span></button>
+                <button type="button" aria-pressed="false" aria-label="Step 3 of 5. Combine two vowels"><span lang="ko">ㅓ</span></button>
+                <button type="button" aria-pressed="false" aria-label="Step 4 of 5. Start the next syllable"><span lang="ko">ㄷ</span></button>
+                <button type="button" aria-pressed="false" aria-label="Step 5 of 5. Read left to right"><span lang="ko">ㅡ</span></button>
+              </div>
+              <div class="step-notes" aria-live="polite">
+                <div data-note><strong>1 / 5 &nbsp; Start a block</strong><p>The player drops ㅇ onto the board. It still needs a vowel.</p></div>
+                <div data-note hidden><strong>2 / 5 &nbsp; Attach a vowel</strong><p>The vowel ㅜ snaps below ㅇ. Together they make the syllable 우.</p></div>
+                <div data-note hidden><strong>3 / 5 &nbsp; Combine two vowels</strong><p>The keyboard merges ㅜ and ㅓ into ㅝ. The block updates from 우 to 워.</p></div>
+                <div data-note hidden><strong>4 / 5 &nbsp; Start the next syllable</strong><p>The player drops ㄷ to the right of 워. With a loose letter in the submission area, the guess is still incomplete.</p></div>
+                <div data-note hidden><strong>5 / 5 &nbsp; Read left to right</strong><p>Adding ㅡ beneath ㄷ forms 드. Both blocks are complete, so the client can submit 워드.</p></div>
+              </div>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="guess" aria-labelledby="guess-title">
+          <p class="mono eyebrow">02 &nbsp; / &nbsp; Submission</p>
+          <h2 id="guess-title">Reading the board in the right order</h2>
+          <div class="feedback score-example">
+            <div>
+              <p>Players can build the last syllable first. I collect the blocks inside the submission area, check for loose letters and incomplete blocks, then sort the blocks by their horizontal position. Only a complete guess goes to the scoring service.</p>
+              <p>Our Python service compares the guess with the hidden word. The score tells the player how close the meanings are, so even a wrong guess gives them a clue.</p>
+            </div>
+            <figure>
+              <img src="assets/word-eater/score.webp" alt="The phone displays a similarity score of 11%." loading="lazy">
+              <figcaption>The guess <span lang="ko">워드</span> scored 11% in this round.</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="mini-games" aria-labelledby="mini-title">
+          <p class="mono eyebrow">03 &nbsp; / &nbsp; Mini-games</p>
+          <h2 id="mini-title">Seven challenges refill the keyboard</h2>
+          <p>I gave each mini-game its own input rules. A shared controller runs the timer, counts clears, and picks the next challenge. When time runs out, it uses the clear count to award random letters for the next guess.</p>
+          <figure class="mini-strip">
+            <div><img loading="lazy" src="assets/word-eater/folder.webp" alt="Hearts and a folder inside the phone."><span>Drag hearts into a folder</span></div>
+            <div><img loading="lazy" src="assets/word-eater/pairs.webp" alt="Cards being turned over in a matching game."><span>Match pairs</span></div>
+            <div><img loading="lazy" src="assets/word-eater/basketball.webp" alt="A basketball below a hoop."><span>Shoot a basket</span></div>
+            <figcaption>I added a time bonus per challenge in Unity. Matching pairs gets five extra seconds, while basketball gets three.</figcaption>
+          </figure>
+        </section>
+      </div>
+    </div>
+    <div class="end-nav"><a class="back" href="index.html#word-eater"><span aria-hidden="true">←</span> Back to selected games</a><a href="#top">Back to top ↑</a></div>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="reach"><h2>Get in touch<span>.</span></h2><a href="mailto:hipop1109@gmail.com">hipop1109@gmail.com</a></div>
+      <div class="profiles"><strong>Kyle Chang</strong>
+        <nav aria-label="Public profiles">
+          <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+          <a href="https://velog.io/@hipop1109" target="_blank" rel="noopener noreferrer">Velog <img class="icon" src="assets/ArrowUpRightWhite.svg" width="9.08" height="9.08" alt=""></a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
