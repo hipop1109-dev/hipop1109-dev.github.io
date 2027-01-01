@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=2bfcf772">
+  <link rel="stylesheet" href="style.css?v=5c97900b">
   <script src="interactions.js" defer></script>
 </head>
 <body id="top">
@@ -238,10 +238,54 @@
     </section>
     <section class="more" aria-labelledby="more">
       <h2 id="more">More games</h2>
-      <div class="other">
-        <article><img src="assets/Cover.png" alt="Top-down projectile combat"><div><h3 lang="ko">신: 별주부전</h3><p>Projectile deflection and enemy AI</p></div></article>
-        <article id="island-monkey"><img src="assets/IslandMonkeyCover.png" alt="Island Monkey title screen"><div><h3>Island Monkey</h3><p>Localized UI and currency tracking</p></div></article>
-      </div>
+      <article class="extra-game" id="byeoljubujeon" aria-labelledby="turtle-title">
+        <a class="media gameplay" href="https://www.youtube.com/watch?v=MuCqBMn8LFA" target="_blank" rel="noopener noreferrer" aria-label="Watch 신: 별주부전 gameplay on YouTube">
+          <img class="cover" src="assets/Cover.png" width="1256" height="701" alt="A turtle surrounded by rabbits and incoming projectiles">
+          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch gameplay</span>
+        </a>
+        <div class="summary">
+          <div>
+            <h3 id="turtle-title" lang="ko">신: 별주부전</h3>
+            <p class="job">Unity Developer &amp; Game Designer <span>Team of 3</span></p>
+          </div>
+          <p>The turtle has no attack button. To fight back, you block just as a rabbit strikes. I built the guard state machine and added a collision check so each projectile can only be reflected once.</p>
+          <ul><li>Unity 2D</li><li>NavMesh</li><li>Behavior trees</li></ul>
+        </div>
+        <details>
+          <summary>How enemies cross the river</summary>
+          <div class="game-note">
+            <img src="assets/turtle-navmesh.png" width="625" height="386" alt="Unity scene with walkable areas in blue. Three bridges connect the two riverbanks.">
+            <div>
+              <p>The blue overlay shows the walkable areas I baked into a 2D NavMesh. When the turtle crosses the river, pursuing rabbits have to find one of the three bridges. I marked spawn zones separately from walkable tiles.</p>
+              <p>A behavior tree switches each enemy between patrol, pursuit, and attack based on its distance from the turtle. I adjusted individual movement speeds to keep enemies from piling up.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="extra-game" id="island-monkey" aria-labelledby="island-title">
+        <a class="media gameplay" href="https://www.youtube.com/watch?v=TIa208URg-k" target="_blank" rel="noopener noreferrer" aria-label="Watch the Island Monkey block puzzle demo on YouTube">
+          <img class="cover" src="assets/IslandMonkeyCover.png" width="560" height="300" alt="Island Monkey title above a chain of floating islands">
+          <span class="play"><span class="play-icon"><img src="assets/Play.svg" width="11" height="14" alt=""></span>Watch puzzle demo</span>
+        </a>
+        <div class="summary">
+          <div>
+            <h3 id="island-title">Island Monkey</h3>
+            <p class="job">Unity Developer <span>Team of 6</span></p>
+          </div>
+          <p>I built the UI for a mobile tycoon game and a block puzzle. In the tycoon game, I used <span class="pattern-name">Model–View–Presenter</span> to keep the coin counter in sync with the player’s balance. Coins fly into the counter as the total ticks up.</p>
+          <ul><li>C#</li><li>Unity Localization</li><li>DOTween</li></ul>
+        </div>
+        <details>
+          <summary>Switching languages during play</summary>
+          <div class="game-note">
+            <img src="assets/island-languages.jpg" width="489" height="394" alt="The same menu in Korean and English, including Shop, Sail, Build, and Fire Station">
+            <div>
+              <p>I connected Unity Localization to a shared spreadsheet so designers and translators could update the game text without editing C# code. I organized the text tables for reuse across both titles.</p>
+              <p>In this test menu, switching between Korean and English updates the labels and related assets while the game is running.</p>
+            </div>
+          </div>
+        </details>
+      </article>
     </section>
   </main>
   <footer id="contact" aria-labelledby="contact-title">
