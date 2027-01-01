@@ -5,12 +5,12 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Kyle Chang · Unity Game Programmer</title>
-  <meta name="description" content="Kyle Chang is a Unity game programmer in Seoul. He built the touch keyboard for Word Eater on Google Play and leads the team behind Space BagelShop.">
+  <meta name="description" content="Kyle Chang is a Unity game programmer based in Seoul. Explore his work on gameplay, UI, and development tools for PC and mobile games.">
   <link rel="canonical" href="https://hipop1109-dev.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kyle Chang · Unity Game Programmer">
   <meta property="og:title" content="Kyle Chang · Unity Game Programmer">
-  <meta property="og:description" content="Kyle Chang is a Unity game programmer in Seoul. He built the touch keyboard for Word Eater on Google Play and leads the team behind Space BagelShop.">
+  <meta property="og:description" content="Kyle Chang is a Unity game programmer based in Seoul. Explore his work on gameplay, UI, and development tools for PC and mobile games.">
   <meta property="og:url" content="https://hipop1109-dev.github.io/">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,35 +18,153 @@
   <meta property="og:image:alt" content="Kyle Chang, Unity Game Programmer. Space BagelShop, So Hot!, Word Eater and Unopened Area.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#fbfaf7">
-  <link rel="stylesheet" href="style.css?v=b1c9082b">
-  <script src="interactions.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3eab9c19">
+  <script src="interactions.js?v=09488231" defer></script>
 </head>
 <body id="top">
   <header class="wrap bar">
     <a class="brand" href="#top">Kyle Chang<span>.</span></a>
     <nav aria-label="Site">
-      <a href="#games">Games</a>
       <a class="jump-about" href="#about">About</a>
       <a class="jump-jobs" href="#experience">Experience</a>
+      <a href="#games">Games</a>
       <a class="resume-link" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
       <a class="contact pill" href="#contact" aria-label="Contact">Contact <img class="icon" src="assets/Mail.svg" width="16.5" height="13.5" alt=""></a>
     </nav>
   </header>
   <main class="wrap">
-    <section class="opening-note" aria-labelledby="role">
-      <h1 id="role">Unity Game<br>Programmer<span>.</span></h1>
-      <div class="brief">
-        <p>I built the touch keyboard for <a href="word-eater.html">Word Eater</a>, now on <a href="https://play.google.com/store/apps/details?id=com.TeamWoreEater.WordEater" target="_blank" rel="noopener noreferrer">Google Play</a>. I lead the eight-person team behind <a href="space-bagelshop.html">Space BagelShop</a>.</p>
-        <div class="byline">Seoul, South Korea <a href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer">GitHub <img src="assets/ArrowUpRight.svg" alt="" width="11" height="11"></a><a class="internships" href="#experience">Internships at 111% &amp; LUS</a><a class="bio-shortcut" href="#about">About me ↓</a></div>
+    <section class="hero" aria-labelledby="role">
+      <div class="intro">
+        <h1 id="role">Unity Game<br>Programmer<span class="period">.</span></h1>
+        <p>I build controls, UI, and multiplayer systems in C# for PC and mobile games. I also write Unity tools that help designers catch errors early.</p>
+        <div class="actions">
+          <a class="cta pill" href="#games">View games <img class="icon" src="assets/ArrowDown.svg" width="14.35" height="14.35" alt=""></a>
+          <a class="github" href="https://github.com/hipop1109-dev" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/Github.svg" width="20.08" height="21.48" alt="">GitHub <img class="icon" src="assets/ArrowUpRight.svg" width="8.57" height="8.57" alt=""></a>
+        </div>
       </div>
+      <section class="stack" id="stack" aria-labelledby="tech-title">
+        <div class="stack-heading"><h2 id="tech-title">Tech stack</h2></div>
+        <details name="skills">
+          <summary>
+            <span class="category">Engine &amp; libraries</span>
+            <span class="tools"><b><img src="assets/unity.svg" alt="" width="22" height="22">Unity</b><b>FishNet</b><b>DOTween</b><b>Addressables</b></span>
+          </summary>
+          <p>I use Unity and Addressables for 2D and 3D games. I animated currency changes with DOTween in <a href="#island-monkey">Island Monkey</a> and used FishNet to sync a shared ember across four players in <a href="#co-op">So Hot!</a>.</p>
+        </details>
+        <details name="skills">
+          <summary>
+            <span class="category">Programming languages</span>
+            <span class="tools"><b><img src="assets/csharp.svg" alt="" width="22" height="22">C#</b><b><img src="assets/cplusplus.svg" alt="" width="22" height="22">C++</b><b><img src="assets/python.svg" alt="" width="22" height="22">Python</b><b><img src="assets/lua.svg" alt="" width="22" height="22">Lua</b></span>
+          </summary>
+          <p>C# is my primary language in Unity. For <a href="#word-eater">Word Eater</a>, I wrote the C# logic that turns movable Korean letters into syllables. A teammate’s Python service scores each guess against a hidden word.</p>
+        </details>
+        <details name="skills">
+          <summary>
+            <span class="category">Tools &amp; workflow</span>
+            <span class="tools"><b><img src="assets/git.svg" alt="" width="22" height="22">Git</b><b><img src="assets/sourcetree.svg" alt="" width="22" height="22">Sourcetree</b><b><img src="assets/plane.svg" alt="" width="22" height="22">Plane</b></span>
+          </summary>
+          <p>I use Git with Sourcetree and track tasks in Plane. I set up Windows builds on pull requests with GitHub Actions for <a href="space-bagelshop.html">Space BagelShop</a> and used Jenkins for <a href="#island-monkey">Island Monkey</a> builds.</p>
+        </details>
+        <details name="skills" class="ai-suite">
+          <summary>
+            <span class="category">AI tools</span>
+            <span class="tools"><b><img src="assets/chatgpt.svg" alt="" width="22" height="22">ChatGPT</b><b><img src="assets/gemini.svg" alt="" width="22" height="22">Gemini</b><b><img src="assets/claude.svg" alt="" width="22" height="22">Claude</b></span>
+          </summary>
+          <p>I use these tools for prototyping, code review and debugging.</p>
+        </details>
+      </section>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <div class="title"><h2 id="about-title">About me</h2></div>
+      <div class="bio">
+        <div class="portrait">
+          <img src="assets/Kyle-Chang.webp" alt="Kyle Chang" width="1837" height="2102" decoding="async">
+        </div>
+        <div class="identity">
+          <div>
+            <h3>Kyle Chang<span>.</span></h3>
+            <p>Seoul, South Korea</p>
+          </div>
+          <div class="profile-links">
+            <a class="mobile-resume" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
+            <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
+          </div>
+        </div>
+        <div class="story">
+          <p>I was studying web and mobile development when a friend recommended a game development course. In late 2024, I started making games in Unity.</p>
+          <p>Since then, I’ve built mobile games at 111% and LUS. Today I lead an eight-person team as product owner and build the gameplay systems, UI, and dialogue for Space BagelShop.</p>
+        </div>
+        <div class="background">
+          <section class="education" aria-labelledby="education-title">
+            <h3 id="education-title" class="mono">Education</h3>
+            <p class="university"><strong>Hansung University</strong> <span>Expected <time datetime="2027-02">Feb 2027</time></span></p>
+            <p>Computer Engineering</p><p class="tracks">Mobile Software and Web Engineering tracks</p>
+            <p class="bootcamp"><strong>LIKELION</strong> <span><time datetime="2024-09">Sep 2024</time> – <time datetime="2025-03">Mar 2025</time></span></p>
+            <p>Unity Game Development Bootcamp</p>
+          </section>
+          <section class="languages" aria-labelledby="languages-title">
+            <h3 id="languages-title" class="mono">Languages</h3>
+            <dl>
+              <div><dt>Korean</dt><dd>Native</dd></div>
+              <div><dt>English</dt><dd>Fluent</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+      <section class="profile-list" id="experience" aria-labelledby="experience-title">
+        <h3 id="experience-title">Experience</h3>
+        <div class="profile-entry">
+          <h4>111%</h4>
+          <p>Game Client Programmer Intern <span>Synced note spawns and input timing to the beat in a mobile rhythm prototype. Tuned swipe controls for repeated shots in a side-scrolling combat game.</span></p>
+          <span class="period-range mono">Sep–Dec 2025</span>
+        </div>
+        <div class="profile-entry">
+          <h4>LUS</h4>
+          <p>Game Client Programmer Intern <span>Handled Apps in Toss integration for two released games. Led early design discussions and coordinated build testing for our six-person team.</span></p>
+          <span class="period-range mono">Jul–Aug 2025</span>
+        </div>
+      </section>
+      <section class="profile-list" id="activities" aria-labelledby="activities-title">
+        <h3 id="activities-title">Leadership &amp; activities</h3>
+        <div class="profile-entry">
+          <h4>Hoegi-dong Makgeolli</h4>
+          <p>Product Owner &amp; Unity Developer <span>Coordinate the eight-person Space BagelShop team.</span></p>
+          <time class="mono" datetime="2026-03">2026–Present</time>
+        </div>
+        <div class="profile-entry">
+          <h4>KRAFTON</h4>
+          <p><a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="BETTER GROUND Mentee, read about the 2026 showcase on Inven Global (opens in a new tab)">BETTER GROUND Mentee <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a> <span>Demoed Space BagelShop at the final showcase.</span></p>
+          <time class="mono" datetime="2026">2026</time>
+        </div>
+        <div class="profile-entry">
+          <h4>NEXON</h4>
+          <p>MapleStory Hackathon <span>Participant</span></p>
+          <time class="mono" datetime="2026-07">2026</time>
+        </div>
+      </section>
+      <section class="profile-list honors" aria-labelledby="award-title">
+        <h3 id="award-title">Awards &amp; recognition</h3>
+        <div class="profile-entry honor-row" id="better-ground">
+          <h4>Judges’ Award</h4>
+          <p><a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a> <span>Game Concept (Space BagelShop)</span></p>
+          <time class="mono" datetime="2026-11">2026</time>
+        </div>
+        <div class="profile-entry honor-row">
+          <h4>Finalist</h4>
+          <a href="https://www.openaigame2026.com/" target="_blank" rel="noopener noreferrer">OpenAI Game Builders Seoul <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
+          <time class="mono" datetime="2026">2026</time>
+        </div>
+        <div class="profile-entry honor-row">
+          <h4>Judges’ Award</h4>
+          <a href="https://forum.gameaify.com/t/gameaify-ai-2025/231" target="_blank" rel="noopener noreferrer">GameAIfy AI Game Development Contest <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
+          <time class="mono" datetime="2025">2025</time>
+        </div>
+      </section>
     </section>
     <section id="games">
       <div class="title games-heading">
         <h2>Selected games</h2>
-        <svg class="elastic" aria-hidden="true" viewBox="0 0 600 42" preserveAspectRatio="none">
-          <path d="M0 21 H600" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
-        </svg>
-        <a class="more-link" href="#stack">Tech stack <span aria-hidden="true">↓</span></a>
+        <span class="mono tally">06 projects</span>
       </div>
       <div class="work-grid">
         <article id="space-bagelshop">
@@ -164,126 +282,6 @@
           </div>
         </details>
       </article>
-    </section>
-      <section class="stack" id="stack" aria-labelledby="tech-title">
-        <div class="title"><h2 id="tech-title">Tech stack</h2></div>
-        <div class="skill-grid">
-        <details name="skills">
-          <summary>
-            <span class="category">Engine &amp; libraries</span>
-            <span class="tools"><b><img src="assets/unity.svg" alt="" width="22" height="22">Unity</b><b>FishNet</b><b>DOTween</b><b>Addressables</b></span>
-          </summary>
-          <p>I use Unity and Addressables for 2D and 3D games. I animated currency changes with DOTween in <a href="#island-monkey">Island Monkey</a> and used FishNet to sync a shared ember across four players in <a href="#co-op">So Hot!</a>.</p>
-        </details>
-        <details name="skills">
-          <summary>
-            <span class="category">Programming languages</span>
-            <span class="tools"><b><img src="assets/csharp.svg" alt="" width="22" height="22">C#</b><b><img src="assets/cplusplus.svg" alt="" width="22" height="22">C++</b><b><img src="assets/python.svg" alt="" width="22" height="22">Python</b><b><img src="assets/lua.svg" alt="" width="22" height="22">Lua</b></span>
-          </summary>
-          <p>C# is my primary language in Unity. For <a href="#word-eater">Word Eater</a>, I wrote the C# logic that turns movable Korean letters into syllables. A teammate’s Python service scores each guess against a hidden word.</p>
-        </details>
-        <details name="skills">
-          <summary>
-            <span class="category">Tools &amp; workflow</span>
-            <span class="tools"><b><img src="assets/git.svg" alt="" width="22" height="22">Git</b><b><img src="assets/sourcetree.svg" alt="" width="22" height="22">Sourcetree</b><b><img src="assets/plane.svg" alt="" width="22" height="22">Plane</b></span>
-          </summary>
-          <p>I use Git with Sourcetree and track tasks in Plane. I set up Windows builds on pull requests with GitHub Actions for <a href="space-bagelshop.html">Space BagelShop</a> and used Jenkins for <a href="#island-monkey">Island Monkey</a> builds.</p>
-        </details>
-        <details name="skills" class="ai-suite">
-          <summary>
-            <span class="category">AI tools</span>
-            <span class="tools"><b><img src="assets/chatgpt.svg" alt="" width="22" height="22">ChatGPT</b><b><img src="assets/gemini.svg" alt="" width="22" height="22">Gemini</b><b><img src="assets/claude.svg" alt="" width="22" height="22">Claude</b></span>
-          </summary>
-          <p>I use these tools for prototyping, code review and debugging.</p>
-        </details>
-        </div>
-      </section>
-    <section id="about" aria-labelledby="about-title">
-      <div class="title"><h2 id="about-title">About me</h2></div>
-      <div class="bio">
-        <div class="portrait">
-          <img src="assets/Kyle-Chang.webp" alt="Kyle Chang" loading="lazy" width="1837" height="2102" decoding="async">
-        </div>
-        <div class="identity">
-          <div>
-            <h3>Kyle Chang</h3>
-            <p>Seoul, South Korea</p>
-          </div>
-          <div class="profile-links">
-            <a class="mobile-resume" href="resume.html" target="_blank" rel="noopener">Résumé <img src="assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
-            <a href="https://velog.io/@hipop1109-dev/posts" target="_blank" rel="noopener noreferrer">Dev blog (Korean) <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
-          </div>
-        </div>
-        <div class="story">
-          <p>I started making games in late 2024, when a friend recommended a Unity course. I was studying web and mobile development at Hansung University at the time.</p>
-          <p>One detail I worked on in So Hot! was <a href="so-hot.html#throw">where to put the ember’s shadow</a>. I draw it on the water as it crosses a river. Putting it on the riverbed would make the throw look too high to catch.</p>
-        </div>
-        <div class="background">
-          <section class="education" aria-labelledby="education-title">
-            <h3 id="education-title" class="mono">Education</h3>
-            <p class="university"><strong>Hansung University</strong> <span>Expected <time datetime="2027-02">Feb 2027</time></span></p>
-            <p>Computer Engineering</p><p class="tracks">Mobile Software and Web Engineering tracks</p>
-            <p class="bootcamp"><strong>LIKELION</strong> <span><time datetime="2024-09">Sep 2024</time> – <time datetime="2025-03">Mar 2025</time></span></p>
-            <p>Unity Game Development Bootcamp</p>
-          </section>
-          <section class="languages" aria-labelledby="languages-title">
-            <h3 id="languages-title" class="mono">Languages</h3>
-            <dl>
-              <div><dt>Korean</dt><dd>Native</dd></div>
-              <div><dt>English</dt><dd>Fluent</dd></div>
-            </dl>
-          </section>
-        </div>
-      </div>
-      <section class="profile-list" id="experience" aria-labelledby="experience-title">
-        <h3 id="experience-title">Experience</h3>
-        <div class="profile-entry">
-          <h4>111%</h4>
-          <p>Game Client Programmer Intern <span>Synced note spawns and input timing to the beat in a mobile rhythm prototype. Tuned swipe controls for repeated shots in a side-scrolling combat game.</span></p>
-          <span class="period-range mono">Sep–Dec 2025</span>
-        </div>
-        <div class="profile-entry">
-          <h4>LUS</h4>
-          <p>Game Client Programmer Intern <span>Handled Apps in Toss integration for two released games. Led early design discussions and coordinated build testing for our six-person team.</span></p>
-          <span class="period-range mono">Jul–Aug 2025</span>
-        </div>
-      </section>
-      <section class="profile-list" id="activities" aria-labelledby="activities-title">
-        <h3 id="activities-title">Leadership &amp; activities</h3>
-        <div class="profile-entry">
-          <h4>Hoegi-dong Makgeolli</h4>
-          <p>Product Owner &amp; Unity Developer <span>Coordinate the eight-person Space BagelShop team.</span></p>
-          <time class="mono" datetime="2026-03">2026–Present</time>
-        </div>
-        <div class="profile-entry">
-          <h4>KRAFTON</h4>
-          <p><a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="BETTER GROUND Mentee, read about the 2026 showcase on Inven Global (opens in a new tab)">BETTER GROUND Mentee <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a> <span>Demoed Space BagelShop at the final showcase.</span></p>
-          <time class="mono" datetime="2026">2026</time>
-        </div>
-        <div class="profile-entry">
-          <h4>NEXON</h4>
-          <p>MapleStory Hackathon <span>Participant</span></p>
-          <time class="mono" datetime="2026-07">2026</time>
-        </div>
-      </section>
-      <section class="profile-list honors" aria-labelledby="award-title">
-        <h3 id="award-title">Awards &amp; recognition</h3>
-        <div class="profile-entry honor-row" id="better-ground">
-          <h4>Judges’ Award</h4>
-          <p><a href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026 showcase coverage on Inven Global" aria-label="KRAFTON BETTER GROUND University, read about the 2026 showcase on Inven Global (opens in a new tab)">KRAFTON BETTER GROUND University <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a> <span>Game Concept (Space BagelShop)</span></p>
-          <time class="mono" datetime="2026-11">2026</time>
-        </div>
-        <div class="profile-entry honor-row">
-          <h4>Finalist</h4>
-          <a href="https://www.openaigame2026.com/" target="_blank" rel="noopener noreferrer">OpenAI Game Builders Seoul <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
-          <time class="mono" datetime="2026">2026</time>
-        </div>
-        <div class="profile-entry honor-row">
-          <h4>Judges’ Award</h4>
-          <a href="https://forum.gameaify.com/t/gameaify-ai-2025/231" target="_blank" rel="noopener noreferrer">GameAIfy AI Game Development Contest <img src="assets/ArrowUpRight.svg" width="10" height="10" alt=""></a>
-          <time class="mono" datetime="2025">2025</time>
-        </div>
-      </section>
     </section>
   </main>
   <footer id="contact" aria-labelledby="contact-title">

@@ -5,44 +5,6 @@
   const pointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const canHover = () => pointer.matches && !motion.matches;
 
-  // The divider follows the pointer by a few pixels and settles at rest.
-  const line = document.querySelector('.elastic');
-  const path = line.querySelector('path');
-  const straight = path.getAttribute('d');
-  let x = 300, y = 0, target = 0, velocity = 0, frame = 0, previousTime = 0;
-
-  function settle(now) {
-    const step = Math.min((now - previousTime) / 16.67, 1.5);
-    previousTime = now;
-    velocity = (velocity + (target - y) * 0.16 * step) * Math.pow(0.63, step);
-    y += velocity * step;
-    const quiet = Math.abs(target - y) < 0.04 && Math.abs(velocity) < 0.04;
-    if (quiet) y = target;
-    const d = 21 + y;
-    path.setAttribute('d', y === 0 ? straight :
-      `M0 21 C${x * .52} 21 ${x * .73} ${d} ${x} ${d} C${x + (600-x) * .27} ${d} ${x + (600-x) * .48} 21 600 21`);
-    frame = quiet ? 0 : requestAnimationFrame(settle);
-    if (quiet) velocity = 0;
-  }
-  function bend(value) {
-    target = value;
-    if (!frame) {
-      previousTime = performance.now();
-      frame = requestAnimationFrame(settle);
-    }
-  }
-  line.addEventListener('pointermove', event => {
-    if (!canHover() || event.pointerType === 'touch') return;
-    const bounds = line.getBoundingClientRect();
-    x = Math.min(552, Math.max(48, 600 * (event.clientX - bounds.left) / bounds.width));
-    line.classList.add('touched');
-    bend(3 + 5 * (2 * (event.clientY - bounds.top) / bounds.height - 1));
-  });
-  line.addEventListener('pointerleave', () => {
-    line.classList.remove('touched');
-    if (canHover()) bend(0);
-  });
-
   // Only the selected project loads a clip. Keep the primary link usable during playback.
   let current = null, timer = 0, progressFrame = 0;
   function stop() {
@@ -126,13 +88,6 @@
   document.addEventListener('keydown', event => { if (event.key === 'Escape') stop(); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
   window.addEventListener('pagehide', stop);
-  function reset() {
-    stop();
-    cancelAnimationFrame(frame);
-    y = target = frame = velocity = 0;
-    path.setAttribute('d', straight);
-    line.classList.remove('touched');
-  }
-  motion.addEventListener('change', reset);
-  pointer.addEventListener('change', reset);
+  motion.addEventListener('change', stop);
+  pointer.addEventListener('change', stop);
 })();
