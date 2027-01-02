@@ -5,12 +5,12 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>미기록 구역 · 장조성</title>
-  <meta name="description" content="미기록 구역의 CCTV 이상 현상이 발생하고 신고로 복구되는 과정과 정전 및 근무 실패 처리 방식을 소개합니다.">
+  <meta name="description" content="병동의 CCTV에 나타난 이상 현상을 신고하면 원래 상태로 돌아가는 과정과 정전 중 타이머 및 입력 처리 방식을 소개합니다.">
   <link rel="canonical" href="https://hipop1109-dev.github.io/ko/unopened-area.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="장조성 · Unity 게임 클라이언트 개발자">
   <meta property="og:title" content="미기록 구역 · 장조성">
-  <meta property="og:description" content="미기록 구역의 CCTV 이상 현상이 발생하고 신고로 복구되는 과정과 정전 및 근무 실패 처리 방식을 소개합니다.">
+  <meta property="og:description" content="병동의 CCTV에 나타난 이상 현상을 신고하면 원래 상태로 돌아가는 과정과 정전 중 타이머 및 입력 처리 방식을 소개합니다.">
   <meta property="og:url" content="https://hipop1109-dev.github.io/ko/unopened-area.html">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="en" href="https://hipop1109-dev.github.io/unopened-area.html">
   <link rel="alternate" hreflang="ko" href="https://hipop1109-dev.github.io/ko/unopened-area.html">
   <link rel="alternate" hreflang="x-default" href="https://hipop1109-dev.github.io/unopened-area.html">
-  <link rel="stylesheet" href="../lang.css?v=bafbc6d9">
+  <link rel="stylesheet" href="../lang.css?v=ko2">
   <script src="../language.js?v=2573a9a9" defer></script>
 </head>
 <body class="case unopened-area" id="top">
@@ -46,7 +46,7 @@
       <div class="lede">
         <p class="mono eyebrow">PC WebGL   /   관찰형 공포</p>
         <h1 id="project-title">미기록<br><span class="gap"> </span>구역</h1>
-        <p>병동의 CCTV를 지켜보며 달라진 점을 신고합니다. 감시 도중 발생하는 정전을 포함해 첫 이틀의 야간 근무를 구현했습니다.</p>
+        <p>CCTV로 병동을 살피며 평소와 달라진 점을 찾아 신고하는 공포 게임입니다. 1·2일 차의 이상 현상과 신고 판정, 정전 복구를 구현했습니다.</p>
         <div class="play-links">
           <a class="trailer" href="https://play.unity.com/en/games/1047f6b1-3032-47a1-afe2-21e6e1f6b025/6646riw66gdioq1royxrq" target="_blank" rel="noopener noreferrer">브라우저에서 플레이 <img src="../assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
           <a class="trailer" href="https://www.youtube.com/watch?v=5OqhssC3a-w" target="_blank" rel="noopener noreferrer">전체 영상 <img src="../assets/ArrowUpRight.svg" alt="" width="11" height="11"></a>
@@ -75,13 +75,13 @@
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">첫 이틀의 야간 근무</h2>
-          <p>팀장이 초기 시스템과 3일 차를, 아트 팀원이 시설과 캐릭터를 맡았습니다. 저는 1·2일 차의 첫 전화부터 감시, 신고, 정전, 결과 화면까지 구현하고 사운드와 저장, 재시도 기능도 맡았습니다.</p>
+          <h2 id="role-title">1·2일 차 야간 근무</h2>
+          <p>첫 전화를 받고 감시를 시작하는 장면부터 신고·정전·근무 종료까지 구현했습니다. 사운드와 저장, 재시도 기능도 맡았습니다. 팀장은 초기 시스템과 3일 차를, 아트 팀원은 시설과 캐릭터를 담당했습니다.</p>
         </section>
         <section id="anomalies" aria-labelledby="anomaly-title">
           <p class="mono eyebrow">이상 현상 시스템</p>
           <h2 id="anomaly-title">30도 기울어진 벽시계</h2>
-          <p>첫날 밤, 치료실의 벽시계가 살짝 기울어집니다. 놓치기 쉬운 변화입니다. 플레이어는 40초 안에 무엇이 달라졌는지 찾아 신고해야 합니다.</p>
+          <p>첫날 밤, 치료실 벽시계가 30도 기울어집니다. 플레이어가 40초 안에 이 변화를 찾아 신고하면 시계가 제자리로 돌아옵니다.</p>
           <figure class="report-example" data-sequence>
             <div class="screen">
               <img data-frame src="../assets/unopened-area/clock.webp" alt="치료실 차트 거치대 위로 기울어진 시계">
@@ -95,18 +95,18 @@
                 <button type="button" aria-pressed="false">원상 복구</button>
               </div>
               <div class="notes" aria-live="polite">
-                <p data-note>침상 옆 수납장 위의 시계가 30도 돌아갑니다. 어떤 물체를 얼마나 회전시킬지는 이벤트 데이터에 지정했습니다.</p>
-                <p data-note hidden>플레이어가 치료실 → 벽시계 → 상태 변화를 선택하면 세 항목을 현재 진행 중인 이상 현상과 대조해 신고를 판정합니다.</p>
-                <p data-note hidden>일치하는 신고가 들어오면 해당 이벤트는 더 이상 신고를 받지 않습니다. 화면의 노이즈가 걷히면 시계는 원래 각도로 돌아와 있습니다.</p>
+                <p data-note>이벤트 데이터에 대상 오브젝트와 회전 각도를 지정했습니다. 이벤트가 시작되면 치료실의 벽시계가 30도 기울어집니다.</p>
+                <p data-note hidden>신고 화면에서 고른 방·대상·변화 유형을 진행 중인 이벤트와 비교합니다. 이 경우에는 ‘치료실 → 벽시계 → 상태 변화’가 모두 일치해야 합니다.</p>
+                <p data-note hidden>신고가 맞으면 같은 현상을 다시 신고할 수 없도록 막습니다. 화면에 노이즈가 낀 사이 시계를 원래 각도로 되돌립니다.</p>
               </div>
             </figcaption>
           </figure>
-          <p>1·2일 차의 이상 현상은 ScriptableObject 39개에 정의했습니다. 기존 스케줄러를 확장하고 데이터를 씬 오브젝트에 연결했습니다. 스케줄러는 발생 시점을 정하고, 별도 서비스는 변화 적용과 신고 판정, 복구를 담당합니다.</p>
+          <p>1·2일 차의 이상 현상 39개를 ScriptableObject로 정의하고 각 카메라에 보이는 오브젝트와 연결했습니다. 기존 스케줄러를 확장해 발생 시점을 관리하고, 변화 적용과 신고 판정, 원상 복구는 별도 서비스로 분리했습니다.</p>
         </section>
         <section id="blackout" aria-labelledby="blackout-title">
           <p class="mono eyebrow">진행 중단 처리</p>
-          <h2 id="blackout-title">정전 중에는 신고 시간도 멈추도록</h2>
-          <p>정전이 나면 모니터를 떠나 차단기를 올려야 합니다. 이때도 신고 시간이 흐르면 볼 수조차 없었던 이상 현상을 놓치게 됩니다.</p>
+          <h2 id="blackout-title">전력이 돌아와도 신고 버튼이 잠겨 있어야 할 때</h2>
+          <p>정전이 나면 모니터를 떠나 차단기를 올려야 합니다. 감시할 수 없는 동안에는 신고 시간을 멈춰야 하고, 전력이 돌아온 뒤에도 정전 전의 조작 제한은 유지해야 합니다.</p>
           <figure class="dialogue-shot">
             <div class="film blackout">
           <video playsinline muted controls preload="none" poster="../assets/unopened-area/breaker.webp" aria-label="손전등으로 차단기를 찾아 전원을 복구하고 관제실로 돌아오는 장면" src="../assets/unopened-area/blackout.mp4"></video>
@@ -116,14 +116,14 @@
         </div>
             <figcaption>1일 차에 손전등으로 차단기를 찾아 전원을 복구하고 모니터 앞으로 돌아오는 장면입니다.</figcaption>
           </figure>
-          <p>정전 직전에 근무 진행 상태와 타이머, 이벤트 스케줄러, 조작 가능 여부를 저장했습니다. 차단기를 올리면 그 상태로 복구합니다. 정전 전에 신고가 잠겨 있었다면 복구 후에도 잠긴 채로 유지됩니다.</p>
+          <p>정전 직전에 근무 진행 여부와 다음 이벤트까지 남은 시간, 신고 타이머, CCTV 조작과 신고 가능 여부를 각각 저장합니다. 차단기를 올리면 저장한 값으로 복구합니다. 예를 들어 정전 전에 CCTV만 조작할 수 있었다면 전력이 돌아와도 신고 버튼은 잠겨 있습니다.</p>
           <div class="sources" role="group" aria-label="팀 저장소의 관련 코드"><span>GitHub 팀 저장소</span><a href="https://github.com/superjoung/UnopenedArea-2026-06-19_23-16-59/blob/0884845027fe4414cb7d771ce55e96d0da8e12bb/Assets/Scripts/CCTV/Day1FlowController.cs#L905-L951" class="sample" target="_blank" rel="noopener noreferrer">입력 중단과 복구 <img width="10" height="10" alt="" src="../assets/ArrowUpRight.svg"></a></div>
         </section>
         <section id="failure" aria-labelledby="failure-title">
           <p class="mono eyebrow">실패 연출</p>
-          <h2 id="failure-title">마지막 장면이 끊기지 않게</h2>
-          <p>이상 현상이 발생하면 CCTV 화면이 잠깐 깜빡일 수 있습니다. 이 효과가 실패 연출과 겹치면 마지막 장면이 도중에 끊겼습니다.</p>
-          <p>오신고나 신고 누락이 한도에 도달하는 즉시 실패 처리를 우선하도록 바꿨습니다. 새 이벤트 예약과 진행 중인 타이머를 멈추고 깜빡임을 취소한 뒤, 신고 입력을 차단하고 마지막 연출을 재생합니다.</p>
+          <h2 id="failure-title">근무 실패 연출이 끊기던 문제</h2>
+          <p>이상 현상이 발생할 때 CCTV가 깜빡이는 효과와 근무 실패 연출이 겹치면 마지막 장면이 도중에 끊겼습니다.</p>
+          <p>오신고나 신고 누락이 한도에 이르면 실패 처리를 먼저 시작합니다. 새 이벤트 예약과 타이머를 멈추고 깜빡임을 취소한 뒤, 신고 입력을 차단하고 마지막 장면을 재생합니다.</p>
         </section>
       </div>
     </div>

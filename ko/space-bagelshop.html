@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://hipop1109-dev.github.io/space-bagelshop.html">
   <link rel="alternate" hreflang="ko" href="https://hipop1109-dev.github.io/ko/space-bagelshop.html">
   <link rel="alternate" hreflang="x-default" href="https://hipop1109-dev.github.io/space-bagelshop.html">
-  <link rel="stylesheet" href="../lang.css?v=bafbc6d9">
+  <link rel="stylesheet" href="../lang.css?v=ko2">
   <script src="../language.js?v=2573a9a9" defer></script>
 </head>
 <body class="case" id="top">
@@ -45,7 +45,8 @@
       <div class="lede">
         <p class="mono eyebrow">PC   /   STOVE·Steam 출시 준비 중</p>
         <h1 id="project-title">우주적<br><span class="gap"> </span>베이글샵</h1>
-        <p>핀볼 오븐에서 반죽을 튕겨 같은 베이글끼리 합성하고 외계인 손님에게 판매합니다. Unity로 가게 UI와 하루 진행 흐름을 구현했습니다.</p>
+        <p>오븐에서 반죽을 튕겨 베이글을 굽고, 같은 베이글끼리 합쳐 손님에게 판매합니다. 주문부터 정산까지 하루 진행과 가게 UI를 구현했습니다.</p>
+        <a class="trailer" href="https://hipop1109.itch.io/space-bagel" rel="noopener noreferrer" target="_blank" style="margin-right:20px">데모 플레이 <span>itch.io ↗</span></a>
         <a class="trailer" href="https://youtu.be/cVwtv_O5IuQ" rel="noopener noreferrer" target="_blank">트레일러 보기 <span>0:59</span><img src="../assets/ArrowUpRight.svg" width="12" height="12" alt=""></a>
       </div>
       <div class="film oven-closeup">
@@ -71,16 +72,16 @@
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">첫 주문부터 하루 정산까지</h2>
-          <p>PO로서 8인 팀의 일정과 작업 방식을 조율합니다. 아트와 기획 팀원이 설계한 화면을 Unity에서 구현하고 주문, 판매, 하루 정산이 이어지도록 만들었습니다.</p>
-          <p>스킬 데이터 검증 도구를 만들고, PR을 열 때마다 Windows 빌드가 실행되도록 자동화했습니다. 물리, 탄성선, 손님, 스킬은 다른 개발자들과 함께 구현했습니다.</p>
+          <h2 id="role-title">게임 진행과 UI 구현</h2>
+          <p>8인 팀의 PO로 일정과 업무 분담을 조율합니다. 기획·아트 팀원과 화면 구성을 정하고, Unity에서 주문 접수부터 판매와 하루 정산까지 이어지는 UI를 구현했습니다.</p>
+          <p>스킬 데이터의 오류를 검사하는 도구를 만들고 GitHub Actions로 Windows 빌드를 자동화했습니다. 탄성선과 물리 처리, 손님 행동, 스킬은 다른 개발자들과 함께 구현했습니다.</p>
           <a class="recognition" href="https://www.invenglobal.com/articles/28619/krafton-hosts-better-ground-university-outcome-sharing-event" target="_blank" rel="noopener noreferrer" title="2026년 성과공유회 기사 보기" aria-label="2026 크래프톤 베터그라운드 유니버시티 게임 기획 부문 심사위원상, 성과공유회 기사 새 탭에서 보기">2026 크래프톤 베터그라운드 유니버시티 · 게임 기획 부문 심사위원상 <img src="../assets/ArrowUpRight.svg" alt="" width="10" height="10"></a>
         </section>
         <section id="merge" aria-labelledby="merge-title">
           <p class="mono eyebrow">게임플레이 프로그래밍</p>
-          <h2 id="merge-title">합성할 때마다 점수가 두 배가 된다면</h2>
-          <p>베이글은 표적에 부딪힐 때마다 점수를 얻습니다. 처음에는 합성할 때 두 점수를 그대로 더했습니다. 같은 점수끼리 계속 합치면 매번 점수가 두 배로 뛰었습니다.</p>
-          <p>높은 쪽 점수는 보장하고, 합성 단계가 오를수록 낮은 쪽의 반영 비율을 줄였습니다. 각각 10번씩 맞힌 베이글 두 개를 합치면 1단계에서는 16.1점, 3단계에서는 11.7점이 됩니다.</p>
+          <h2 id="merge-title">합성을 반복할수록 커지는 점수 차이</h2>
+          <p>베이글은 오븐 안의 표적을 맞힐 때마다 점수를 얻습니다. 처음에는 합성할 때 두 점수를 더했습니다. 10점짜리 두 개가 20점이 되고, 20점짜리 두 개는 다시 40점이 되니 후반에는 합성 횟수가 점수를 좌우했습니다.</p>
+          <p>기획 회의에서 높은 쪽 점수는 보장하되 합성 단계가 오를수록 낮은 쪽의 기여도를 줄이기로 했습니다. 두 베이글이 각각 10점이라면 1단계에서는 16.1점, 3단계에서는 11.7점이 됩니다.</p>
           <figure class="merge-study" aria-labelledby="merge-caption">
             <fieldset>
               <legend>두 베이글의 적중 횟수</legend>
@@ -95,14 +96,14 @@
                 <div class="hit-row"><span>3단계</span><i style="--even:58.5%;--mixed:50%" aria-hidden="true"></i><b><span>11.7</span><span>10.0</span></b></div>
               </div>
             </fieldset>
-            <figcaption id="merge-caption">각 행은 같은 두 베이글을 합성한 결과입니다. 스킬 보너스를 제외하고 소수점 첫째 자리까지 표시했습니다.</figcaption>
+            <figcaption id="merge-caption">두 베이글의 기본 적중 점수만 비교했습니다. 스킬 보너스는 합성 점수를 계산한 뒤 따로 더합니다.</figcaption>
           </figure>
-          <p>저장된 레벨과 실제 합성 순서가 다른 베이글도 있었습니다. 이제 합성 가능 여부와 점수 계산 모두 합성 경로에서의 순서를 기준으로 삼습니다.</p>
+          <p>일부 베이글은 저장된 레벨과 실제 합성 순서가 달랐습니다. 같은 조합에 서로 다른 단계가 적용되지 않도록 합성 가능 여부와 점수 계산 모두 합성 경로상의 순서를 기준으로 통일했습니다.</p>
         </section>
         <section id="maps" aria-labelledby="maps-title">
           <p class="mono eyebrow">Unity 에디터 · 개발 중</p>
-          <h2 id="maps-title">네 가지 오븐 배치 비교</h2>
-          <p>기본형과 분기형은 표적을 놓을 자리가 각각 27개입니다. 개수는 같아도 간격에 따라 반죽의 경로가 달라집니다. 여러 번 비교할 수 있도록 반죽을 자동으로 떨어뜨리고 적중 횟수와 오븐 체류 시간을 CSV로 내보내는 에디터 도구를 만들었습니다.</p>
+          <h2 id="maps-title">표적 수가 같은 두 오븐의 차이</h2>
+          <p>기본형과 분기형은 표적 자리가 27개로 같습니다. 배치에 따라 반죽이 표적을 몇 번 맞히고 오븐 안에 얼마나 머무는지 비교하려고, 반죽을 자동으로 투입해 두 값을 CSV로 저장하는 Unity 에디터 도구를 만들었습니다.</p>
           <figure class="oven-layouts" aria-labelledby="layout-caption">
             <div class="layout-grid">
               <div><img src="../assets/bagel/layout-standard.svg" width="212" height="138" alt="표적을 지그재그로 배치한 기본형"><strong>기본형</strong> <span>27개</span></div>
@@ -110,15 +111,15 @@
               <div><img src="../assets/bagel/layout-mini.svg" width="212" height="138" alt="작은 고리 여러 개로 이루어진 배치"><strong>작은 도넛형</strong> <span>45개</span></div>
               <div><img src="../assets/bagel/layout-medium.svg" width="212" height="138" alt="큰 고리 모양으로 배치한 표적"><strong>중간 도넛형</strong> <span>34개</span></div>
             </div>
-            <figcaption id="layout-caption">점 하나는 데모에서 표적을 놓을 수 있는 자리 하나를 뜻합니다.</figcaption>
+            <figcaption id="layout-caption">점은 각 배치에서 표적을 놓을 수 있는 자리입니다.</figcaption>
           </figure>
-          <p>복제된 반죽까지 세면 적중 횟수가 부풀려져 원본 반죽만 추적했습니다. 벽에 닿은 횟수는 빼고, 제한 시간을 넘긴 경우는 따로 기록했습니다.</p>
-          <p>초반 며칠이 지나면 저장 파일별 시드로 네 맵의 순서를 섞어 한 번씩 보여줍니다. 시드 1만 개로 시험했을 때 이전 주기의 마지막 맵이 다음 주기에 바로 반복된 경우는 없었습니다.</p>
+          <p>한 번 던진 반죽의 경로만 비교하려고 복제된 반죽과 벽 충돌은 집계에서 제외했습니다. 제한 시간 안에 빠져나오지 못한 경우는 별도로 기록했습니다. 현재는 네 배치의 측정값을 비교하는 단계입니다.</p>
+          <p>맵이 연달아 나오는지도 따로 확인했습니다. 초반 이후에는 저장 파일별 시드로 네 맵의 순서를 섞습니다. 시드 1만 개를 테스트한 결과, 한 묶음의 마지막 맵이 다음 묶음의 첫 맵으로 나온 경우는 없었습니다.</p>
         </section>
         <section id="shop" aria-labelledby="shop-title">
           <p class="mono eyebrow">판매 화면</p>
-          <h2 id="shop-title">굽는 화면과 판매 화면 분리</h2>
-          <p>플레이테스트에서 시선이 분산된다는 의견이 나왔습니다. 반죽이 떨어지는 동안 다음 조준 위치와 손님 주문, 식힘망 위의 베이글을 동시에 확인해야 했습니다.</p>
+          <h2 id="shop-title">굽기에 집중할 수 있도록 판매 화면 분리</h2>
+          <p>플레이테스트에서 시선이 분산된다는 의견이 나왔습니다. 반죽을 튕기며 다음 위치를 조준하는 중에도 화면 양쪽의 주문 목록과 식힘망을 번갈아 봐야 했습니다.</p>
           <figure class="board">
             <div class="screen">
               <img src="../assets/bagel/oven.webp" width="1440" height="810" alt="왼쪽에 주문 목록, 오븐에 탄성선 두 개, 아래 식힘망에 베이글이 놓인 이전 버전">
@@ -138,14 +139,14 @@
               </div>
             </figcaption>
           </figure>
-          <p class="shop-update">지금은 굽기가 끝난 뒤 별도 화면에서 판매하도록 개편하고 있습니다. 팀원이 만드는 주문 카드에 미션 데이터의 베이글 종류와 등급, 수량, 보상을 연결했습니다. 주문을 채우면 미션이 진행됩니다.</p>
+          <p class="shop-update">굽기를 마친 뒤 판매 화면으로 넘어가도록 개편 중입니다. 팀원이 만든 주문 카드에 미션별 베이글 종류와 등급, 수량, 보상을 연결하고 주문을 채우면 미션에 반영되도록 구현했습니다.</p>
         </section>
         <aside class="game-notes" aria-label="그 밖의 구현">
           <figure id="physics">
             <img loading="lazy" src="../assets/bagel/targets.webp" width="800" height="800" alt="충돌한 순간부터 원래 모양을 되찾을 때까지 다섯 열로 비교한 표적 반응">
             <figcaption>
               <h3>표적별 충돌 연출</h3>
-              <p>나사는 돌아가고 버터는 눌립니다. 충돌 판정과 점수 계산을 건드리지 않고 여섯 가지 반응을 각각 조정했습니다.</p>
+              <p>표적에 부딪히면 나사는 돌아가고 버터는 눌립니다. 충돌 판정과 점수 계산은 공통으로 처리하고 여섯 가지 반응은 따로 조정할 수 있게 했습니다.</p>
             </figcaption>
           </figure>
           <figure id="dialogue">
@@ -157,7 +158,7 @@
             </div>
             <figcaption>
               <h3>손님 입장 장면 건너뛰기</h3>
-              <p>대사를 너무 빨리 넘기면 손님이 화면 밖에 남았습니다. 건너뛰기를 누르면 장면이 끝날 때의 위치를 바로 적용하고, 가게에 다시 들어왔을 때도 손님이 제자리에 있는지 확인했습니다.</p>
+              <p>입장 대사를 빠르게 넘기면 손님이 화면 밖에 남는 문제가 있었습니다. 건너뛰는 순간 입장 연출의 마지막 위치로 옮기고, 가게에 다시 들어와도 손님이 제자리에 있는지 확인했습니다.</p>
             </figcaption>
           </figure>
         </aside>

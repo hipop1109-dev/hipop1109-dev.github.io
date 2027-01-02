@@ -5,12 +5,12 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>앗뜨거 원시인 · 장조성</title>
-  <meta name="description" content="Unity 6와 FishNet으로 혼자 다시 만든 협동 게임 앗뜨거 원시인의 투척, 캐치 판정, 팀 리스폰 구현을 소개합니다.">
+  <meta name="description" content="Unity 6와 FishNet으로 다시 만든 4인 협동 게임입니다. 불씨를 던지고 받는 조작과 서버 판정, 팀 리스폰을 구현했습니다.">
   <link rel="canonical" href="https://hipop1109-dev.github.io/ko/so-hot.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="장조성 · Unity 게임 클라이언트 개발자">
   <meta property="og:title" content="앗뜨거 원시인 · 장조성">
-  <meta property="og:description" content="Unity 6와 FishNet으로 혼자 다시 만든 협동 게임 앗뜨거 원시인의 투척, 캐치 판정, 팀 리스폰 구현을 소개합니다.">
+  <meta property="og:description" content="Unity 6와 FishNet으로 다시 만든 4인 협동 게임입니다. 불씨를 던지고 받는 조작과 서버 판정, 팀 리스폰을 구현했습니다.">
   <meta property="og:url" content="https://hipop1109-dev.github.io/ko/so-hot.html">
   <meta property="og:image" content="https://hipop1109-dev.github.io/assets/portfolio-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
   <link rel="alternate" hreflang="en" href="https://hipop1109-dev.github.io/so-hot.html">
   <link rel="alternate" hreflang="ko" href="https://hipop1109-dev.github.io/ko/so-hot.html">
   <link rel="alternate" hreflang="x-default" href="https://hipop1109-dev.github.io/so-hot.html">
-  <link rel="stylesheet" href="../lang.css?v=bafbc6d9">
+  <link rel="stylesheet" href="../lang.css?v=ko2">
   <script src="../language.js?v=2573a9a9" defer></script>
 </head>
 <body class="case" id="top">
@@ -47,7 +47,7 @@
       <div class="lede">
         <p class="mono eyebrow">PC   /   3D 협동   /   개발 중</p>
         <h1 id="project-title" class="solo">앗뜨거 원시인</h1>
-        <p>최대 네 명이 불씨 하나를 주고받으며 산을 오릅니다. Unity 6로 혼자 다시 개발하면서 누가 불씨를 받았는지 서버가 판단하도록 만들었습니다.</p>
+        <p>최대 네 명이 불씨 하나를 주고받으며 산을 오릅니다. 5인 팀에서 만들었던 게임을 혼자 다시 개발하며 투척 조작과 서버의 캐치 판정을 설계했습니다.</p>
         <a class="trailer" href="#timing">캐치 판정 체험 <img class="icon" src="../assets/ArrowDown.svg" width="13" height="13" alt=""></a>
       </div>
       <div class="film highlights">
@@ -73,15 +73,15 @@
       </nav>
       <div class="article">
         <section id="role" aria-labelledby="role-title">
-          <h2 id="role-title">함께 산을 올라야 하는 이유</h2>
-          <p>2025년 원작은 제가 팀장을 맡아 다섯 명이 만들었습니다. 혼자 다시 만들 때는 각자 앞서 달릴 수 있는 상황에서도 서로 불씨를 건넬 이유를 만들고 싶었습니다.</p>
-          <p>3인칭 조작과 캐릭터 애니메이션, 산악 코스, 로비와 네트워크를 구현했습니다. 협동 플레이에서는 한 명이 강 너머로 불씨를 던지고 다른 한 명이 공중에서 받아야 합니다. 건너편 땅에 떨어진 뒤 주우면 통과할 수 없습니다.</p>
+          <h2 id="role-title">강을 건너려면 공중에서 받아야 합니다</h2>
+          <p>2025년 원작에서는 5인 팀의 팀장을 맡았습니다. 혼자 다시 개발하면서 각자 앞서 달리던 플레이어들이 잠시 멈춰 호흡을 맞춰야 하는 구간을 만들고 싶었습니다.</p>
+          <p>강 앞에서는 한 명이 불씨를 던지고 다른 한 명이 공중에서 받아야 합니다. 건너편에 떨어진 뒤 주우면 통과할 수 없습니다. 이 과정을 함께 플레이할 수 있도록 3인칭 조작과 애니메이션, 산악 코스, 로비와 네트워크를 구현했습니다.</p>
         </section>
         <section id="throw" aria-labelledby="throw-title">
           <p class="mono eyebrow">투척</p>
-          <h2 id="throw-title">날아가는 중간에 사라지는 궤적</h2>
-          <p>궤적을 끝까지 보여주니 던지는 사람이 착지점을 정확히 알 수 있었습니다. 두 사람이 함께 거리를 가늠하도록 실제 비행은 그대로 두고 안내선만 줄였습니다.</p>
-          <p>미리보기에도 실제 투척과 같은 시뮬레이션을 사용해 첫 충돌이나 수면 접촉까지 계산합니다. 점선은 점점 흐려져 예상 비행 시간의 55% 지점에서 사라집니다.</p>
+          <h2 id="throw-title">투척 궤적이 중간에 사라지는 이유</h2>
+          <p>처음에는 착지점과 캐치 가능 여부까지 미리 보였습니다. 던지는 사람 혼자 조준을 끝낼 수 있어, 둘이 거리를 가늠하고 받을 위치를 맞추도록 안내를 줄였습니다.</p>
+          <p>조준할 때도 실제 투척과 같은 계산으로 첫 충돌이나 수면에 닿을 때까지의 궤적을 구합니다. 비행 경로와 캐치 판정은 유지한 채 점선만 예상 비행 시간의 55% 지점에서 사라지도록 했습니다.</p>
           <figure class="arc">
             <div class="screen">
               <img src="../assets/so-hot/preview.png" alt="불씨를 든 캐릭터와 앞길에 표시된 희미한 원">
@@ -95,17 +95,17 @@
                 <button type="button" aria-pressed="false">수면 위</button>
               </div>
               <div class="notes" aria-live="polite">
-                <p>희미한 원으로 대략적인 착지 범위를 알려 줍니다. 멀리 던질수록 원을 키워 정확한 착지점은 직접 가늠하게 했습니다.</p>
-                <p hidden>손을 떠난 불씨 바로 아래에 그림자가 따라다닙니다. 지면에 가까워지면 그림자도 작아집니다.</p>
-                <p hidden>강에서는 그림자를 수면에 그립니다. 강바닥에 그리면 받는 사람이 불씨의 높이를 잘못 짐작할 수 있습니다.</p>
+                <p>착지할 만한 범위에 흐린 원을 표시합니다. 멀리 던질수록 원이 커집니다.</p>
+                <p hidden>불씨 바로 아래에 그림자를 표시합니다. 지면에 가까워질수록 작고 선명해져 받는 사람이 높이를 가늠할 수 있습니다.</p>
+                <p hidden>강에서는 강바닥 대신 수면을 기준으로 그림자를 표시합니다. 불씨가 물에 닿기까지 남은 거리를 읽을 수 있습니다.</p>
               </div>
             </figcaption>
           </figure>
         </section>
         <section id="catch" aria-labelledby="catch-title">
           <p class="mono eyebrow">캐치 판정</p>
-          <h2 id="catch-title">입력은 제때 했는데 패킷이 늦었다면</h2>
-          <p>E 키를 제때 눌러도 호스트에 입력이 늦게 도착할 수 있습니다. FishNet으로 키를 누른 시각을 보내고, 서버는 최대 240ms 전까지의 입력을 인정해 불씨의 예상 도착 시각과 비교합니다.</p>
+          <h2 id="catch-title">제때 누른 입력이 서버에 늦게 도착한다면</h2>
+          <p>E 키를 누르면 FishNet의 네트워크 시각을 함께 보냅니다. 서버는 전송 지연을 최대 240ms까지 보정한 뒤, 키를 누른 시각과 불씨의 도착 예정 시각을 비교합니다. 받을 사람으로 지정된 플레이어의 요청만 처리하고 같은 투척에 대한 중복 입력은 무시합니다.</p>
           <figure id="timing" class="timing">
             <figcaption>
               <label for="offset">캐치 판정</label>
@@ -120,14 +120,14 @@
               <span><b id="judgement">정밀 캐치</b><small id="delta">35ms 전</small></span>
               <span><b id="fuel">40% → 55%</b><small>불씨 세기</small></span>
             </output>
-            <p id="rules">도착 130ms 전부터 100ms 후까지 제자리 캐치가 가능합니다. 성공하면 불씨 세기가 8%p, 도착 전후 45ms 안에 받으면 15%p 회복됩니다. 이 예시는 입력 시점에 따른 판정만 보여주며 네트워크 지연은 반영하지 않습니다.</p>
+            <p id="rules">제자리 캐치는 도착 130ms 전부터 100ms 후까지 성공합니다. 일반 캐치는 불씨 세기를 8%p, 도착 전후 45ms 이내의 정밀 캐치는 15%p 회복합니다. 여기서는 네트워크 지연을 제외하고 입력 시점에 따른 판정만 보여 줍니다.</p>
           </figure>
-          <p>불씨 세기 40%에서 세 가지 결과를 확인했습니다. 일반 캐치는 48%, 정밀 캐치는 55%, 다이빙 캐치는 약 65%까지 회복됐습니다.</p>
+          <p>불씨 세기를 40%로 맞춰 테스트했습니다. 일반 캐치 후에는 48%, 정밀 캐치 후에는 55%, 다이빙 캐치 후에는 약 65%로 회복됐습니다.</p>
         </section>
         <section id="hearth" aria-labelledby="hearth-title">
           <p class="mono eyebrow">팀 리스폰</p>
-          <h2 id="hearth-title">네 명이 한곳에서 다시 시작하도록</h2>
-          <p>서버가 불씨의 온도, 남은 세기, 비행 상태와 마지막으로 불을 붙인 화덕을 관리합니다. 불씨가 꺼지면 화면이 어두워지고, 서버가 로비 자리별로 화덕 주변의 정해진 위치에 각 플레이어를 배치합니다. 진행 시간은 계속 흐릅니다.</p>
+          <h2 id="hearth-title">마지막으로 불을 붙인 화덕에서 함께 재시작</h2>
+          <p>서버는 불씨의 온도와 세기, 비행 상태, 마지막으로 불을 붙인 화덕을 관리합니다. 불씨가 꺼지면 로비에서 정해진 자리 순서대로 화덕 주변에 네 명을 배치합니다. 이때도 진행 시간은 계속 흐릅니다.</p>
           <figure class="dialogue-shot">
             <div class="film retry">
               <video playsinline muted controls preload="none" poster="../assets/so-hot/island.png" aria-label="두 번의 실패 후 네 캐릭터가 시작 화덕과 섬 화덕에 차례로 다시 등장하는 장면" src="../assets/so-hot/retry.mp4"></video>
@@ -135,10 +135,10 @@
                 <span class="play">팀 리스폰<small>0:06</small></span>
               </button>
             </div>
-            <figcaption>PC 한 대에서 클라이언트 네 개를 실행했습니다. 첫 실패 때는 모두 시작 지점으로 돌아갔고, 다음 화덕에 불을 붙인 뒤에는 네 명 모두 섬에서 다시 시작했습니다.</figcaption>
+            <figcaption>PC 한 대에서 클라이언트 4개를 실행해 체크포인트 두 곳에서 팀 리스폰을 확인했습니다. 첫 번째에는 네 캐릭터가 모두 시작 화덕으로, 섬 화덕에 불을 붙인 뒤에는 모두 섬으로 돌아왔습니다.</figcaption>
           </figure>
           <div class="feedback">
-            <p>네 명이 같은 캐릭터를 고른 상황도 테스트했습니다. 호스트가 마지막에 선택해도 1번 자리를 유지했고, 한 명이 캐릭터를 바꾸자 모든 화면에서 같은 자리에 변경 사항이 반영됐습니다.</p>
+            <p>네 명이 같은 캐릭터를 고른 상태에서도 로비 자리가 유지되는지 확인했습니다. 호스트가 마지막에 골라도 1번 자리를 유지했고, 한 명이 캐릭터를 바꾸면 네 화면의 같은 자리에 변경 사항이 반영됐습니다.</p>
             <figure><img src="../assets/so-hot/seats.jpg" loading="lazy" alt="로비에서 같은 캐릭터를 고른 1P부터 4P까지의 모습"></figure>
           </div>
         </section>
