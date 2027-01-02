@@ -29,7 +29,7 @@ nav.screen .language { margin:0 .5rem 0 auto; }
 }
 @media print{.language{display:none}}
 
-@font-face{font-family:KCHangul;src:url("assets/kc-hangul.woff2?v=8079d388") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:KCHangul;src:url("assets/kc-hangul.woff2?v=aea19a63") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
 html:lang(ko){--kr:KCHangul,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;line-break:strict}
 html:lang(ko) body,html:lang(ko) :is(h1,h2,h3,h4,.brand,button,.mono,summary,.category,dt,dd,.platform,.pill,figcaption,.title,.date,.role,.play,.choices button,.eyebrow){font-family:var(--kr)}
 html:lang(ko) :is(p,li,dd){letter-spacing:-.012em}
